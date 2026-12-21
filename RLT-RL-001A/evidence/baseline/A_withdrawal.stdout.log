@@ -1,0 +1,168 @@
+Table A1 - advection: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A2 - advection: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A3 - advection: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   M contents at position counts P_i = 2i+1 on a ring                         M, P
+  rendered real magnitudes (data)                      signed counts V_i at resolution Q                                          V, Q
+  rendered real magnitudes (speed)                     one common displacement C:Q per stage                                      C
+  the limit (continuum time)                           the stage k, a count asserted with the boundary                            k
+  the derivative                                       nothing: the address P_i + k C/Q is read, no law is run                    -
+Table A4 - wave: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A5 - wave: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A6 - wave: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   M contents at fixed position counts P_i = 2i+1 on a ring                   M, P
+  rendered real magnitudes (displacement)              counts V_i at stage 0, resolution Q                                        V, Q
+  rendered real magnitudes (rate) and the integral     counts V1_i at stage 1; the split replaces the integral                    V1
+  the limit (continuum time)                           the stage k, a count asserted with the boundary                            k
+  the derivative                                       nothing: R_{i-k} + L_{i+k} + E_i(k) is read, no law is run                 -
+Table A7 - laplace: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A8 - laplace: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A9 - laplace: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   N contents at fixed positions between two held contents                    N, P
+  rendered real magnitudes (held values)               held counts A and B at resolution Q                                        A, B, Q
+  the limit (continuation, R1)                         nothing: no stage is asserted, and the reading is the same at every stage  -
+  the derivative                                       nothing: (A(N+1-i) + Bi)/(N+1) is read, no law is run                      -
+Table A10 - poisson: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A11 - poisson: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A12 - poisson: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   N contents at fixed positions between two held contents                    N, P
+  rendered real magnitudes (held values)               held counts A and B at resolution Q                                        A, B, Q
+  rendered real magnitudes (source) and the integral   source counts G_i; one pass replaces the integral                          G
+  the limit (continuation, R1)                         nothing: no stage is asserted, and the reading is the same at every stage  -
+  the derivative                                       nothing: the interior is read in one pass from A, B and G, no law is run   -
+Table A13 - heat: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A14 - heat: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A15 - heat: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   M contents at fixed positions on a ring                                    M, P
+  rendered real magnitudes (data)                      counts V_i at stage 0, resolution Q                                        V, Q
+  rendered real magnitudes (diffusivity)               nothing: one stage is one exchange across every adjacency                  -
+  the limit (continuum time)                           the stage k, a count asserted with the boundary                            k
+  the integral (the heat kernel)                       nothing: the counts of paths of k transfers replace the kernel             -
+  the derivative                                       nothing: sum_d w_d V_{i+d} is read, no law is run                          -
+Table A16 - viscous: cumulative withdrawal
+  withdrawn                                classical (the PDE as posed)                   reading from the boundary
+  nothing withdrawn                        completes                                      completes, identical answer
+  the derivative                           fails: the derivative                          completes, identical answer
+  + the limit (continuation, R1)           fails: the derivative                          completes, identical answer
+  + rendered real magnitudes               fails: rendered real magnitudes                completes, identical answer
+  + the completed collection of points     fails: rendered real magnitudes                completes, identical answer
+Table A17 - viscous: single withdrawal
+  the derivative                           fails: the derivative                          completes, identical answer
+  the limit (continuation, R1)             fails: the limit (continuation, R1)            completes, identical answer
+  rendered real magnitudes                 fails: rendered real magnitudes                completes, identical answer
+  the completed collection of points       fails: the completed collection of points      completes, identical answer
+Table A18 - viscous: the boundary constructed by the withdrawal
+  withdrawn                                            added to the boundary                                                      items
+  the completed collection of points                   M contents at fixed positions on a ring                                    M, P
+  rendered real magnitudes (exp(-Phi0 / 2 nu))         positive counts phi_i at stage 0                                           phi
+  the integral (the heat kernel)                       nothing: the counts of paths of k transfers replace the kernel             -
+  the limit (continuum time)                           the stage k, a count asserted with the boundary                            k
+  the derivative (u = -2 nu d/dx ln phi)               nothing: sigma_i = phi_{i+1}/phi_{i-1} is read; the velocity is its rendering -
+
+Table A19 - outputs and verdicts. All of 52 checks pass.
+  [PASS] wave_core.py imports only fractions and names no continuum object, transcendental or float (syntax tree)
+  [PASS] elliptic_core.py imports only fractions and names no continuum object, transcendental or float (syntax tree)
+  [PASS] exchange_core.py imports only fractions and names no continuum object, transcendental or float (syntax tree)
+  [PASS] advection: nothing withdrawn: both resolutions complete with the same answer  (largest difference 4.9e-13)
+  [PASS] advection: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] advection: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] advection: single: each continuum object is load-bearing for the classical resolution
+  [PASS] advection: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] advection: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (C, M, P, Q, V, k)
+  [PASS] advection: minimal: with any one item removed the reading cannot complete  (C, M, P, Q, V, k)
+  [PASS] advection: the answer depends on every item it reads  (C, M, P, Q, V, k)
+  [PASS] wave: nothing withdrawn: both resolutions complete with the same answer  (largest difference 6.2e-12)
+  [PASS] wave: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] wave: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] wave: single: each continuum object is load-bearing for the classical resolution
+  [PASS] wave: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] wave: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (M, P, Q, V, V1, k)
+  [PASS] wave: minimal: with any one item removed the reading cannot complete  (M, P, Q, V, V1, k)
+  [PASS] wave: the answer depends on every item it reads except the position values, which enter only as the ring of contents  (M, Q, V, V1, k)
+  [PASS] laplace: nothing withdrawn: both resolutions complete with the same answer  (largest difference 2.2e-16)
+  [PASS] laplace: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] laplace: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] laplace: single: each continuum object is load-bearing for the classical resolution
+  [PASS] laplace: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] laplace: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (A, B, N, P, Q)
+  [PASS] laplace: minimal: with any one item removed the reading cannot complete  (A, B, N, P, Q)
+  [PASS] laplace: the answer depends on every item it reads except the position values, which enter only as the order of contents between the held ends  (A, B, N, Q)
+  [PASS] poisson: nothing withdrawn: both resolutions complete with the same answer  (largest difference 2.5e-11)
+  [PASS] poisson: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] poisson: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] poisson: single: each continuum object is load-bearing for the classical resolution
+  [PASS] poisson: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] poisson: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (A, B, G, N, P, Q)
+  [PASS] poisson: minimal: with any one item removed the reading cannot complete  (A, B, G, N, P, Q)
+  [PASS] poisson: the answer depends on every item it reads except the position values, which enter only as the order of contents between the held ends  (A, B, G, N, Q)
+  [PASS] heat: nothing withdrawn: both resolutions complete, and they differ by exactly the continuum truncation exp(-n^2 t) - cos(nA)^k  (difference 1.5e-03; after the truncation is accounted, 1.6e-13)
+  [PASS] heat: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] heat: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] heat: single: each continuum object is load-bearing for the classical resolution
+  [PASS] heat: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] heat: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (M, P, Q, V, k)
+  [PASS] heat: minimal: with any one item removed the reading cannot complete  (M, P, Q, V, k)
+  [PASS] heat: the answer depends on every item it reads except the position values, which enter only as the ring of contents  (M, Q, V, k)
+  [PASS] viscous: nothing withdrawn: both resolutions complete, and the rendered reading differs from Hopf-Cole by exactly its exchange truncation and its derivative against the ratio  (difference 6.7e-02; after the truncation is accounted, 6.9e-10)
+  [PASS] viscous: cumulative: the classical resolution completes only with nothing withdrawn
+  [PASS] viscous: cumulative: the reading completes at every row with the identical answer (exact)
+  [PASS] viscous: single: each continuum object is load-bearing for the classical resolution
+  [PASS] viscous: single: the reading completes with the identical answer under every single withdrawal
+  [PASS] viscous: sufficient: the reading consumes exactly the items the withdrawal added, and nothing else  (M, P, k, phi)
+  [PASS] viscous: minimal: with any one item removed the reading cannot complete  (M, P, k, phi)
+  [PASS] viscous: the answer depends on every item it reads except the position values, which enter only as the ring of contents  (M, k, phi)
+  [PASS] fault caught: a reading that reaches for the integral fails at that reach

@@ -1,0 +1,54 @@
+Table B1 - the continuum and the grid schemes against the finite answer (ring, c = 1, Q = 1e12, read at even stages)
+      M        t  method                         departure from the finite answer      RAM ops
+    256    2.994  Continuum (characteristics)                            4.99e-13             
+    256    2.994  Upwind, Courant 0.5                                    5.09e-02      187,392
+    256    2.994  Lax-Wendroff, Courant 0.5                              1.12e-03      562,176
+    256    2.994  Reading from the boundary                                 exact          514
+    256   29.992  Continuum (characteristics)                            4.99e-13             
+    256   29.992  Upwind, Courant 0.5                                    4.04e-01    1,876,992
+    256   29.992  Lax-Wendroff, Courant 0.5                              1.12e-02    5,630,976
+    256   29.992  Reading from the boundary                                 exact          514
+    256  299.998  Continuum (characteristics)                            4.99e-13             
+    256  299.998  Upwind, Courant 0.5                                    1.24e+00   18,774,528
+    256  299.998  Lax-Wendroff, Courant 0.5                              1.12e-01   56,323,584
+    256  299.998  Reading from the boundary                                 exact          514
+   1024    3.000  Continuum (characteristics)                            4.99e-13             
+   1024    3.000  Upwind, Courant 0.5                                    1.30e-02    3,004,416
+   1024    3.000  Lax-Wendroff, Courant 0.5                              7.03e-05    9,013,248
+   1024    3.000  Reading from the boundary                                 exact        2,050
+   1024   29.999  Continuum (characteristics)                            4.99e-13             
+   1024   29.999  Upwind, Courant 0.5                                    1.22e-01   30,038,016
+   1024   29.999  Lax-Wendroff, Courant 0.5                              7.03e-04   90,114,048
+   1024   29.999  Reading from the boundary                                 exact        2,050
+
+Table B2 - protocol mapping
+  B.1    | the reading          | each content at P_i + k C/Q (mod 2M) carrying V_i equals the independent stage-by-stage route
+  B.2    | no meeting           | every adjacent separation stays 2 at every stage; the cyclic order is kept
+  B.3    | the continuum        | the continuum departs from the finite answer by at most half a count, at every stage
+  B.4    | grid schemes         | upwind and Lax-Wendroff at Courant 0.5 depart from the finite answer; the departure grows with t
+  B.5    | upwind at Courant 1  | stepped in exact arithmetic it returns the reading exactly: the reading, stepped
+  B.6    | cost                 | the reading costs 2M + 2 operations at every stage, less than every scheme at every row
+  B.7    | faults               | each injected fault fails its check
+  B.8    | substrate speed      | every displacement asserted in this appendix stands within sqrt(2s) adjacencies per stage (corr. P1 Thm 47.2), decided exactly with the brackets of P1 Thm 25.3
+
+Table B3 - outputs and verdicts. All of 20 checks pass.
+  [PASS] B.1 the one-pass reading equals the independent stage-by-stage route  (900 rows, stages p/q)
+  [PASS] B.2 every adjacent separation stays 2 at every stage; no two contents meet
+  [PASS] B.3 the continuum departs from the finite answer by at most half a count at every row  (half a count = 5e-13)
+  [PASS] B.4 gate: at M = 1024, t = 3 each scheme stands within its order of the finite answer before any cost is compared  (upwind 1.3e-02, Lax-Wendroff 7.0e-05)
+  [PASS] B.4 upwind and Lax-Wendroff at Courant 0.5 depart, and the departure grows from t = 3 to t = 300  (growth 24x and 100x)
+  [PASS] B.5 upwind at Courant 1, stepped in exact arithmetic, returns the reading exactly at every stage
+  [PASS] B.6 M=256 t=2.994: the reading costs 2M + 2 operations
+  [PASS] B.6 M=256 t=29.992: the reading costs 2M + 2 operations
+  [PASS] B.6 M=256 t=299.998: the reading costs 2M + 2 operations
+  [PASS] B.6 M=1024 t=3.000: the reading costs 2M + 2 operations
+  [PASS] B.6 M=1024 t=29.999: the reading costs 2M + 2 operations
+  [PASS] B.6 the reading costs less than every scheme at every row
+  [PASS] B.7 fault caught: the reading taken one stage late
+  [PASS] B.7 fault caught: the displacement read in the reversed direction of transfer
+  [PASS] B.7 fault caught: each count read from the neighbouring content
+  [PASS] B.7 fault caught: the resolution misread as Q + 1
+  [PASS] B.8 the Fibonacci brackets enclose s exactly: s_lo^2 + s_lo < 1 < s_hi^2 + s_hi
+  [PASS] B.8 the decision is exact on both sides: 1 is not beyond sqrt(2s), and 9/8 is not within it
+  [PASS] B.8 every displacement asserted in this appendix stands within the substrate speed sqrt(2s)  (156 assertions, largest 1 adjacency per stage)
+  [PASS] B.8 fault caught: a displacement of 3/2 adjacencies per stage exceeds sqrt(2s)

@@ -1,0 +1,18 @@
+{
+ "format": "rlt-rl-001a/negative-controls/1",
+ "controls": {
+  "N-1": {
+   "clean_passes": true,
+   "detected": true
+  },
+  "N-3": {
+   "clean_passes": true,
+   "detected": true
+  },
+  "N-4": {
+   "clean_passes": true,
+   "detected": true
+  }
+ },
+ "ok": true
+}

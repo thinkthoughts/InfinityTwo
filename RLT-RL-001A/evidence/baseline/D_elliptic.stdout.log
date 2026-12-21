@@ -1,0 +1,53 @@
+Table D1 - Poisson's equation -u'' = f on [0, pi], held ends 0.3 and -0.7: the continuum and the classical solvers against the finite answer (Q = 1e12)
+      N  method                               departure from the finite answer        RAM ops
+     31  Continuum (Green's function)                                 6.95e-12               
+     31  Jacobi, 20,000 sweeps                                        6.77e-15      1,860,000
+     31  Gauss-Seidel, 20,000 sweeps                                  6.77e-15      1,860,000
+     31  SOR, optimal factor (175 sweeps)                             3.23e-14         32,550
+     31  Thomas (tridiagonal, direct)                                 1.89e-15            248
+     31  Reading from the boundary                                       exact            127
+    127  Continuum (Green's function)                                 3.34e-11               
+    127  Jacobi, 20,000 sweeps                                        1.80e-03      7,620,000
+    127  Gauss-Seidel, 20,000 sweeps                                  4.29e-06      7,620,000
+    127  SOR, optimal factor (664 sweeps)                             2.20e-13        505,968
+    127  Thomas (tridiagonal, direct)                                 9.44e-15          1,016
+    127  Reading from the boundary                                       exact            511
+    511  Continuum (Green's function)                                 5.96e-10               
+    511  Jacobi, 20,000 sweeps                                        5.27e-01     30,660,000
+    511  Gauss-Seidel, 20,000 sweeps                                  3.51e-01     30,660,000
+    511  SOR, optimal factor (2628 sweeps)                            2.94e-13      8,057,448
+    511  Thomas (tridiagonal, direct)                                 7.46e-14          4,088
+    511  Reading from the boundary                                       exact          2,047
+
+Table D2 - protocol mapping
+  D.1    | the reading        | holds the asserted ends and satisfies 2u_i = u_{i+1} + u_{i-1} + G_i at every interior content, exactly
+  D.2    | independent routes | Gaussian elimination in exact arithmetic (the Thomas algorithm) and the closed form per content each equal the reading
+  D.3    | no stage           | under the step 1 relation with held ends, the reading is the same at every stage, and it is the only such configuration
+  D.4    | Laplace's equation | with no source the steps are equal and every count lies between the held counts (corr. P1 Thms 59.1, 62.3)
+  D.5    | capacity           | every count lies within max(|A|, |B|) + max|G| (N + 1)^2 / 8, fixed by the asserted counts
+  D.6    | cost               | the reading costs N + 2 operations (Laplace) and 4N + 3 (Poisson); less than every solver at every row
+  D.7    | the continuum      | the continuum departs from the finite answer by at most the asserted half-counts carried to each content, 1/2 + (N + 1)^2 / 16 counts
+  D.8    | classical solvers  | Jacobi and Gauss-Seidel at 20,000 sweeps depart from the finite answer, and the departure grows with N
+  D.9    | independence       | classical.py imports no Relational Lysis module
+  D.10   | faults             | each injected fault fails its check
+
+Table D3 - outputs and verdicts. All of 19 checks pass.
+  [PASS] D.1 the reading holds the asserted ends and satisfies 2u_i = u_{i+1} + u_{i-1} + G_i at every interior content  (300 assertions, N = 1..60)
+  [PASS] D.2 Gaussian elimination in exact arithmetic (the Thomas algorithm) equals the reading  (300 assertions)
+  [PASS] D.2 the closed form A(N+1-i)/(N+1) + Bi/(N+1) + sum_j K_ij G_j equals the reading  (assertions with N <= 40)
+  [PASS] D.3 under the step 1 relation with held ends, the reading is the same at every stage  (300 assertions, 3N + 3 stages each)
+  [PASS] D.3 it is the only such configuration: one unit more at any interior content changes stage 2  (300 assertions)
+  [PASS] D.4 Laplace's equation: equal steps, every count between the held counts, equal to (A(N+1-i) + Bi)/(N+1)  (300 assertions)
+  [PASS] D.5 every count lies within the capacity bound fixed by the asserted counts  (300 assertions)
+  [PASS] D.6 the reading costs 4N + 3 operations (Poisson) and N + 2 (Laplace)  (300 assertions)
+  [PASS] D.6 the reading costs less than every solver at every row, for Poisson and for Laplace
+  [PASS] D.7 the continuum departs from the finite answer by at most 1/2 + (N + 1)^2 / 16 counts at every row  (the asserted half-counts carried to each content)
+  [PASS] D.8 gate: at N = 31 each solver stands within 1e-9 of the finite answer before any cost is compared  (Jacobi 6.8e-15, Gauss-Seidel 6.8e-15, SOR 3.2e-14, Thomas 1.9e-15)
+  [PASS] D.8 Jacobi and Gauss-Seidel at 20,000 sweeps depart, and the departure grows from N = 31 to N = 511  (at N = 511: 5.3e-01 and 3.5e-01)
+  [PASS] D.9 classical.py imports no Relational Lysis module (syntax tree)
+  [PASS] D.10 fault caught: the source enters with the wrong sign
+  [PASS] D.10 fault caught: the first step set without the source
+  [PASS] D.10 fault caught: the source not accumulated twice
+  [PASS] D.10 fault caught: the separation of the held ends counted as N
+  [PASS] D.10 fault caught: each source count read at the neighbouring content
+  [PASS] D.10 fault caught: the capacity bound omits the source

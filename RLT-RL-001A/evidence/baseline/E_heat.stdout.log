@@ -1,0 +1,73 @@
+Table E1 - the heat equation u_t = u_xx on the ring: the continuum and the grid schemes against the finite answer (Q = 1e12)
+      M       t      k  method                             departure from the finite answer        RAM ops
+     64   0.101     21  Continuum (Fourier modes)                                  9.98e-04               
+     64   0.101     21  FTCS, r = 1/2 (floating point)                             1.71e-13          2,688
+     64   0.101     21  FTCS, r = 1/4                                              7.50e-04         13,440
+     64   0.101     21  Crank-Nicolson, r = 1/2                                    1.49e-03         15,454
+     64   0.101     21  Reading from the boundary                                     exact          2,127
+     64   0.501    104  Continuum (Fourier modes)                                  1.29e-03               
+     64   0.501    104  FTCS, r = 1/2 (floating point)                             1.51e-13         13,312
+     64   0.501    104  FTCS, r = 1/4                                              9.66e-04         66,560
+     64   0.501    104  Crank-Nicolson, r = 1/2                                    1.92e-03         74,218
+     64   0.501    104  Reading from the boundary                                     exact          3,372
+     64   2.000    415  Continuum (Fourier modes)                                  4.39e-04               
+     64   2.000    415  FTCS, r = 1/2 (floating point)                             1.07e-13         53,120
+     64   2.000    415  FTCS, r = 1/4                                              3.29e-04        265,600
+     64   2.000    415  Crank-Nicolson, r = 1/2                                    6.58e-04        294,406
+     64   2.000    415  Reading from the boundary                                     exact          4,086
+    256   0.100    332  Continuum (Fourier modes)                                  6.15e-05               
+    256   0.100    332  FTCS, r = 1/2 (floating point)                             7.88e-14        169,984
+    256   0.100    332  FTCS, r = 1/4                                              4.61e-05        849,920
+    256   0.100    332  Crank-Nicolson, r = 1/2                                    9.22e-05        938,554
+    256   0.100    332  Reading from the boundary                                     exact         50,120
+    256   0.500   1660  Continuum (Fourier modes)                                  8.03e-05               
+    256   0.500   1660  FTCS, r = 1/2 (floating point)                             5.67e-14        849,920
+    256   0.500   1660  FTCS, r = 1/4                                              6.02e-05      4,249,600
+    256   0.500   1660  Crank-Nicolson, r = 1/2                                    1.20e-04      4,683,514
+    256   0.500   1660  Reading from the boundary                                     exact         53,442
+    256   2.000   6640  Continuum (Fourier modes)                                  2.74e-05               
+    256   2.000   6640  FTCS, r = 1/2 (floating point)                             2.36e-14      3,399,680
+    256   2.000   6640  FTCS, r = 1/4                                              2.06e-05     16,998,400
+    256   2.000   6640  Crank-Nicolson, r = 1/2                                    4.11e-05     18,727,114
+    256   2.000   6640  Reading from the boundary                                     exact         65,894
+
+Table E2 - protocol mapping
+  E.1    | independent route  | each count divided equally across its two adjacencies, stage by stage in exact arithmetic, equals the one-pass reading
+  E.2    | conservation       | the total count is the same at every stage
+  E.3    | capacity           | every count at every stage lies between the least and the greatest asserted count (corr. P1 Thm 62.3)
+  E.4    | inner boundary     | the configuration read at stage k, taken as a boundary, reads every later stage exactly as the first boundary does
+  E.5    | covariance         | exchanging the two directions of transfer commutes with the reading (P1 Thm 16.1)
+  E.6    | band edges         | only the uniform configuration is read the same at every stage (P1 Thm 39.1); for even M the alternating one is read with its sign reversed at each stage, and the two parity chains never mix
+  E.7    | exchange           | the change at a content is the net exchange across its two adjacencies, each half the difference of counts (corr. P1 Thm 63.1)
+  E.8    | substrate speed    | transfer of one adjacency per stage stands within sqrt(2s) (corr. P1 Thm 47.2)
+  E.9    | cost               | per content the reading costs no more than stepping, and less for k >= 3; with its path weights, less than every scheme at every row
+  E.10   | the continuum      | the finite answer is the mode-wise reading cos(nh)^k of the data to within the asserted half count; the continuum departs by exp(-n^2 t) - cos(nh)^k, and the departure shrinks as 1/M^2
+  E.11   | grid schemes       | FTCS at r = 1/2 in floating point returns the finite answer to rounding; FTCS at r = 1/4 and Crank-Nicolson depart by their own discretization
+  E.12   | independence       | classical.py imports no Relational Lysis module
+  E.13   | faults             | each injected fault fails its check
+
+Table E3 - outputs and verdicts. All of 24 checks pass.
+  [PASS] E.1 the count divided equally across both adjacencies, stage by stage in exact arithmetic, equals the one-pass reading  (120 rings, M = 3..32, odd and even)
+  [PASS] E.2 the total count is the same at every stage  (120 rings)
+  [PASS] E.3 every count at every stage lies between the least and the greatest asserted count  (120 rings)
+  [PASS] E.4 the configuration read at any stage, taken as a boundary, reads every later stage exactly as the first boundary does  (120 rings)
+  [PASS] E.5 exchanging the two directions of transfer commutes with the reading  (120 rings)
+  [PASS] E.6 the uniform configuration is read the same at every stage, and one unit more at any content changes stage 1  (120 rings)
+  [PASS] E.6 even M: the alternating configuration is read with its sign reversed at each stage
+  [PASS] E.6 even M: a unit at content j reaches content i at stage k only if i - j - k is even (the parity chains never mix)
+  [PASS] E.7 the change at each content is the exchange across its two adjacencies, each half the difference of counts  (120 rings, every stage)
+  [PASS] E.8 transfer of one adjacency per stage stands within the substrate speed sqrt(2s)
+  [PASS] E.9 per content the reading costs no more than stepping at every stage, and less for k >= 3  (120 rings, every stage)
+  [PASS] E.9 the charge equals a recount of the one-pass form: one product per distinct weight, one sum per mirrored pair, one per further term  (120 rings, every stage)
+  [PASS] E.9 with its path weights, the reading costs less than every scheme at every row
+  [PASS] E.10 the finite answer is the mode-wise reading cos(nh)^k of the data to within the asserted half count, at every row  (half a count = 5e-13)
+  [PASS] E.10 the continuum departs by its own exp(-n^2 t) - cos(nh)^k, which shrinks as 1/M^2 from M = 64 to M = 256  (ratio 16.0 (16 expected))
+  [PASS] E.11 FTCS at r = 1/2 in floating point returns the finite answer to rounding (within 1e-12) at every row
+  [PASS] E.11 gate: at M = 256, t = 0.1 FTCS at r = 1/4 and Crank-Nicolson stand within 1e-3 of the finite answer before any cost is compared  (4.6e-05, 9.2e-05)
+  [PASS] E.12 classical.py imports no Relational Lysis module (syntax tree)
+  [PASS] E.13 fault caught: the count divided unequally (both halves sent the same way)
+  [PASS] E.13 fault caught: paths counted in one direction only
+  [PASS] E.13 fault caught: the division by 2^k misread
+  [PASS] E.13 fault caught: the path counts off by one in the recurrence
+  [PASS] E.13 fault caught: the content's own count omitted
+  [PASS] E.13 fault caught: the reading taken one stage late

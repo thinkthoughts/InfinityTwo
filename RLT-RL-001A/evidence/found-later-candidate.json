@@ -1,0 +1,44 @@
+{
+ "format": "rlt-rl-001a/found-later/1",
+ "checks": {
+  "X-1": {
+   "present": false,
+   "refused": "one count per content"
+  },
+  "X-2": {
+   "present": true,
+   "costs": [
+    {
+     "M": 6,
+     "dalembert_ops": 6,
+     "reading_ops": 155,
+     "exact_leapfrog_cheaper_for_k_up_to": 4
+    },
+    {
+     "M": 64,
+     "dalembert_ops": 64,
+     "reading_ops": 1547,
+     "exact_leapfrog_cheaper_for_k_up_to": 4
+    },
+    {
+     "M": 256,
+     "dalembert_ops": 256,
+     "reading_ops": 6155,
+     "exact_leapfrog_cheaper_for_k_up_to": 4
+    }
+   ],
+   "note": "Table C1 leaves the operation count of the d'Alembert row blank; f and g are the data from which C_wave builds V and V1"
+  },
+  "X-3": {
+   "present": true,
+   "first_stage_where_reading_is_cheaper_than_stepping": {
+    "3": 6,
+    "6": 4,
+    "16": 3,
+    "64": 3,
+    "256": 3
+   },
+   "note": "E.9's per-content verdict leaves the path weights out; with them the reading is dearer below this stage"
+  }
+ }
+}

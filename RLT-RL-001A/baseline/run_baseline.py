@@ -14,11 +14,12 @@ sha = lambda b: hashlib.sha256(b).hexdigest()
 HERE = Path(__file__).resolve().parent
 
 
-def check_sources(src: Path) -> list[str]:
+def check_sources(src: Path, only: str = "") -> list[str]:
     """Every tracked upstream file against the registered digests. Returns the problems."""
     want = dict(reversed(l.split("  ", 1)) for l in (HERE / "SOURCE-SHA256SUMS").read_text().splitlines())
     bad = []
     for name, d in want.items():
+        if not name.startswith(only): continue
         p = src / name
         if not p.is_file(): bad.append(f"missing {name}")
         elif sha(p.read_bytes()) != d: bad.append(f"changed {name}")
@@ -36,11 +37,11 @@ def judge(name: str, rc: int, out: bytes, published: bytes) -> dict:
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("src"); ap.add_argument("out")
-    ap.add_argument("--skip-h", action="store_true"); ap.add_argument("--python", default=sys.executable)
+    ap.add_argument("--skip-h", action="store_true"); ap.add_argument("--candidate", action="store_true", help="a corrected tree: only the published logs must be the upstream files"); ap.add_argument("--python", default=sys.executable)
     a = ap.parse_args(); src, out = Path(a.src).resolve(), Path(a.out).resolve(); out.mkdir(parents=True, exist_ok=True)
-    bad = check_sources(src)
+    bad = check_sources(src, "Experiment Logs/" if a.candidate else "")
     ver = subprocess.run([a.python, "-c", "import platform;print(platform.python_implementation(),platform.python_version())"], capture_output=True, text=True).stdout.strip()
-    env = {"upstream_commit": COMMIT, "python": ver, "platform": platform.platform(), "machine": platform.machine(), "cpus": os.cpu_count(),
+    env = {"upstream_commit": COMMIT, "tree_under_test": "candidate" if a.candidate else "upstream", "python": ver, "platform": platform.platform(), "machine": platform.machine(), "cpus": os.cpu_count(),
            "libc": " ".join(platform.libc_ver()), "source_problems": bad, "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
     (out / "environment.json").write_text(json.dumps(env, indent=1) + "\n")
     rows = []

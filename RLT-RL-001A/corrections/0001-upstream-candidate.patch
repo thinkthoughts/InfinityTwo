@@ -1,0 +1,272 @@
+diff --git a/Scripts/C_wave.py b/Scripts/C_wave.py
+index 5787e5f..0799367 100644
+--- a/Scripts/C_wave.py
++++ b/Scripts/C_wave.py
+@@ -62,13 +62,13 @@ def rank(rows):
+ 
+ def certify_classical(path):
+     tree = ast.parse(open(path).read())
+-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
++    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+     return mods <= {'math'}
+ 
+ def mutant(old, new):
+     """wave_core with one source replacement (must match exactly once), loaded as a separate namespace."""
+     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wave_core.py')).read()
+-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
++    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
+     ns = {}; exec(compile(src.replace(old, new), 'wave_core_mutant', 'exec'), ns); return ns
+ 
+ def main():
+@@ -209,6 +209,7 @@ def main():
+     rf = random.Random(7)
+     for desc, old, new in faults:
+         ns = mutant(old, new); caught = False
++        if ns is None: chk(f'C.13 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
+         for _ in range(40):
+             M = rf.randint(3, 20)
+             V = [F(rf.randint(-30, 30)) for _ in range(M)]; V1 = [F(rf.randint(-30, 30)) for _ in range(M)]
+diff --git a/Scripts/D_elliptic.py b/Scripts/D_elliptic.py
+index 5f776d2..df5a706 100644
+--- a/Scripts/D_elliptic.py
++++ b/Scripts/D_elliptic.py
+@@ -50,12 +50,12 @@ def staged(u0, u1, A, B, G, K):
+ 
+ def certify_classical(path):
+     tree = ast.parse(open(path).read())
+-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
++    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+     return mods <= {'math'}
+ 
+ def mutant(old, new):
+     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'elliptic_core.py')).read()
+-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
++    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
+     ns = {}; exec(compile(src.replace(old, new), 'elliptic_core_mutant', 'exec'), ns); return ns
+ 
+ def main():
+@@ -132,6 +132,7 @@ def main():
+     rf = random.Random(5)
+     for desc, old, new in faults:
+         ns = mutant(old, new); caught = False
++        if ns is None: chk(f'D.10 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
+         for _ in range(40):
+             N = rf.randint(2, 20); A = rf.randint(-30, 30); B = rf.randint(-30, 30); G = [rf.randint(1, 30) for _ in range(N)]
+             try:
+diff --git a/Scripts/E_heat.py b/Scripts/E_heat.py
+index ea32066..aa52086 100644
+--- a/Scripts/E_heat.py
++++ b/Scripts/E_heat.py
+@@ -43,12 +43,12 @@ def stepped(V, K):
+ 
+ def certify_classical(path):
+     tree = ast.parse(open(path).read())
+-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
++    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+     return mods <= {'math'}
+ 
+ def mutant(old, new):
+     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exchange_core.py')).read()
+-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
++    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
+     ns = {}; exec(compile(src.replace(old, new), 'exchange_core_mutant', 'exec'), ns); return ns
+ 
+ def main():
+@@ -62,6 +62,7 @@ def main():
+             u, ops = X.heat_read(V, k); reads.append(u)
+             w, wops = X.path_weights(M, k)
+             nz = [d for d in range(M) if w[d]]; pairs = sum(1 for d in nz if 0 < d < M - d); singles = len(nz) - 2 * pairs
++            f9b += (wops != (k // 2 + 1) + (k + 1) // 2 + 3 * (k // 2) + max(k.bit_length(), 1) + len(nz))   # path weights: one sum per path count and per mirrored one, 3 per step of the recurrence, 2^k, one division per weight
+             f9b += (ops - wops != M * (singles + 2 * pairs + (singles + pairs) - 1))    # one product per distinct weight, one sum per mirrored pair, one per further term
+             if k >= 1:
+                 per = (ops - wops) / M
+@@ -144,6 +145,7 @@ def main():
+     rf = random.Random(9)
+     for desc, old, new in faults:
+         ns = mutant(old, new); caught = False
++        if ns is None: chk(f'E.13 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
+         for _ in range(30):
+             M = rf.randint(3, 16); V = [F(rf.randint(-30, 30)) for _ in range(M)]; ref = stepped(V, 2 * M)
+             try:
+diff --git a/Scripts/F_viscous.py b/Scripts/F_viscous.py
+index cbdc08e..c9c020d 100644
+--- a/Scripts/F_viscous.py
++++ b/Scripts/F_viscous.py
+@@ -45,12 +45,12 @@ def stepped(phi0, K):
+ 
+ def certify_classical(path):
+     tree = ast.parse(open(path).read())
+-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
++    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
+     return mods <= {'math'}
+ 
+ def mutant(old, new):
+     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exchange_core.py')).read()
+-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
++    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
+     ns = {}; exec(compile(src.replace(old, new), 'exchange_core_mutant', 'exec'), ns); return ns
+ 
+ def asserted(nu, M):
+@@ -172,6 +172,7 @@ def main():
+     rf = random.Random(13)
+     for desc, old, new in faults:
+         ns = mutant(old, new); caught = False
++        if ns is None: chk(f'F.11 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
+         for _ in range(30):
+             M = rf.randint(4, 14); phi0 = [F(rf.randint(1, 40)) for _ in range(M)]; ref = stepped(phi0, 2 * M)
+             try:
+diff --git a/Scripts/H_mutation_audit.py b/Scripts/H_mutation_audit.py
+index fa810a0..1011ccd 100644
+--- a/Scripts/H_mutation_audit.py
++++ b/Scripts/H_mutation_audit.py
+@@ -164,6 +164,13 @@ def run(d, script, env=None):
+     except subprocess.TimeoutExpired:
+         return 99, 'timeout'
+ 
++def detected(rc, out):
++    """A fault is detected when a check other than the protocol's own injected-fault section fails, or the protocol stops
++    before its verdicts. A protocol whose own fault anchor was overwritten by the injected fault detects nothing by that."""
++    if rc in (0, 99): return False
++    failed = [l for l in out.splitlines() if l.startswith('  [FAIL] ')]
++    return any(' fault caught: ' not in l for l in failed) or 'checks pass.' not in out
++
+ def mutate(d, fname, old, new):
+     path = os.path.join(d, fname); s = open(path).read()
+     if s.count(old) != 1: return False
+@@ -178,8 +185,8 @@ def main():
+     caught = 0
+     for i, (desc, fname, old, new, prots) in enumerate(FAULTS, 1):
+         d = copy_archive(); applied = mutate(d, fname, old, new)
+-        res = {p: run(d, PROT[p])[0] for p in prots} if applied else {}
+-        hit = applied and any(rc != 0 for rc in res.values()); caught += hit
++        runs = {p: run(d, PROT[p]) for p in prots} if applied else {}; res = {p: rc for p, (rc, _) in runs.items()}
++        hit = applied and any(detected(rc, o) for rc, o in runs.values()); caught += hit
+         print(f'  F.{i:02d} {desc:62s} {fname:18s} ' + ' '.join(f'{p}:{"FAIL" if rc else "pass"}' for p, rc in res.items())
+               + ('  -> caught' if hit else ('  -> NOT APPLIED' if not applied else '  -> MISSED')))
+         sys.stdout.flush(); shutil.rmtree(d)
+diff --git a/Scripts/exchange_core.py b/Scripts/exchange_core.py
+index ae0e3c8..69d24d2 100644
+--- a/Scripts/exchange_core.py
++++ b/Scripts/exchange_core.py
+@@ -12,6 +12,8 @@ from fractions import Fraction
+ 
+ def path_weights(M, k):
+     """w_d for d = 0 .. M-1 (displacement d around the ring), and the operations charged to form them."""
++    if k < 0:
++        raise ValueError('the stage is a count: k >= 0')
+     c = [0] * M; b = 1; ops = 0
+     for j in range(k // 2 + 1):
+         c[(2 * j - k) % M] += b; ops += 1
+diff --git a/Scripts/wave_core.py b/Scripts/wave_core.py
+index 94ca10f..8458667 100644
+--- a/Scripts/wave_core.py
++++ b/Scripts/wave_core.py
+@@ -25,6 +25,8 @@ from fractions import Fraction
+ def advect_read(P, V, C, Q, k):
+     """Returns [(address, count)] for every content at stage k, and the RAM operations charged."""
+     M = len(P); d = Fraction(C, Q) * k; ops = 2
++    if len(V) != M:
++        raise ValueError('one count per content')
+     out = []
+     for i in range(M):
+         out.append(((P[i] + d) % (2 * M), V[i])); ops += 2
+@@ -44,6 +46,8 @@ def _chain_means(V):
+ def wave_split(V, V1):
+     """One pass over the asserted counts. Returns (R, L, (m0, m1, c0, c1), ops)."""
+     M = len(V); ops = 0
++    if len(V1) != M:
++        raise ValueError('one count at stage 1 per content')
+     a0, b0, o = _chain_means(V); ops += o
+     a1, b1, o = _chain_means(V1); ops += o
+     m0, m1, c0, c1 = (a0 + b0) / 2, (a1 + b1) / 2, (a0 - b0) / 2, (a1 - b1) / 2; ops += 8
+diff --git a/tests/test_contracts.py b/tests/test_contracts.py
+new file mode 100644
+index 0000000..e744873
+--- /dev/null
++++ b/tests/test_contracts.py
+@@ -0,0 +1,85 @@
++"""Regression tests for the input contracts and guards of the archive. Standard library only.
++
++    python3 -m unittest tests/test_contracts.py            (from the repository root)
++
++INFINITYTWO_SCRIPTS selects another Scripts directory."""
++import importlib, os, sys, tempfile, unittest
++from fractions import Fraction as F
++from pathlib import Path
++
++SCRIPTS = Path(os.environ.get("INFINITYTWO_SCRIPTS") or Path(__file__).resolve().parents[1] / "Scripts").resolve()
++sys.dont_write_bytecode = True
++sys.path.insert(0, str(SCRIPTS))
++import exchange_core as X, wave_core as W  # noqa: E402
++
++
++class Inputs(unittest.TestCase):
++    def test_negative_stage_is_refused(self):
++        for k in (-1, -2, -7):
++            with self.assertRaises(ValueError): X.heat_read([F(8), F(0), F(0), F(0)], k)
++            with self.assertRaises(ValueError): X.viscous_read([F(1), F(2), F(3), F(4)], k)
++
++    def test_stage_zero_and_later_are_read(self):
++        self.assertEqual(X.heat_read([F(8), F(0), F(0), F(0), F(0), F(0)], 0)[0], [8, 0, 0, 0, 0, 0])
++        self.assertEqual(X.heat_read([F(8), F(0), F(0), F(0), F(0), F(0)], 3)[0], [0, 3, 0, 2, 0, 3])
++
++    def test_wave_stages_of_unequal_length_are_refused(self):
++        V = [F(6), 0, 0, 0, 0, 0]
++        for V1 in ([0, 3, 0, 0, 0, 3, 60], [0, 3, 0, 0, 0]):
++            with self.assertRaises(ValueError): W.wave_split(V, [F(x) for x in V1])
++        self.assertEqual(W.wave_read(W.wave_split(V, [F(x) for x in (0, 3, 0, 0, 0, 3)]), 3)[0], [0, 0, 0, 6, 0, 0])
++
++    def test_advection_counts_of_unequal_length_are_refused(self):
++        for V in ([3, -1, 0, 2, 9], [3, -1, 0]):
++            with self.assertRaises(ValueError): W.advect_read([1, 3, 5, 7], V, 1, 2, 4)
++        self.assertEqual(W.advect_read([1, 3, 5, 7], [3, -1, 0, 2], 1, 2, 4)[0], [(3, 3), (5, -1), (7, 0), (1, 2)])
++
++
++class IndependenceCertificate(unittest.TestCase):
++    def certify(self, module, text):
++        with tempfile.TemporaryDirectory() as d:
++            p = Path(d) / "c.py"; p.write_text(text); return importlib.import_module(module).certify_classical(str(p))
++
++    def test_every_name_of_an_import_statement_is_read(self):
++        for m in ("C_wave", "D_elliptic", "E_heat", "F_viscous"):
++            with self.subTest(m):
++                self.assertTrue(self.certify(m, "import math\n"))
++                self.assertFalse(self.certify(m, "import math, wave_core\n"))
++                self.assertFalse(self.certify(m, "from exchange_core import heat_read\n"))
++
++
++class PathWeightCharge(unittest.TestCase):
++    def test_appendix_e_recounts_the_path_weights(self):
++        """An undercharged path_weights must fail Appendix E (it passed before the recount covered the weights)."""
++        import shutil, subprocess
++        with tempfile.TemporaryDirectory() as d:
++            for f in SCRIPTS.glob("*.py"): shutil.copy(f, d)
++            p = Path(d) / "exchange_core.py"; s = p.read_text(); self.assertEqual(s.count("    return w, ops\n"), 1)
++            p.write_text(s.replace("    return w, ops\n", "    return w, 0\n"))
++            r = subprocess.run([sys.executable, "-I", "-B", "E_heat.py"], cwd=d, capture_output=True, text=True)
++            self.assertNotEqual(r.returncode, 0); self.assertIn("[FAIL] E.9 the charge equals a recount", r.stdout)
++
++
++class MutationAudit(unittest.TestCase):
++    """Appendix H must count what the checks detect, not a protocol tripping over its own fault anchors."""
++    @classmethod
++    def setUpClass(cls):
++        cls.H = importlib.import_module("H_mutation_audit")
++        cls.detected = staticmethod(getattr(cls.H, "detected", lambda rc, out: rc != 0))
++
++    def audit(self, old, new):
++        import shutil
++        d = self.H.copy_archive()
++        try:
++            self.assertTrue(self.H.mutate(d, "elliptic_core.py", old, new)); return self.detected(*self.H.run(d, "D_elliptic.py"))
++        finally: shutil.rmtree(d)
++
++    def test_an_edit_that_changes_nothing_is_not_a_detected_fault(self):
++        self.assertFalse(self.audit("S += g; T += S; ops += 2", "S += g;  T += S; ops += 2"))
++
++    def test_the_same_line_made_wrong_is_detected(self):
++        self.assertTrue(self.audit("S += g; T += S; ops += 2", "S += g; T += g; ops += 2"))
++
++
++if __name__ == "__main__":
++    unittest.main()

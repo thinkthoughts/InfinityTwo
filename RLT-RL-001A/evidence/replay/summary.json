@@ -1,0 +1,948 @@
+{
+ "N-7": {
+  "as_registered": true,
+  "diagnostic": {
+   "nanoda": "RL.alternating_persists: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]",
+   "nanoda-patched-candidate": "RL.alternating_persists: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]",
+   "oxilean": "TypeMismatch { expected: Pi(Default, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Rat\")), []), Pi(Default, Name(Str(Name(Anonymous), \"a\")), Const(Name(Str(Name(Anonymous), \"Rat\"))"
+  },
+  "edited_records": 1,
+  "outcome": {
+   "nanoda": "FAIL",
+   "nanoda-patched-candidate": "FAIL",
+   "oxilean": "FAIL"
+  },
+  "target": "RL.alternating_persists",
+  "value_taken_from": "RL.stages_add"
+ },
+ "format": "rlt-rl-001a/replay/1",
+ "identities": {
+  "limits": {
+   "memory_mib": 4096,
+   "timeout_s": 900
+  },
+  "nanoda-patched-candidate": {
+   "executable_sha256": "76eee3f44cbf4f94d9407ffb02039ece7f17204cd8eb78648aaae99f5bd9bc44",
+   "harness_sha256": "9f24b29f8e3ca22fc3ef57d029559f211f5670b30c8e6ffe387299a22dbc66b9",
+   "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+   "nanoda_tree": "7fa75d0c7ee002e5c472e831088308d71f6d14aa",
+   "patch_sha256": "33ab0aa5eccbb83850f1c5ca2ec5ad9f24cd08169ca0064cead37010d9249f21",
+   "toolchain": "1.97.0",
+   "variant": "patched-candidate"
+  },
+  "nanoda-pinned": {
+   "executable_sha256": "49091e5c4886b621ba58d479b1287a1db16c679b246dbe92f47e8bcd8954b634",
+   "harness_sha256": "9f24b29f8e3ca22fc3ef57d029559f211f5670b30c8e6ffe387299a22dbc66b9",
+   "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+   "nanoda_tree": "cf94c44954e71bc4085c49337491d23f49513b08",
+   "patch_sha256": null,
+   "toolchain": "1.97.0",
+   "variant": "pinned"
+  },
+  "outcome_spec": {
+   "sha256": "dc77329df900cfbcdd7ae556afd5290df44db9af3913b699e7d40da5cc05ec0c",
+   "spec": "rlt-rv/verification-outcomes",
+   "version": "1.0.0"
+  },
+  "oxilean": {
+   "cargo_lock_sha256": "7a4e22b0d38ae539912aac04c33d82465f021f342ac673616ee5bc5e365c6a13",
+   "executable_sha256": "f6b543187edb1b40e02c5aaafc1b7cbf1d4f66ec239c33b861681e7103084ab0",
+   "rust_toolchain": "1.97.0",
+   "source_commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+   "version": "0.1.7"
+  },
+  "rlt_rv_commit": "5b8a95e3541be478cee18e3a52305681daa41641"
+ },
+ "modules": {
+  "RLCore": {
+   "absent_targets": [],
+   "engines": {
+    "nanoda": {
+     "closure": {
+      "PASS": 4463
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 4463
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 688756,
+      "timed_out": false,
+      "wall_s": 3.027
+     },
+     "status": "completed"
+    },
+    "nanoda-patched-candidate": {
+     "closure": {
+      "PASS": 4463
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 4463
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 716352,
+      "timed_out": false,
+      "wall_s": 3.519
+     },
+     "status": "completed"
+    },
+    "oxilean": {
+     "closure": {
+      "PASS": 4463
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 4463
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 688756,
+      "timed_out": false,
+      "wall_s": 5.099
+     },
+     "status": "completed"
+    }
+   },
+   "export_bytes": 22881012,
+   "export_sha256": "505c3dddd9f03847d6a4a434b01c0a9fa9e53c15a309a91fd07de2f770317c67",
+   "kernel_disagreements": [],
+   "records": 4463,
+   "row_classes": {
+    "agree_pass": 4463
+   },
+   "targets": {
+    "RL.alternating_persists": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3943,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "48603dd29855e4eda19ea6f769c344c8e51d6873c822ed4db5a2f4f89ac794d0"
+    },
+    "RL.constants_of_total": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3204,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "2d29c34ffe89ce9b57440d03e1e7a27a5a8f79e155d3ed93eb91e9ba7ea5d54c"
+    },
+    "RL.exchange_unique": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3787,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "3e182f7ba60dc5c2d834d12cce6a52236f3da58e6c511732cfff65b044fd82a6"
+    },
+    "RL.family_admissible": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3910,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "400f662bc0a324ed2f7542c8230bbc3ea8f97fc8c868a2e50f6e23b642d01aad"
+    },
+    "RL.family_iff": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3585,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "1081d5b81248d14278fe103799eb78678e24dd44a4c3530364ea837859a2433f"
+    },
+    "RL.fixed_iff_const": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3635,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "94774856c9e96351e7bae49f7b0eb03c977fe3b27137009db2c395e65529b0fe"
+    },
+    "RL.four_premises_insufficient": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3937,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "f161a0917a7388252982e6045ddb00222dfd4b2618a126f92b63c832a0743ddd"
+    },
+    "RL.premises_needed": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3589,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "2f7bdc8a0b543ee717fca26ab3fd81385d76a53f2900f24c2c2cb8817103c9d7"
+    },
+    "RL.reversal_iff_half": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3722,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "e56eb70d4c91b25076459fd7bb00de302bb2c644366afb556491160c812c6f9e"
+    },
+    "RL.rule_injective": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3266,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "26d4fe32684a54be71928cf3f32ffc6c01f42a743bf839c2e259e74660c734ac"
+    },
+    "RL.six_site_example": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 1808,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "02decef6b1aa357e28744464b9df8f5e5745bb3d938e80a26550126569c4ed7a"
+    },
+    "RL.stages_add": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 1771,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "3f7c204fdd8bf3d7e89694ee344f9510f71a308c021b77ff53740a683b603466"
+    },
+    "RL.stages_alt": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3938,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "8abe124826240fc9623ebf3b2bcf5b29f0680cebf136a7e161cf9d967be619ae"
+    },
+    "RL.stages_bounds": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3454,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "9bc6b6218467fbb5cc475d938ee4a1ef16fa52f5d2645a5ab73548229eb8df04"
+    },
+    "RL.stages_eq_pathSum": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3884,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "2e4252bb5d28848ef4c6e9f0e0db8747b21d113074f40101eaf22b48e72a2a82"
+    },
+    "RL.stages_periodic": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3231,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "b3b83c8aa4a58750a5da0eeb02e87b19d734d635539a34a6dcecfff59a21da1c"
+    },
+    "RL.stages_reflect": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3573,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "c03ab11fb07aaac701c46b7d937efe12f4b02e085d11cbf6a233678dfcb3c962"
+    },
+    "RL.total_stages": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 3633,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "3cc137ffa02a050cadb2638c57cd928f4cfa04d8916bd5274eccb33886f5c11c"
+    }
+   }
+  },
+  "RLHeat": {
+   "absent_targets": [],
+   "engines": {
+    "nanoda": {
+     "closure": {
+      "PASS": 27641
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 27641
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 3955424,
+      "timed_out": false,
+      "wall_s": 26.185
+     },
+     "status": "completed"
+    },
+    "nanoda-patched-candidate": {
+     "closure": {
+      "PASS": 27641
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 27641
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 4038988,
+      "timed_out": false,
+      "wall_s": 15.682
+     },
+     "status": "completed"
+    },
+    "oxilean": {
+     "closure": {
+      "PASS": 27641
+     },
+     "detail": "exit 0",
+     "local": {
+      "PASS": 27641
+     },
+     "not_pass": [],
+     "resources": {
+      "exit_code": 0,
+      "max_rss_kib_children": 3955424,
+      "timed_out": false,
+      "wall_s": 34.495
+     },
+     "status": "completed"
+    }
+   },
+   "export_bytes": 161546492,
+   "export_sha256": "1b39a315998105102b65e19f13531b5667e73da0b3b764e60d8f22426fabc871",
+   "kernel_disagreements": [],
+   "records": 27641,
+   "row_classes": {
+    "agree_pass": 27641
+   },
+   "targets": {
+    "RL.HeatSolution.nonpos": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 19342,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "6c8878e8758a365abbea93753f2da549d76a40692bdd32bb69c88b163dd89cfc"
+    },
+    "RL.HeatSolution.unique": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 19346,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "a27429ba379838e19d8b855d31092109b81b2fb01a3d6fec68751725f69f10d9"
+    },
+    "RL.heat_read_correct": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 7332,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "48065ba43243fbff20d1c9a18d45b8c9c30784c39bb7759779df39014b8962e1"
+    },
+    "RL.laplace_exact": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 6591,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "d3936826f3378694a72849044ba9226b4752a44499c12e408efcc7d864bbe08c"
+    },
+    "RL.loop_eq_folded": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 5383,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "b1e6dfd6ffacadc1b477d3477f755ae26c3d74cad7a8818850816e4818811e05"
+    },
+    "RL.mode_convergence": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 13530,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "d8022b8890c68dff2e78063656f28ea854409d9f3add0bb6686dae1ec67d788f"
+    },
+    "RL.no_exact_coefficient": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 16210,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "246936350ee99b8ee23f686720e20e59d222485059d0cd4fd09be1f1db6e7f0e"
+    },
+    "RL.no_stage_matches": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 27203,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "4a44927cf139132e1ffae03b5e1afc0510e6ac680adb58a148d88e3007e48987"
+    },
+    "RL.samples_initial": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 16048,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "53e75d167b2a3031059c3c9b1e25e5ba379e4e4c74e6ac5d8095233c2b2735f6"
+    },
+    "RL.second_deriv_nonpos": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 17267,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "ce73776a6d6c389d879b3f9c83e6183e9be5e52a11addd23b81e3ecbf1cf5c34"
+    },
+    "RL.six_sites": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 27204,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "6f8794db1cf20175b03b3a2a494935c7887412c8b8a608f674c06390dcebaa9d"
+    },
+    "RL.stepR_cast": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 7458,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "63a70c7fc5d8225d2ce0f19654b0049a7963c232b76adc701b08794672a43508"
+    },
+    "RL.stepR_mode": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 13025,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "c1825805dea66b61acdb818b393be7834d4381d4364ee355f031781fea805d51"
+    },
+    "RL.wave1_solution": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 26361,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "e535f9589c44ddfa70f92e195597f87aebb58d5b270cb045220d5202bce0515f"
+    },
+    "RL.wave_relation_exact": {
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "closure_records": 5017,
+     "outcome": {
+      "nanoda": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "nanoda-patched-candidate": {
+       "closure": "PASS",
+       "local": "PASS"
+      },
+      "oxilean": {
+       "closure": "PASS",
+       "local": "PASS"
+      }
+     },
+     "statement_closure_sha256": "5faeb89fea596421c2d131c0af66e210bd9d58cff3de089f11980838c082989b"
+    }
+   }
+  }
+ },
+ "ok": true
+}

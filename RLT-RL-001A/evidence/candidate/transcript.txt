@@ -1,0 +1,11 @@
+A_withdrawal         exit 0   52/52 PASS  0 FAIL  log identical  6.8s
+B_advection          exit 0   20/20 PASS  0 FAIL  log identical  10.6s
+C_wave               exit 0   36/36 PASS  0 FAIL  log identical  82.4s
+D_elliptic           exit 0   19/19 PASS  0 FAIL  log identical  6.1s
+E_heat               exit 0   24/24 PASS  0 FAIL  log identical  12.0s
+F_viscous            exit 0   21/21 PASS  0 FAIL  log identical  4.1s
+G_challenge          exit 0   30/30 PASS  0 FAIL  log identical  1.1s
+J_worked_examples    exit 0   32/32 PASS  0 FAIL  log identical  0.0s
+H_mutation_audit     exit 0   25/25 PASS  0 FAIL  log identical  1009.2s
+checks 259/259, faults caught 65, sources as registered -> REPRODUCED
+rc=0

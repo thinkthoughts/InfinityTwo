@@ -1,0 +1,94 @@
+Table H1 - injected faults
+  F.01 the rate enters the split with the wrong sign                  wave_core.py       C:FAIL  -> caught
+  F.02 the chain means left in the counts in each direction           wave_core.py       C:FAIL  -> caught
+  F.03 the two halves of the single chain not tied (odd M)            wave_core.py       C:FAIL  -> caught
+  F.04 both counts read from the same direction of transfer           wave_core.py       C:FAIL  -> caught
+  F.05 the half dropped from R                                        wave_core.py       C:FAIL  -> caught
+  F.06 the alternating edge part read without its sign per stage      wave_core.py       C:FAIL  -> caught
+  F.07 the rate at the uniform edge dropped                           wave_core.py       C:FAIL  -> caught
+  F.08 the capacity bound omits the rate at the uniform edge          wave_core.py       C:FAIL  -> caught
+  F.09 the split charged one operation short                          wave_core.py       C:FAIL  -> caught
+  F.10 the substrate bound loosened                                   wave_core.py       C:FAIL B:FAIL  -> caught
+  F.11 the Fibonacci brackets placed on the wrong sides of s          wave_core.py       C:FAIL B:FAIL  -> caught
+  F.12 the displacement misread (Q + 1)                               wave_core.py       B:FAIL A:pass  -> caught
+  F.13 each count carried by the neighbouring content                 wave_core.py       B:FAIL  -> caught
+  F.14 a continuum object enters the core                             wave_core.py       A:FAIL  -> caught
+  F.15 the source enters the held-ends reading with the wrong sign    elliptic_core.py   D:FAIL A:FAIL  -> caught
+  F.16 the first step set without the source                          elliptic_core.py   D:FAIL A:FAIL  -> caught
+  F.17 the source accumulated once, not twice                         elliptic_core.py   D:FAIL A:FAIL  -> caught
+  F.18 the separation of the held ends counted as N                   elliptic_core.py   D:FAIL A:FAIL  -> caught
+  F.19 the held-ends capacity bound omits the source                  elliptic_core.py   D:FAIL  -> caught
+  F.20 the held-ends reading charged one operation short per content  elliptic_core.py   D:FAIL  -> caught
+  F.21 a continuum object enters the held-ends core                   elliptic_core.py   A:FAIL  -> caught
+  F.22 the count divided unequally (both halves sent the same way)    exchange_core.py   E:FAIL A:FAIL  -> caught
+  F.23 paths counted in one direction only                            exchange_core.py   E:FAIL A:FAIL  -> caught
+  F.24 the path counts off by one in the recurrence                   exchange_core.py   E:FAIL A:FAIL  -> caught
+  F.25 the exchange reading charged too little per content            exchange_core.py   E:FAIL  -> caught
+  F.26 the viscous ratio taken across one adjacency (two parity chains) exchange_core.py   F:FAIL A:FAIL  -> caught
+  F.27 the viscous ratio inverted                                     exchange_core.py   F:FAIL A:FAIL  -> caught
+  F.28 the viscous ratio charged no division                          exchange_core.py   F:FAIL  -> caught
+  F.29 the guard on positive counts dropped                           exchange_core.py   F:FAIL  -> caught
+  F.30 a continuum object enters the exchange core                    exchange_core.py   A:FAIL  -> caught
+  F.31 the classical module borrows the core                          classical.py       C:FAIL  -> caught
+  F.32 upwind takes the downwind difference                           classical.py       B:FAIL  -> caught
+  F.33 the classical tridiagonal solver drops a held end              classical.py       D:FAIL  -> caught
+  F.34 the classical held source loses its factor 2                   classical.py       D:FAIL  -> caught
+  F.35 FTCS at r = 1/2 averages one neighbour twice                   classical.py       E:FAIL  -> caught
+  F.36 Crank-Nicolson drops the Sherman-Morrison correction           classical.py       E:FAIL  -> caught
+  F.37 the Hopf-Cole velocity with the wrong sign                     classical.py       F:FAIL  -> caught
+  F.38 the classical viscous scheme transports the wrong way          classical.py       F:FAIL  -> caught
+  F.39 the inviscid reference loses its time                          classical.py       F:FAIL  -> caught
+  F.40 leapfrog with the prior level added                            classical.py       C:FAIL  -> caught
+  F.41 the classical advection takes its data without the continuum   A_withdrawal.py    A:FAIL  -> caught
+  F.42 the construction table omits an item the reading consumes      A_withdrawal.py    A:FAIL  -> caught
+  F.43 the classical Poisson resolution swaps the halves of its Green function A_withdrawal.py    A:FAIL  -> caught
+  F.44 the classical heat kernel loses its normalization              A_withdrawal.py    A:FAIL  -> caught
+  F.45 the classical Hopf-Cole resolution renders the velocity with the wrong sign A_withdrawal.py    A:FAIL  -> caught
+  F.46 the independent advection route misreads the resolution        B_advection.py     B:FAIL  -> caught
+  F.47 the independent wave route adds the prior stage                C_wave.py          C:FAIL  -> caught
+  F.48 the independent elimination route drops a held end             D_elliptic.py      D:FAIL  -> caught
+  F.49 the no-stage route adds the prior stage                        D_elliptic.py      D:FAIL  -> caught
+  F.50 the independent exchange route sends both halves one way       E_heat.py          E:FAIL  -> caught
+  F.51 the independent viscous route takes the ratio inverted         F_viscous.py       F:FAIL  -> caught
+  F.52 the challenge misreads the Courant number the boundary forces  G_challenge.py     G:FAIL  -> caught
+  F.53 the Chebyshev recurrence loses its factor 2                    G_challenge.py     G:FAIL  -> caught
+  F.54 the stage matrix raised one power short                        G_challenge.py     G:FAIL  -> caught
+  F.55 the path enumeration reads one content off                     G_challenge.py     G:FAIL  -> caught
+  F.56 the energy identity loses its half                             G_challenge.py     G:FAIL  -> caught
+  F.57 the ledger recorder refuses instead of recording               G_challenge.py     G:FAIL  -> caught
+  F.58 the worked advection example takes its independent route in the reversed direction J_worked_examples.py J:FAIL  -> caught
+  F.59 the worked wave example steps with the prior stage added       J_worked_examples.py J:FAIL  -> caught
+  F.60 the worked held-ends elimination loses a held end              J_worked_examples.py J:FAIL  -> caught
+  F.61 the worked heat example enumerates its paths one content off   J_worked_examples.py J:FAIL  -> caught
+  F.62 the worked viscous relation loses its exchange factor          J_worked_examples.py J:FAIL  -> caught
+  F.63 a stated count of the worked Poisson example altered           J_worked_examples.py J:FAIL  -> caught
+  F.64 a stated count of the worked wave example altered              J_worked_examples.py J:FAIL  -> caught
+  F.65 the uniform chain mean left out of the wave reading            wave_core.py       J:FAIL C:FAIL  -> caught
+Table H2 - empty workload
+Table H3 - reproducibility
+Table H4 - verdicts. All of 25 checks pass.
+  [PASS] baseline: protocol A passes unmutated
+  [PASS] baseline: protocol B passes unmutated
+  [PASS] baseline: protocol C passes unmutated
+  [PASS] baseline: protocol D passes unmutated
+  [PASS] baseline: protocol E passes unmutated
+  [PASS] baseline: protocol F passes unmutated
+  [PASS] baseline: protocol G passes unmutated
+  [PASS] baseline: protocol J passes unmutated
+  [PASS] every injected fault is caught by a named protocol  (65 of 65)
+  [PASS] protocol A refuses an empty workload (exits non-zero)
+  [PASS] protocol B refuses an empty workload (exits non-zero)
+  [PASS] protocol C refuses an empty workload (exits non-zero)
+  [PASS] protocol D refuses an empty workload (exits non-zero)
+  [PASS] protocol E refuses an empty workload (exits non-zero)
+  [PASS] protocol F refuses an empty workload (exits non-zero)
+  [PASS] protocol G refuses an empty workload (exits non-zero)
+  [PASS] protocol J refuses an empty workload (exits non-zero)
+  [PASS] protocol A: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol B: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol C: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol D: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol E: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol F: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol G: log byte-identical across hash seeds 0, 1, random
+  [PASS] protocol J: log byte-identical across hash seeds 0, 1, random

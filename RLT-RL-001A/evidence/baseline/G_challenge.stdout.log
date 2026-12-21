@@ -1,0 +1,71 @@
+Table G1 - the continuum ledger: what each classical resolution cannot stand without, and what the boundary needs
+  use case   continuum objects reached                                                      transcendental   boundary items
+  advection  the derivative, the limit, rendered real magnitudes, the completed collection of points -                C, M, P, Q, V, k
+  wave       the derivative, the limit, rendered real magnitudes, the completed collection of points; the integral -                M, P, Q, V, V1, k
+  laplace    the derivative, the limit, rendered real magnitudes, the completed collection of points -                A, B, N, P, Q
+  poisson    the derivative, the limit, rendered real magnitudes, the completed collection of points; the integral -                A, B, G, N, P, Q
+  heat       the derivative, the limit, rendered real magnitudes, the completed collection of points; the integral exp, sqrt        M, P, Q, V, k
+  viscous    the derivative, the limit, rendered real magnitudes, the completed collection of points; the integral exp, sqrt        M, P, k, phi
+
+Table G2 - the moves: where the continuum hides, and the outcome once it is withdrawn (exact arithmetic)
+  use case   move                                               outcome  where the continuum hides / what was measured
+  advection  Discretize: upwind                                    2     the Courant number, a real ratio justified by the limit; moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3)
+  advection  Discretize: Lax-Wendroff                              2     the Courant number; moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3)
+  advection  Shift by Fourier modes                                1     e^{i n x}: a transcendental function, evaluated by its series; fails: transcendental functions (series)
+  wave       Discretize: leapfrog                                  2     the Courant number, and a starting rule for the first level; moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3)
+  wave       Method of lines + RK4                                 2     the time step, and the rate rendered from the data; moves with the parameter; equals the reading at none
+  wave       d'Alembert with the integral of the rate              1     the integral: a limit over the completed points; fails: the limit (continuation, R1)
+  wave       Chebyshev polynomials of the averaging operator       3     none: a finite path through the same boundary; equals the reading exactly
+  wave       Powers of the stage matrix, by repeated squaring      3     none: a finite path through the same boundary; equals the reading exactly
+  elliptic   Iterate: Jacobi                                       2     the sweep count; exact only in the limit of sweeps; moves with the parameter; equals the reading at none
+  elliptic   Iterate: Gauss-Seidel                                 2     the sweep count; moves with the parameter; equals the reading at none
+  elliptic   Iterate: SOR                                          2     the relaxation factor (the optimal one is transcendental) and the sweep count; moves with the parameter; equals the reading at none
+  elliptic   Green's function                                      1     the integral over the completed points; fails: the limit (continuation, R1)
+  elliptic   Eliminate: the tridiagonal (Thomas) solve             3     none: a finite path through the same boundary; equals the reading exactly
+  elliptic   Minimise the Dirichlet energy (P2 Def 11.2)           3     none: a finite path through the same boundary; equals the reading exactly
+  heat       Discretize: FTCS                                      2     the step ratio r, and a step restriction r <= 1/2 the equation does not supply; moves with the parameter; equals the reading only at 1/2, where it has become the reading (outcome 3)
+  heat       Discretize: Crank-Nicolson                            2     the step ratio r; moves with the parameter; equals the reading at none
+  heat       The heat kernel                                       1     exp: a transcendental function, and the integral over the completed points; fails: transcendental functions (series)
+  heat       Enumerate every path of k transfers                   3     none: a finite path through the same boundary; equals the reading exactly
+  heat       Powers of the exchange matrix, by repeated squaring    3     none: a finite path through the same boundary; equals the reading exactly
+  viscous    Hopf-Cole                                             1     exp and log, the heat-kernel integral, and the derivative; fails: transcendental functions (series)
+  viscous    Evaluate exp by its series in exact ratios            2     the series order: each order is a different potential; moves with the parameter; equals the reading at none
+  viscous    Discretize the velocity equation                      2     the spacing h = 2 pi / M, a real magnitude the defender must round; moves with the parameter; equals the reading at none
+  viscous    Step the ratio by the composition identity            3     none: a finite path through the same boundary; equals the reading exactly
+
+Table G3 - the truncations inside this archive's own classical stand-ins (floating point, as the classical methods compute)
+  heat kernel images m (A uses 3)    m = 0, 1, 2, 3           0.433393679525447  0.116422355788015  0.116421847827987  0.116421847827987
+  Simpson nodes n (A uses 2000)      n = 4, 6, 8, 2000        0.085809116841106  0.113747924779257  0.117060530517038  0.116421847827987
+  Hopf-Cole modes (F uses 200)       modes = 5, 10, 20, 200   0.315835700160847  0.372922867493967  0.372866577709874  0.372866577709875
+
+Table G4 - outputs and verdicts. All of 30 checks pass.
+  [PASS] G.1 every classical resolution reaches the derivative, the limit, real magnitudes and the completed points
+  [PASS] G.1 the integral enters at the wave, Poisson, heat and viscous rungs; transcendental functions at heat and viscous Burgers  (heat: exp, sqrt; viscous: exp, sqrt)
+  [PASS] G.1 no boundary item at any rung is a continuum object: counts, positions and the stage only  (advection: C, M, P, Q, V, k; wave: M, P, Q, V, V1, k; laplace: A, B, N, P, Q; poisson: A, B, G, N, P, Q; heat: M, P, Q, V, k; viscous: M, P, k, phi)
+  [PASS] G.2 advection: Discretize: upwind: outcome 2  (moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3))
+  [PASS] G.2 advection: Discretize: Lax-Wendroff: outcome 2  (moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3))
+  [PASS] G.2 advection: Shift by Fourier modes: outcome 1  (fails: transcendental functions (series))
+  [PASS] G.2 wave: Discretize: leapfrog: outcome 2  (moves with the parameter; equals the reading only at 1, where it has become the reading (outcome 3))
+  [PASS] G.2 wave: Method of lines + RK4: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 wave: d'Alembert with the integral of the rate: outcome 1  (fails: the limit (continuation, R1))
+  [PASS] G.2 wave: Chebyshev polynomials of the averaging operator: outcome 3  (equals the reading exactly)
+  [PASS] G.2 wave: Powers of the stage matrix, by repeated squaring: outcome 3  (equals the reading exactly)
+  [PASS] G.2 elliptic: Iterate: Jacobi: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 elliptic: Iterate: Gauss-Seidel: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 elliptic: Iterate: SOR: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 elliptic: Green's function: outcome 1  (fails: the limit (continuation, R1))
+  [PASS] G.2 elliptic: Eliminate: the tridiagonal (Thomas) solve: outcome 3  (equals the reading exactly)
+  [PASS] G.2 elliptic: Minimise the Dirichlet energy (P2 Def 11.2): outcome 3  (equals the reading exactly)
+  [PASS] G.2 heat: Discretize: FTCS: outcome 2  (moves with the parameter; equals the reading only at 1/2, where it has become the reading (outcome 3))
+  [PASS] G.2 heat: Discretize: Crank-Nicolson: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 heat: The heat kernel: outcome 1  (fails: transcendental functions (series))
+  [PASS] G.2 heat: Enumerate every path of k transfers: outcome 3  (equals the reading exactly)
+  [PASS] G.2 heat: Powers of the exchange matrix, by repeated squaring: outcome 3  (equals the reading exactly)
+  [PASS] G.2 viscous: Hopf-Cole: outcome 1  (fails: transcendental functions (series))
+  [PASS] G.2 viscous: Evaluate exp by its series in exact ratios: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 viscous: Discretize the velocity equation: outcome 2  (moves with the parameter; equals the reading at none)
+  [PASS] G.2 viscous: Step the ratio by the composition identity: outcome 3  (equals the reading exactly)
+  [PASS] G.3 there is no fourth outcome: every move fails, depends on what the problem does not fix, or becomes the reading  (23 moves: 5 fail, 11 depend on an unfixed parameter, 7 become the reading)
+  [PASS] G.4 FTCS at r = 1 leaves the capacity fixed by the asserted counts: the step restriction is a rule the equation does not supply  (max count 2.58e+09 against 30 asserted)
+  [PASS] G.4 exp by its series at a low order is not even a potential: some count is not positive, and the reading refuses it
+  [PASS] G.5 each truncation in this archive's classical stand-ins moves the classical answer; nothing in the problem fixes it  (the values chosen in A and F only exceed floating-point precision)

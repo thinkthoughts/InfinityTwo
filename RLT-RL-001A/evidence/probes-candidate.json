@@ -1,0 +1,214 @@
+{
+ "format": "rlt-rl-001a/probes/1",
+ "probes": {
+  "H-1": {
+   "reproduced": false,
+   "returned": {
+    "-1": null,
+    "-2": null,
+    "-3": null
+   },
+   "refused": {
+    "-1": "ValueError: the stage is a count: k >= 0",
+    "-2": "ValueError: the stage is a count: k >= 0",
+    "-3": "ValueError: the stage is a count: k >= 0"
+   },
+   "note": "the asserted total is 8; an all-zero configuration loses it"
+  },
+  "H-2": {
+   "reproduced": false,
+   "refused": "ValueError: one count at stage 1 per content",
+   "stage1_with_one_extra_count": null,
+   "asserted_stage1": [
+    "0",
+    "3",
+    "0",
+    "0",
+    "0",
+    "3"
+   ],
+   "equal_lengths_ok": true
+  },
+  "H-3": {
+   "reproduced": false,
+   "certified": {
+    "import math": true,
+    "import math, wave_core": false,
+    "import wave_core": false,
+    "from wave_core import wave_read": false
+   }
+  },
+  "H-4": {
+   "reproduced": false,
+   "fault": "path_weights returns 0 operations",
+   "exits": {
+    "A_withdrawal.py": 0,
+    "E_heat.py": 1,
+    "F_viscous.py": 0,
+    "J_worked_examples.py": 0
+   },
+   "failed": {
+    "E_heat.py": [
+     "E.9 the charge equals a recount of the one-pass form: one product per distinct weight, one sum per mirrored pair, one per further term  (120 rings, every stage)"
+    ]
+   }
+  },
+  "H-5": {
+   "reproduced": true,
+   "core_arguments": [
+    "V",
+    "k"
+   ],
+   "identical_from_V_and_k_alone": true,
+   "identical_with_positions_replaced_by_None": true,
+   "note": "Q rescales the answer; M = len(V); P is only counted"
+  },
+  "H-6": {
+   "reproduced": true,
+   "laplace_formula_in_exact_ratios_equals_reading": true,
+   "objects": {
+    "advection": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    },
+    "wave": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    },
+    "laplace": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    },
+    "poisson": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    },
+    "heat": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    },
+    "viscous": {
+     "same_answer": true,
+     "needed_with_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ],
+     "needed_without_self_check": [
+      "the derivative",
+      "the limit (continuation, R1)",
+      "rendered real magnitudes",
+      "the completed collection of points"
+     ]
+    }
+   },
+   "not_needed_once_the_self_check_is_removed": [
+    "advection",
+    "wave",
+    "laplace",
+    "poisson",
+    "heat"
+   ]
+  },
+  "H-7": {
+   "reproduced": true,
+   "departure_from_the_classical_solution": {
+    "wave": {
+     "archive": {
+      "64": 3.552713678800501e-15,
+      "128": 5.10702591327572e-15
+     },
+     "first difference": {
+      "64": 0.09237687541312056,
+      "128": 0.04570801338011127
+     },
+     "second-order start": {
+      "64": 0.007644871972315226,
+      "128": 0.0019075724602692912
+     }
+    },
+    "poisson": {
+     "archive": {
+      "63": 9.992007221626409e-15,
+      "127": 9.9253938401489e-14
+     },
+     "h^2 f(x)": {
+      "63": 0.0002547076490923561,
+      "127": 6.365079085818293e-05
+     }
+    },
+    "viscous (change of rendered velocity against the closed-form potential)": {
+     "archive": {
+      "64": 0.0,
+      "128": 0.0
+     },
+     "trapezoid sum of u0": {
+      "64": 0.0020104709261489382,
+      "128": 0.0005297154236429082
+     }
+    }
+   },
+   "note": "stage 1 is built from the two d'Alembert families, G from the closed-form hat integral of the source, phi0 from exp of the closed-form integral of u0"
+  },
+  "H-8": {
+   "reproduced": true,
+   "method": "T^(k-a) T^a V with a = 1, 2, 3",
+   "outcome": 0,
+   "detail": "unexpected: matches at [1, 2, 3]",
+   "equals_reading": [
+    true,
+    true,
+    true
+   ]
+  }
+ }
+}

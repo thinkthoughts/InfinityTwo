@@ -1,0 +1,57 @@
+Table J1 - the worked examples of The Method, as stated in the paper and confirmed below
+  advection        addresses at stage 4   (3, 5, 7, 1)
+  advection        counts carried         (3, -1, 0, 2)
+  wave             R = L                  (2, 0, -1, 0, -1, 0)
+  wave             stage 3                (0, 0, 0, 6, 0, 0)
+  wave             stage 6                (6, 0, 0, 0, 0, 0)
+  Laplace          reading                (2, 4, 6, 8, 10)
+  Poisson          steps                  (3, 1, 1, 3)
+  Poisson          reading                (0, 3, 4, 5, 8)
+  heat             reading at stage 3     (0, 3, 0, 2, 0, 3)
+  viscous Burgers  counts at stage 1      (3, 5, 3, 5, 3, 1)
+  viscous Burgers  ratios at stage 0      (1, 9, 1, 1/9, 1, 1)
+  viscous Burgers  ratios at stage 1      (5, 1, 1, 1, 1/5, 1)
+
+Table J2 - protocol mapping
+  J.0    | workload         | the six worked examples of The Method are stated and run
+  J.1    | advection        | P = (1,3,5,7), V = (3,-1,0,2), C:Q = 1:2, stage 4: three routes return the stated addresses and counts; 2M + 2 operations
+  J.2    | wave             | V = (6,0,0,0,0,0), V1 = (0,3,0,0,0,3): the stated chain means and split; three routes return the stated stages 3 and 6; 17M + 4 and 7M + 7 operations
+  J.3    | Laplace          | N = 3, A = 2, B = 10: three routes return the stated reading; N + 2 operations
+  J.4    | Poisson          | N = 3, A = 0, B = 8, G = (2,0,-2): the stated T, first step and steps; three routes return the stated reading; 4N + 3 operations
+  J.5    | heat             | V = (8,0,0,0,0,0), stage 3: the stated path counts; three routes return the stated reading; the total is kept
+  J.6    | viscous Burgers  | phi = (1,3,9,3,1,3), stage 1: the stated counts and ratios; three routes return the stated ratios; the stated value from the relation among the ratios
+  J.7    | faults           | one fault per example fails to return the stated answer
+
+Table J3 - outputs and verdicts. All of 32 checks pass.
+  [PASS] J.1 advection: the reading returns the stated addresses and counts  ((3, 5, 7, 1) carrying (3, -1, 0, 2))
+  [PASS] J.1 advection: the independent stage-by-stage route returns the same
+  [PASS] J.1 advection: four stages at 1:2 are one adjacency, and each content stands where the next one stood
+  [PASS] J.1 advection: the reading costs the stated 10 operations, 2M + 2
+  [PASS] J.2 wave: the split returns the stated R and L, and the stated chain means m(k) = 1 and c(k) = (-1)^k  (R = L = (2, 0, -1, 0, -1, 0))
+  [PASS] J.2 wave: the reading returns the stated stages 3 and 6  ((0, 0, 0, 6, 0, 0) and (6, 0, 0, 0, 0, 0))
+  [PASS] J.2 wave: the independent stage-by-stage route returns the same
+  [PASS] J.2 wave: the closed form on the stated counts returns the same, and at content 3, stage 3, it is 2 + 2 + 1 + 1 = 6
+  [PASS] J.2 wave: the split costs the stated 106 operations, 17M + 4, and each stage read 49, 7M + 7
+  [PASS] J.3 Laplace: the reading returns the stated counts, every step the stated 2  ((2, 4, 6, 8, 10))
+  [PASS] J.3 Laplace: exact elimination returns the same
+  [PASS] J.3 Laplace: the stated counts hold the ends and satisfy the law at every interior content
+  [PASS] J.3 Laplace: the reading costs the stated 5 operations, N + 2
+  [PASS] J.4 Poisson: the stated T = 4, first step 3 and steps (3, 1, 1, 3)  ((3, 1, 1, 3))
+  [PASS] J.4 Poisson: the reading returns the stated counts  ((0, 3, 4, 5, 8))
+  [PASS] J.4 Poisson: exact elimination returns the same
+  [PASS] J.4 Poisson: at each interior content twice the count less its two neighbours is the stated source: 2, 0, -2
+  [PASS] J.4 Poisson: the reading costs the stated 15 operations, 4N + 3
+  [PASS] J.5 heat: the reading returns the stated counts  ((0, 3, 0, 2, 0, 3))
+  [PASS] J.5 heat: the independent stage-by-stage exchange returns the same
+  [PASS] J.5 heat: every path enumerated returns the same; of 8 paths, 3 displace by +1, 3 by -1, 1 by +3 and 1 by -3, and the last two end at one content
+  [PASS] J.5 heat: the total is the stated 8 at stage 0 and at stage 3
+  [PASS] J.6 viscous: the reading returns the stated counts at stage 1 and the stated ratios at stages 0 and 1  ((5, 1, 1, 1, 1/5, 1))
+  [PASS] J.6 viscous: the independent stage-by-stage exchange, then the ratio, returns the same
+  [PASS] J.6 viscous: the relation among the stated ratios at stage 0 returns the stated ratios at stage 1, and at content 0 it is 1 x 10 / 2 = 5
+  [PASS] J.0 workload: the six worked examples of The Method are stated and run  (advection, wave, Laplace, Poisson, heat, viscous Burgers)
+  [PASS] J.7 fault caught: advection displaced in the reversed direction
+  [PASS] J.7 fault caught: the wave read with stage 1 taken as stage 0
+  [PASS] J.7 fault caught: Laplace with a held end dropped
+  [PASS] J.7 fault caught: Poisson with the source entering with the wrong sign
+  [PASS] J.7 fault caught: heat with both halves sent one way
+  [PASS] J.7 fault caught: viscous Burgers with the ratio inverted

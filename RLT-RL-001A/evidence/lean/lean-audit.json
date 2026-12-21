@@ -1,0 +1,211 @@
+{
+ "format": "rlt-rl-001a/lean-audit/1",
+ "modules": {
+  "RLCore": {
+   "build_exit": 0,
+   "source_sha256": "38a5598e2fd083a8f8d5e7242dbc6f08cbb9198342c300d7360e79627e6609bc",
+   "axioms": {
+    "RL.stages_eq_pathSum": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stages_add": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stages_periodic": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.total_stages": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stages_bounds": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stages_reflect": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.fixed_iff_const": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.rule_injective": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.family_iff": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.exchange_unique": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.constants_of_total": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.family_admissible": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.four_premises_insufficient": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.premises_needed": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.reversal_iff_half": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stages_alt": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.alternating_persists": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.six_site_example": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "missing": [],
+   "beyond_permitted": {},
+   "source_mentions": [],
+   "export": {
+    "exit": 0,
+    "bytes": 22881012,
+    "sha256": "505c3dddd9f03847d6a4a434b01c0a9fa9e53c15a309a91fd07de2f770317c67"
+   },
+   "status": "PASS"
+  },
+  "RLHeat": {
+   "build_exit": 0,
+   "source_sha256": "724e35f9fe9c24e1e6f821da9aab515acdb0911d948924234bed93a6d8fb5b4c",
+   "axioms": {
+    "RL.loop_eq_folded": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.heat_read_correct": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.second_deriv_nonpos": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.HeatSolution.nonpos": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.HeatSolution.unique": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.wave1_solution": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.samples_initial": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.no_stage_matches": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.six_sites": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stepR_cast": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.stepR_mode": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.mode_convergence": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.no_exact_coefficient": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.wave_relation_exact": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ],
+    "RL.laplace_exact": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "missing": [],
+   "beyond_permitted": {},
+   "source_mentions": [],
+   "export": {
+    "exit": 0,
+    "bytes": 161546492,
+    "sha256": "1b39a315998105102b65e19f13531b5667e73da0b3b764e60d8f22426fabc871"
+   },
+   "status": "PASS"
+  }
+ },
+ "controls": {
+  "N-5": {
+   "detected": true
+  },
+  "N-6": {
+   "detected": true,
+   "errors": 3
+  }
+ },
+ "lean": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+ "ok": true
+}

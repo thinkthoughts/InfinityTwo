@@ -1,0 +1,2100 @@
+{
+ "format": "rlt-rl-001a/comparators/1",
+ "python": "3.13.18",
+ "machine": "x86_64",
+ "limit_s": 60,
+ "all_exact_outputs_equal": true,
+ "N-2_detected": true,
+ "cells": [
+  {
+   "M": 6,
+   "k": 1,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 1.6e-05,
+     "runs": 5,
+     "peak_bytes": 1448,
+     "ram_ops": 17,
+     "word_ops": 14
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1.3e-05,
+     "runs": 5,
+     "peak_bytes": 1056,
+     "ram_ops": 12,
+     "word_ops": 6
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1e-05,
+     "runs": 5,
+     "peak_bytes": 1008,
+     "ram_ops": 16,
+     "word_ops": 13
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1e-05,
+     "runs": 5,
+     "peak_bytes": 908,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 7e-06,
+     "runs": 5,
+     "peak_bytes": 880,
+     "ram_ops": 17,
+     "word_ops": 14
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 6,
+   "k": 2,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 1.8e-05,
+     "runs": 5,
+     "peak_bytes": 1512,
+     "ram_ops": 35,
+     "word_ops": 29
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1.5e-05,
+     "runs": 5,
+     "peak_bytes": 1184,
+     "ram_ops": 24,
+     "word_ops": 12
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.2e-05,
+     "runs": 5,
+     "peak_bytes": 808,
+     "ram_ops": 34,
+     "word_ops": 29
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.4e-05,
+     "runs": 5,
+     "peak_bytes": 1140,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 9e-06,
+     "runs": 5,
+     "peak_bytes": 808,
+     "ram_ops": 35,
+     "word_ops": 29
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 6,
+   "k": 3,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 1.8e-05,
+     "runs": 5,
+     "peak_bytes": 1512,
+     "ram_ops": 36,
+     "word_ops": 30
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 2.2e-05,
+     "runs": 5,
+     "peak_bytes": 1184,
+     "ram_ops": 36,
+     "word_ops": 18
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.4e-05,
+     "runs": 5,
+     "peak_bytes": 808,
+     "ram_ops": 37,
+     "word_ops": 32
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.3e-05,
+     "runs": 5,
+     "peak_bytes": 1140,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 9e-06,
+     "runs": 5,
+     "peak_bytes": 808,
+     "ram_ops": 36,
+     "word_ops": 30
+    }
+   },
+   "largest_numerator_bits": 9
+  },
+  {
+   "M": 6,
+   "k": 10,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 2e-05,
+     "runs": 5,
+     "peak_bytes": 1992,
+     "ram_ops": 57,
+     "word_ops": 45
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 7e-05,
+     "runs": 5,
+     "peak_bytes": 1600,
+     "ram_ops": 120,
+     "word_ops": 60
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.8e-05,
+     "runs": 5,
+     "peak_bytes": 1128,
+     "ram_ops": 63,
+     "word_ops": 56
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.7e-05,
+     "runs": 5,
+     "peak_bytes": 1188,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.1e-05,
+     "runs": 5,
+     "peak_bytes": 1128,
+     "ram_ops": 57,
+     "word_ops": 45
+    }
+   },
+   "largest_numerator_bits": 16
+  },
+  {
+   "M": 6,
+   "k": 100,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 3.3e-05,
+     "runs": 5,
+     "peak_bytes": 2280,
+     "ram_ops": 285,
+     "word_ops": 375
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.000851,
+     "runs": 5,
+     "peak_bytes": 2040,
+     "ram_ops": 1200,
+     "word_ops": 828
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 3e-05,
+     "runs": 5,
+     "peak_bytes": 1328,
+     "ram_ops": 105,
+     "word_ops": 119
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.8e-05,
+     "runs": 5,
+     "peak_bytes": 1669,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 4.9e-05,
+     "runs": 5,
+     "peak_bytes": 1392,
+     "ram_ops": 285,
+     "word_ops": 375
+    }
+   },
+   "largest_numerator_bits": 106
+  },
+  {
+   "M": 6,
+   "k": 1000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.00025,
+     "runs": 5,
+     "peak_bytes": 5020,
+     "ram_ops": 2538,
+     "word_ops": 23765
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.01234,
+     "runs": 5,
+     "peak_bytes": 5212,
+     "ram_ops": 12000,
+     "word_ops": 50100
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 5e-05,
+     "runs": 5,
+     "peak_bytes": 3752,
+     "ram_ops": 153,
+     "word_ops": 1055
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 7.8e-05,
+     "runs": 5,
+     "peak_bytes": 5692,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000574,
+     "runs": 5,
+     "peak_bytes": 3784,
+     "ram_ops": 2538,
+     "word_ops": 23765
+    }
+   },
+   "largest_numerator_bits": 1006
+  },
+  {
+   "M": 6,
+   "k": 10000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.010939,
+     "runs": 5,
+     "peak_bytes": 32620,
+     "ram_ops": 25042,
+     "word_ops": 2266043
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.501654,
+     "runs": 5,
+     "peak_bytes": 37612,
+     "ram_ops": 120000,
+     "word_ops": 4719408
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000196,
+     "runs": 5,
+     "peak_bytes": 27752,
+     "ram_ops": 202,
+     "word_ops": 55100
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000425,
+     "runs": 5,
+     "peak_bytes": 60788,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.01427,
+     "runs": 5,
+     "peak_bytes": 27784,
+     "ram_ops": 25042,
+     "word_ops": 2266043
+    }
+   },
+   "largest_numerator_bits": 10006
+  },
+  {
+   "M": 6,
+   "k": 100000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.949543,
+     "runs": 5,
+     "peak_bytes": 308620,
+     "ram_ops": 250045,
+     "word_ops": 225535773
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 41.037523,
+     "runs": 1,
+     "ram_ops": 1200000,
+     "word_ops": 469068792
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.004346,
+     "runs": 5,
+     "peak_bytes": 267752,
+     "ram_ops": 244,
+     "word_ops": 4941314
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.010759,
+     "runs": 5,
+     "peak_bytes": 615567,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.994385,
+     "runs": 5,
+     "peak_bytes": 267784,
+     "ram_ops": 250045,
+     "word_ops": 225535773
+    }
+   },
+   "largest_numerator_bits": 100006
+  },
+  {
+   "M": 8,
+   "k": 1,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 1.6e-05,
+     "runs": 5,
+     "peak_bytes": 1752,
+     "ram_ops": 21,
+     "word_ops": 18
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1e-05,
+     "runs": 5,
+     "peak_bytes": 1264,
+     "ram_ops": 16,
+     "word_ops": 8
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 8e-06,
+     "runs": 5,
+     "peak_bytes": 968,
+     "ram_ops": 20,
+     "word_ops": 17
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.1e-05,
+     "runs": 5,
+     "peak_bytes": 992,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 8e-06,
+     "runs": 5,
+     "peak_bytes": 968,
+     "ram_ops": 21,
+     "word_ops": 18
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 8,
+   "k": 2,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 2.6e-05,
+     "runs": 5,
+     "peak_bytes": 1800,
+     "ram_ops": 43,
+     "word_ops": 37
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1.9e-05,
+     "runs": 5,
+     "peak_bytes": 1440,
+     "ram_ops": 32,
+     "word_ops": 16
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.3e-05,
+     "runs": 5,
+     "peak_bytes": 936,
+     "ram_ops": 42,
+     "word_ops": 37
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.6e-05,
+     "runs": 5,
+     "peak_bytes": 1212,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.1e-05,
+     "runs": 5,
+     "peak_bytes": 936,
+     "ram_ops": 43,
+     "word_ops": 37
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 8,
+   "k": 3,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 2.5e-05,
+     "runs": 5,
+     "peak_bytes": 1768,
+     "ram_ops": 53,
+     "word_ops": 46
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 2.7e-05,
+     "runs": 5,
+     "peak_bytes": 1440,
+     "ram_ops": 48,
+     "word_ops": 24
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.5e-05,
+     "runs": 5,
+     "peak_bytes": 936,
+     "ram_ops": 53,
+     "word_ops": 47
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.8e-05,
+     "runs": 5,
+     "peak_bytes": 1212,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.2e-05,
+     "runs": 5,
+     "peak_bytes": 936,
+     "ram_ops": 53,
+     "word_ops": 46
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 8,
+   "k": 10,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 3e-05,
+     "runs": 5,
+     "peak_bytes": 1800,
+     "ram_ops": 82,
+     "word_ops": 69
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 8.8e-05,
+     "runs": 5,
+     "peak_bytes": 1440,
+     "ram_ops": 160,
+     "word_ops": 80
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.4e-05,
+     "runs": 5,
+     "peak_bytes": 1064,
+     "ram_ops": 98,
+     "word_ops": 90
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.3e-05,
+     "runs": 5,
+     "peak_bytes": 1262,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.6e-05,
+     "runs": 5,
+     "peak_bytes": 1064,
+     "ram_ops": 82,
+     "word_ops": 69
+    }
+   },
+   "largest_numerator_bits": 10
+  },
+  {
+   "M": 8,
+   "k": 100,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 4.6e-05,
+     "runs": 5,
+     "peak_bytes": 2496,
+     "ram_ops": 310,
+     "word_ops": 421
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.001013,
+     "runs": 5,
+     "peak_bytes": 2308,
+     "ram_ops": 1600,
+     "word_ops": 1108
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 4.7e-05,
+     "runs": 5,
+     "peak_bytes": 1664,
+     "ram_ops": 180,
+     "word_ops": 221
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 3.8e-05,
+     "runs": 5,
+     "peak_bytes": 1913,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 5.4e-05,
+     "runs": 5,
+     "peak_bytes": 1728,
+     "ram_ops": 310,
+     "word_ops": 421
+    }
+   },
+   "largest_numerator_bits": 55
+  },
+  {
+   "M": 8,
+   "k": 1000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000257,
+     "runs": 5,
+     "peak_bytes": 4052,
+     "ram_ops": 2563,
+     "word_ops": 24118
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.013579,
+     "runs": 5,
+     "peak_bytes": 4380,
+     "ram_ops": 16000,
+     "word_ops": 66860
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 8.5e-05,
+     "runs": 5,
+     "peak_bytes": 4132,
+     "ram_ops": 261,
+     "word_ops": 1973
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 9.6e-05,
+     "runs": 5,
+     "peak_bytes": 7632,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000585,
+     "runs": 5,
+     "peak_bytes": 4132,
+     "ram_ops": 2563,
+     "word_ops": 24118
+    }
+   },
+   "largest_numerator_bits": 505
+  },
+  {
+   "M": 8,
+   "k": 10000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.01118,
+     "runs": 5,
+     "peak_bytes": 19652,
+     "ram_ops": 25067,
+     "word_ops": 2269487
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.384453,
+     "runs": 5,
+     "peak_bytes": 25336,
+     "ram_ops": 160000,
+     "word_ops": 6293168
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.001037,
+     "runs": 5,
+     "peak_bytes": 28132,
+     "ram_ops": 340,
+     "word_ops": 94011
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.001446,
+     "runs": 5,
+     "peak_bytes": 80180,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.015094,
+     "runs": 5,
+     "peak_bytes": 28132,
+     "ram_ops": 25067,
+     "word_ops": 2269487
+    }
+   },
+   "largest_numerator_bits": 5005
+  },
+  {
+   "M": 8,
+   "k": 100000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.956739,
+     "runs": 5,
+     "peak_bytes": 232776,
+     "ram_ops": 250070,
+     "word_ops": 225570012
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 27.734664,
+     "runs": 1,
+     "ram_ops": 1600000,
+     "word_ops": 625431304
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.029465,
+     "runs": 5,
+     "peak_bytes": 596221,
+     "ram_ops": 422,
+     "word_ops": 8257343
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.036299,
+     "runs": 5,
+     "peak_bytes": 805995,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.016145,
+     "runs": 5,
+     "peak_bytes": 596157,
+     "ram_ops": 250070,
+     "word_ops": 225570012
+    }
+   },
+   "largest_numerator_bits": 50005
+  },
+  {
+   "M": 16,
+   "k": 1,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 2.9e-05,
+     "runs": 5,
+     "peak_bytes": 3272,
+     "ram_ops": 37,
+     "word_ops": 34
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1.9e-05,
+     "runs": 5,
+     "peak_bytes": 2336,
+     "ram_ops": 32,
+     "word_ops": 16
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.4e-05,
+     "runs": 5,
+     "peak_bytes": 1736,
+     "ram_ops": 36,
+     "word_ops": 33
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.8e-05,
+     "runs": 5,
+     "peak_bytes": 2513,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.2e-05,
+     "runs": 5,
+     "peak_bytes": 1736,
+     "ram_ops": 37,
+     "word_ops": 34
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 16,
+   "k": 2,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 3.9e-05,
+     "runs": 5,
+     "peak_bytes": 3272,
+     "ram_ops": 75,
+     "word_ops": 69
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 3.5e-05,
+     "runs": 5,
+     "peak_bytes": 2560,
+     "ram_ops": 64,
+     "word_ops": 32
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.1e-05,
+     "runs": 5,
+     "peak_bytes": 1672,
+     "ram_ops": 74,
+     "word_ops": 69
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.7e-05,
+     "runs": 5,
+     "peak_bytes": 2877,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 2.2e-05,
+     "runs": 5,
+     "peak_bytes": 1672,
+     "ram_ops": 75,
+     "word_ops": 69
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 16,
+   "k": 3,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 4.6e-05,
+     "runs": 5,
+     "peak_bytes": 3272,
+     "ram_ops": 93,
+     "word_ops": 86
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 5.4e-05,
+     "runs": 5,
+     "peak_bytes": 2560,
+     "ram_ops": 96,
+     "word_ops": 48
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 2.5e-05,
+     "runs": 5,
+     "peak_bytes": 1736,
+     "ram_ops": 93,
+     "word_ops": 87
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 3.1e-05,
+     "runs": 5,
+     "peak_bytes": 2877,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 2e-05,
+     "runs": 5,
+     "peak_bytes": 1736,
+     "ram_ops": 93,
+     "word_ops": 86
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 16,
+   "k": 10,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.0001,
+     "runs": 5,
+     "peak_bytes": 3784,
+     "ram_ops": 230,
+     "word_ops": 213
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.000176,
+     "runs": 5,
+     "peak_bytes": 2976,
+     "ram_ops": 320,
+     "word_ops": 160
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 5.5e-05,
+     "runs": 5,
+     "peak_bytes": 2280,
+     "ram_ops": 272,
+     "word_ops": 260
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 6.2e-05,
+     "runs": 5,
+     "peak_bytes": 2967,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 4.4e-05,
+     "runs": 5,
+     "peak_bytes": 2216,
+     "ram_ops": 230,
+     "word_ops": 213
+    }
+   },
+   "largest_numerator_bits": 13
+  },
+  {
+   "M": 16,
+   "k": 100,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000153,
+     "runs": 5,
+     "peak_bytes": 5076,
+     "ram_ops": 458,
+     "word_ops": 669
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.002279,
+     "runs": 5,
+     "peak_bytes": 4624,
+     "ram_ops": 3200,
+     "word_ops": 2200
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000129,
+     "runs": 5,
+     "peak_bytes": 3248,
+     "ram_ops": 586,
+     "word_ops": 771
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 9.6e-05,
+     "runs": 5,
+     "peak_bytes": 4482,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 8.7e-05,
+     "runs": 5,
+     "peak_bytes": 3248,
+     "ram_ops": 458,
+     "word_ops": 669
+    }
+   },
+   "largest_numerator_bits": 80
+  },
+  {
+   "M": 16,
+   "k": 1000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000618,
+     "runs": 5,
+     "peak_bytes": 9824,
+     "ram_ops": 2711,
+     "word_ops": 25822
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.054469,
+     "runs": 5,
+     "peak_bytes": 10584,
+     "ram_ops": 32000,
+     "word_ops": 133480
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000298,
+     "runs": 5,
+     "peak_bytes": 8464,
+     "ram_ops": 910,
+     "word_ops": 7432
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000288,
+     "runs": 5,
+     "peak_bytes": 18920,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000671,
+     "runs": 5,
+     "peak_bytes": 8464,
+     "ram_ops": 2711,
+     "word_ops": 25822
+    }
+   },
+   "largest_numerator_bits": 755
+  },
+  {
+   "M": 16,
+   "k": 10000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.017553,
+     "runs": 5,
+     "peak_bytes": 58132,
+     "ram_ops": 25215,
+     "word_ops": 2285823
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 5.64084,
+     "runs": 1,
+     "ram_ops": 320000,
+     "word_ops": 12583840
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.003321,
+     "runs": 5,
+     "peak_bytes": 60676,
+     "ram_ops": 1213,
+     "word_ops": 342327
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.004711,
+     "runs": 5,
+     "peak_bytes": 187732,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.01694,
+     "runs": 5,
+     "peak_bytes": 60676,
+     "ram_ops": 25215,
+     "word_ops": 2285823
+    }
+   },
+   "largest_numerator_bits": 7505
+  },
+  {
+   "M": 16,
+   "k": 100000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 1.267212,
+     "runs": 5,
+     "peak_bytes": 901471,
+     "ram_ops": 250218,
+     "word_ops": 225732348
+    },
+    "stepping": {
+     "status": "TIMEOUT"
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.131774,
+     "runs": 5,
+     "peak_bytes": 892186,
+     "ram_ops": 1540,
+     "word_ops": 29765847
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.187466,
+     "runs": 5,
+     "peak_bytes": 1876115,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.101627,
+     "runs": 5,
+     "peak_bytes": 1134721,
+     "ram_ops": 250218,
+     "word_ops": 225732348
+    }
+   },
+   "largest_numerator_bits": 75005
+  },
+  {
+   "M": 64,
+   "k": 1,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000104,
+     "runs": 5,
+     "peak_bytes": 12168,
+     "ram_ops": 133,
+     "word_ops": 130
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 7.4e-05,
+     "runs": 5,
+     "peak_bytes": 8512,
+     "ram_ops": 128,
+     "word_ops": 64
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 4.7e-05,
+     "runs": 5,
+     "peak_bytes": 6472,
+     "ram_ops": 132,
+     "word_ops": 129
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 6.5e-05,
+     "runs": 5,
+     "peak_bytes": 8801,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 4.1e-05,
+     "runs": 5,
+     "peak_bytes": 6472,
+     "ram_ops": 133,
+     "word_ops": 130
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 64,
+   "k": 2,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000148,
+     "runs": 5,
+     "peak_bytes": 12280,
+     "ram_ops": 267,
+     "word_ops": 261
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.000137,
+     "runs": 5,
+     "peak_bytes": 9696,
+     "ram_ops": 256,
+     "word_ops": 128
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 6.9e-05,
+     "runs": 5,
+     "peak_bytes": 6792,
+     "ram_ops": 266,
+     "word_ops": 261
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 9.8e-05,
+     "runs": 5,
+     "peak_bytes": 10029,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 6e-05,
+     "runs": 5,
+     "peak_bytes": 6792,
+     "ram_ops": 267,
+     "word_ops": 261
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 64,
+   "k": 3,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000175,
+     "runs": 5,
+     "peak_bytes": 12424,
+     "ram_ops": 333,
+     "word_ops": 326
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.00021,
+     "runs": 5,
+     "peak_bytes": 9952,
+     "ram_ops": 384,
+     "word_ops": 192
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 8.8e-05,
+     "runs": 5,
+     "peak_bytes": 7048,
+     "ram_ops": 333,
+     "word_ops": 327
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000117,
+     "runs": 5,
+     "peak_bytes": 10029,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 7.3e-05,
+     "runs": 5,
+     "peak_bytes": 7048,
+     "ram_ops": 333,
+     "word_ops": 326
+    }
+   },
+   "largest_numerator_bits": 9
+  },
+  {
+   "M": 64,
+   "k": 10,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000478,
+     "runs": 5,
+     "peak_bytes": 14952,
+     "ram_ops": 1065,
+     "word_ops": 1045
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.00072,
+     "runs": 5,
+     "peak_bytes": 13920,
+     "ram_ops": 1280,
+     "word_ops": 640
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000214,
+     "runs": 5,
+     "peak_bytes": 9832,
+     "ram_ops": 1104,
+     "word_ops": 1089
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000262,
+     "runs": 5,
+     "peak_bytes": 10319,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000189,
+     "runs": 5,
+     "peak_bytes": 9832,
+     "ram_ops": 1065,
+     "word_ops": 1045
+    }
+   },
+   "largest_numerator_bits": 15
+  },
+  {
+   "M": 64,
+   "k": 100,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.002103,
+     "runs": 5,
+     "peak_bytes": 19428,
+     "ram_ops": 3362,
+     "word_ops": 5517
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.009581,
+     "runs": 5,
+     "peak_bytes": 18660,
+     "ram_ops": 12800,
+     "word_ops": 8863
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.001117,
+     "runs": 5,
+     "peak_bytes": 12164,
+     "ram_ops": 5975,
+     "word_ops": 9040
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000774,
+     "runs": 5,
+     "peak_bytes": 16466,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000618,
+     "runs": 5,
+     "peak_bytes": 12164,
+     "ram_ops": 3362,
+     "word_ops": 5517
+    }
+   },
+   "largest_numerator_bits": 100
+  },
+  {
+   "M": 64,
+   "k": 1000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.00802,
+     "runs": 5,
+     "peak_bytes": 41576,
+     "ram_ops": 5615,
+     "word_ops": 58222
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.269422,
+     "runs": 5,
+     "peak_bytes": 47632,
+     "ram_ops": 128000,
+     "word_ops": 534705
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.002675,
+     "runs": 5,
+     "peak_bytes": 34532,
+     "ram_ops": 11268,
+     "word_ops": 111498
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.002114,
+     "runs": 5,
+     "peak_bytes": 89484,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.001589,
+     "runs": 5,
+     "peak_bytes": 34532,
+     "ram_ops": 5615,
+     "word_ops": 58222
+    }
+   },
+   "largest_numerator_bits": 943
+  },
+  {
+   "M": 64,
+   "k": 10000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.146936,
+     "runs": 5,
+     "peak_bytes": 265104,
+     "ram_ops": 28119,
+     "word_ops": 2595680
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 33.577389,
+     "runs": 1,
+     "ram_ops": 1280000,
+     "word_ops": 50345169
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.02244,
+     "runs": 5,
+     "peak_bytes": 259084,
+     "ram_ops": 16128,
+     "word_ops": 5028152
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.033493,
+     "runs": 5,
+     "peak_bytes": 859544,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.025233,
+     "runs": 5,
+     "peak_bytes": 259084,
+     "ram_ops": 28119,
+     "word_ops": 2595680
+    }
+   },
+   "largest_numerator_bits": 9380
+  },
+  {
+   "M": 64,
+   "k": 100000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 7.895876,
+     "runs": 1,
+     "ram_ops": 253122,
+     "word_ops": 228809085
+    },
+    "stepping": {
+     "status": "TIMEOUT"
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.958665,
+     "runs": 5,
+     "peak_bytes": 2504764,
+     "ram_ops": 21212,
+     "word_ops": 437089277
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 1.403613,
+     "runs": 5,
+     "peak_bytes": 8562019,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 1.616085,
+     "runs": 5,
+     "peak_bytes": 2504764,
+     "ram_ops": 253122,
+     "word_ops": 228809085
+    }
+   },
+   "largest_numerator_bits": 93755
+  },
+  {
+   "M": 256,
+   "k": 1,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.000419,
+     "runs": 5,
+     "peak_bytes": 47464,
+     "ram_ops": 517,
+     "word_ops": 514
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.00028,
+     "runs": 5,
+     "peak_bytes": 32960,
+     "ram_ops": 512,
+     "word_ops": 256
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000186,
+     "runs": 5,
+     "peak_bytes": 24616,
+     "ram_ops": 516,
+     "word_ops": 513
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000243,
+     "runs": 5,
+     "peak_bytes": 34049,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000165,
+     "runs": 5,
+     "peak_bytes": 24616,
+     "ram_ops": 517,
+     "word_ops": 514
+    }
+   },
+   "largest_numerator_bits": 7
+  },
+  {
+   "M": 256,
+   "k": 2,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.00061,
+     "runs": 5,
+     "peak_bytes": 47608,
+     "ram_ops": 1035,
+     "word_ops": 1029
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.000559,
+     "runs": 5,
+     "peak_bytes": 36960,
+     "ram_ops": 1024,
+     "word_ops": 512
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000285,
+     "runs": 5,
+     "peak_bytes": 25064,
+     "ram_ops": 1034,
+     "word_ops": 1029
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000401,
+     "runs": 5,
+     "peak_bytes": 38893,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000261,
+     "runs": 5,
+     "peak_bytes": 25064,
+     "ram_ops": 1035,
+     "word_ops": 1029
+    }
+   },
+   "largest_numerator_bits": 8
+  },
+  {
+   "M": 256,
+   "k": 3,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.00071,
+     "runs": 5,
+     "peak_bytes": 47976,
+     "ram_ops": 1293,
+     "word_ops": 1286
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.000824,
+     "runs": 5,
+     "peak_bytes": 37472,
+     "ram_ops": 1536,
+     "word_ops": 768
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000341,
+     "runs": 5,
+     "peak_bytes": 25864,
+     "ram_ops": 1293,
+     "word_ops": 1287
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.00045,
+     "runs": 5,
+     "peak_bytes": 38893,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000303,
+     "runs": 5,
+     "peak_bytes": 25864,
+     "ram_ops": 1293,
+     "word_ops": 1286
+    }
+   },
+   "largest_numerator_bits": 9
+  },
+  {
+   "M": 256,
+   "k": 10,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.001858,
+     "runs": 5,
+     "peak_bytes": 58440,
+     "ram_ops": 4137,
+     "word_ops": 4117
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.002814,
+     "runs": 5,
+     "peak_bytes": 55456,
+     "ram_ops": 5120,
+     "word_ops": 2560
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.000828,
+     "runs": 5,
+     "peak_bytes": 39240,
+     "ram_ops": 4176,
+     "word_ops": 4161
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.001037,
+     "runs": 5,
+     "peak_bytes": 39975,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.000765,
+     "runs": 5,
+     "peak_bytes": 39240,
+     "ram_ops": 4137,
+     "word_ops": 4117
+    }
+   },
+   "largest_numerator_bits": 16
+  },
+  {
+   "M": 256,
+   "k": 100,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.025329,
+     "runs": 5,
+     "peak_bytes": 73604,
+     "ram_ops": 39015,
+     "word_ops": 60236
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 0.037882,
+     "runs": 5,
+     "peak_bytes": 74200,
+     "ram_ops": 51200,
+     "word_ops": 35395
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.007855,
+     "runs": 5,
+     "peak_bytes": 48064,
+     "ram_ops": 43915,
+     "word_ops": 66774
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.007687,
+     "runs": 5,
+     "peak_bytes": 55814,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.006722,
+     "runs": 5,
+     "peak_bytes": 48064,
+     "ram_ops": 39015,
+     "word_ops": 60236
+    }
+   },
+   "largest_numerator_bits": 105
+  },
+  {
+   "M": 256,
+   "k": 1000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 0.125481,
+     "runs": 5,
+     "peak_bytes": 167196,
+     "ram_ops": 51791,
+     "word_ops": 567982
+    },
+    "stepping": {
+     "status": "EXACT",
+     "cpu_s": 1.104357,
+     "runs": 5,
+     "peak_bytes": 193248,
+     "ram_ops": 512000,
+     "word_ops": 2133813
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.028682,
+     "runs": 5,
+     "peak_bytes": 140388,
+     "ram_ops": 130058,
+     "word_ops": 1683311
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.020011,
+     "runs": 5,
+     "peak_bytes": 375700,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.011744,
+     "runs": 5,
+     "peak_bytes": 140388,
+     "ram_ops": 51791,
+     "word_ops": 567982
+    }
+   },
+   "largest_numerator_bits": 989
+  },
+  {
+   "M": 256,
+   "k": 10000,
+   "methods": {
+    "reading": {
+     "status": "EXACT",
+     "cpu_s": 2.212161,
+     "runs": 5,
+     "peak_bytes": 1081608,
+     "ram_ops": 74295,
+     "word_ops": 7464032
+    },
+    "stepping": {
+     "status": "TIMEOUT"
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.305819,
+     "runs": 5,
+     "peak_bytes": 1054324,
+     "ram_ops": 208925,
+     "word_ops": 78717964
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 0.312718,
+     "runs": 5,
+     "peak_bytes": 3594416,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 0.068439,
+     "runs": 5,
+     "peak_bytes": 1054324,
+     "ram_ops": 74295,
+     "word_ops": 7464032
+    }
+   },
+   "largest_numerator_bits": 9848
+  },
+  {
+   "M": 256,
+   "k": 100000,
+   "methods": {
+    "reading": {
+     "status": "TIMEOUT"
+    },
+    "stepping": {
+     "status": "TIMEOUT"
+    },
+    "squaring": {
+     "status": "EXACT",
+     "cpu_s": 8.68528,
+     "runs": 1,
+     "ram_ops": 289467,
+     "word_ops": 6836530492
+    },
+    "packed squaring": {
+     "status": "EXACT",
+     "cpu_s": 10.709657,
+     "runs": 1,
+     "ram_ops": null,
+     "word_ops": null
+    },
+    "reading, common denominator": {
+     "status": "EXACT",
+     "cpu_s": 3.15661,
+     "runs": 5,
+     "peak_bytes": 10211792,
+     "ram_ops": 299298,
+     "word_ops": 277139684
+    }
+   },
+   "largest_numerator_bits": 98441
+  }
+ ],
+ "ram_counterexamples": [
+  {
+   "M": 6,
+   "k": 1,
+   "method": "stepping",
+   "ram_ops": 12,
+   "reading_ram_ops": 17
+  },
+  {
+   "M": 6,
+   "k": 1,
+   "method": "squaring",
+   "ram_ops": 16,
+   "reading_ram_ops": 17
+  },
+  {
+   "M": 6,
+   "k": 2,
+   "method": "stepping",
+   "ram_ops": 24,
+   "reading_ram_ops": 35
+  },
+  {
+   "M": 6,
+   "k": 2,
+   "method": "squaring",
+   "ram_ops": 34,
+   "reading_ram_ops": 35
+  },
+  {
+   "M": 6,
+   "k": 100,
+   "method": "squaring",
+   "ram_ops": 105,
+   "reading_ram_ops": 285
+  },
+  {
+   "M": 6,
+   "k": 1000,
+   "method": "squaring",
+   "ram_ops": 153,
+   "reading_ram_ops": 2538
+  },
+  {
+   "M": 6,
+   "k": 10000,
+   "method": "squaring",
+   "ram_ops": 202,
+   "reading_ram_ops": 25042
+  },
+  {
+   "M": 6,
+   "k": 100000,
+   "method": "squaring",
+   "ram_ops": 244,
+   "reading_ram_ops": 250045
+  },
+  {
+   "M": 8,
+   "k": 1,
+   "method": "stepping",
+   "ram_ops": 16,
+   "reading_ram_ops": 21
+  },
+  {
+   "M": 8,
+   "k": 1,
+   "method": "squaring",
+   "ram_ops": 20,
+   "reading_ram_ops": 21
+  },
+  {
+   "M": 8,
+   "k": 2,
+   "method": "stepping",
+   "ram_ops": 32,
+   "reading_ram_ops": 43
+  },
+  {
+   "M": 8,
+   "k": 2,
+   "method": "squaring",
+   "ram_ops": 42,
+   "reading_ram_ops": 43
+  },
+  {
+   "M": 8,
+   "k": 3,
+   "method": "stepping",
+   "ram_ops": 48,
+   "reading_ram_ops": 53
+  },
+  {
+   "M": 8,
+   "k": 100,
+   "method": "squaring",
+   "ram_ops": 180,
+   "reading_ram_ops": 310
+  },
+  {
+   "M": 8,
+   "k": 1000,
+   "method": "squaring",
+   "ram_ops": 261,
+   "reading_ram_ops": 2563
+  },
+  {
+   "M": 8,
+   "k": 10000,
+   "method": "squaring",
+   "ram_ops": 340,
+   "reading_ram_ops": 25067
+  },
+  {
+   "M": 8,
+   "k": 100000,
+   "method": "squaring",
+   "ram_ops": 422,
+   "reading_ram_ops": 250070
+  },
+  {
+   "M": 16,
+   "k": 1,
+   "method": "stepping",
+   "ram_ops": 32,
+   "reading_ram_ops": 37
+  },
+  {
+   "M": 16,
+   "k": 1,
+   "method": "squaring",
+   "ram_ops": 36,
+   "reading_ram_ops": 37
+  },
+  {
+   "M": 16,
+   "k": 2,
+   "method": "stepping",
+   "ram_ops": 64,
+   "reading_ram_ops": 75
+  },
+  {
+   "M": 16,
+   "k": 2,
+   "method": "squaring",
+   "ram_ops": 74,
+   "reading_ram_ops": 75
+  },
+  {
+   "M": 16,
+   "k": 1000,
+   "method": "squaring",
+   "ram_ops": 910,
+   "reading_ram_ops": 2711
+  },
+  {
+   "M": 16,
+   "k": 10000,
+   "method": "squaring",
+   "ram_ops": 1213,
+   "reading_ram_ops": 25215
+  },
+  {
+   "M": 16,
+   "k": 100000,
+   "method": "squaring",
+   "ram_ops": 1540,
+   "reading_ram_ops": 250218
+  },
+  {
+   "M": 64,
+   "k": 1,
+   "method": "stepping",
+   "ram_ops": 128,
+   "reading_ram_ops": 133
+  },
+  {
+   "M": 64,
+   "k": 1,
+   "method": "squaring",
+   "ram_ops": 132,
+   "reading_ram_ops": 133
+  },
+  {
+   "M": 64,
+   "k": 2,
+   "method": "stepping",
+   "ram_ops": 256,
+   "reading_ram_ops": 267
+  },
+  {
+   "M": 64,
+   "k": 2,
+   "method": "squaring",
+   "ram_ops": 266,
+   "reading_ram_ops": 267
+  },
+  {
+   "M": 64,
+   "k": 10000,
+   "method": "squaring",
+   "ram_ops": 16128,
+   "reading_ram_ops": 28119
+  },
+  {
+   "M": 64,
+   "k": 100000,
+   "method": "squaring",
+   "ram_ops": 21212,
+   "reading_ram_ops": 253122
+  },
+  {
+   "M": 256,
+   "k": 1,
+   "method": "stepping",
+   "ram_ops": 512,
+   "reading_ram_ops": 517
+  },
+  {
+   "M": 256,
+   "k": 1,
+   "method": "squaring",
+   "ram_ops": 516,
+   "reading_ram_ops": 517
+  },
+  {
+   "M": 256,
+   "k": 2,
+   "method": "stepping",
+   "ram_ops": 1024,
+   "reading_ram_ops": 1035
+  },
+  {
+   "M": 256,
+   "k": 2,
+   "method": "squaring",
+   "ram_ops": 1034,
+   "reading_ram_ops": 1035
+  }
+ ],
+ "cells_where_reading_has_fewest_ram_ops": 15,
+ "cells_total": 40
+}

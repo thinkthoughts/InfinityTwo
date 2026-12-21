@@ -1,0 +1,80 @@
+Table C1 - the continuum and the grid schemes against the finite answer (ring, c = 1, Q = 1e12)
+      M        t  method                             departure from the finite answer        RAM ops
+    256    2.994  Continuum (d'Alembert)                                     9.78e-13               
+    256    2.994  Leapfrog, Courant 0.5                                      9.67e-04        435,456
+    256    2.994  Central differences + RK4, Courant 0.5                         1.29e-03      2,498,560
+    256    2.994  Leapfrog, Courant 1                                        9.81e-13        216,832
+    256    2.994  Reading from the boundary                                     exact          6,155
+    256   29.992  Continuum (d'Alembert)                                     9.57e-13               
+    256   29.992  Leapfrog, Courant 0.5                                      8.97e-03      4,377,856
+    256   29.992  Central differences + RK4, Courant 0.5                         1.20e-02     25,026,560
+    256   29.992  Leapfrog, Courant 1                                        9.62e-13      2,188,032
+    256   29.992  Reading from the boundary                                     exact          6,155
+    256  299.998  Continuum (d'Alembert)                                     9.72e-13               
+    256  299.998  Leapfrog, Courant 0.5                                      8.52e-02     43,805,440
+    256  299.998  Central differences + RK4, Courant 0.5                         1.13e-01    250,327,040
+    256  299.998  Leapfrog, Courant 1                                        2.07e-12     21,901,824
+    256  299.998  Reading from the boundary                                     exact          6,155
+   1024    3.000  Continuum (d'Alembert)                                     9.66e-13               
+   1024    3.000  Leapfrog, Courant 0.5                                      6.05e-05      7,003,136
+   1024    3.000  Central differences + RK4, Courant 0.5                         8.07e-05     40,058,880
+   1024    3.000  Leapfrog, Courant 1                                        9.89e-13      3,497,984
+   1024    3.000  Reading from the boundary                                     exact         24,587
+   1024   29.999  Continuum (d'Alembert)                                     9.63e-13               
+   1024   29.999  Leapfrog, Courant 0.5                                      5.63e-04     70,081,536
+   1024   29.999  Central differences + RK4, Courant 0.5                         7.50e-04    400,506,880
+   1024   29.999  Leapfrog, Courant 1                                        1.26e-12     35,037,184
+   1024   29.999  Reading from the boundary                                     exact         24,587
+
+Table C2 - protocol mapping
+  C.1    | stages 0 and 1     | the reading returns the asserted configurations exactly, odd and even M, arbitrary counts
+  C.2    | independent route  | leapfrog at Courant 1, stepped in exact arithmetic in this file, equals the one-pass reading at every stage
+  C.3    | the relation       | u(k+1) + u(k-1) = u_{i+1}(k) + u_{i-1}(k) at every content and stage: a consequence of the reading
+  C.4    | d'Alembert         | counts built from two families: the reading returns f_{i-k} + g_{i+k} exactly
+  C.5    | no free constant   | stages 0 and 1 fix the counts in each direction up to exactly the configurations with chi_{i-1} = chi_{i+1}; with those read directly, R and L are unique and reproduce the data
+  C.6    | band edges         | the chain means follow m0 + k(m1 - m0) and (-1)^k (c0 - k(c0 + c1)) (corr. P1 Thm 47.1, a = 1 and a = -1); the rest repeats with period M in the stage
+  C.7    | capacity           | every count at every stage lies within the bound fixed by the asserted counts; with no rate at an edge, within the bound at stage 0
+  C.8    | substrate speed    | transfer of one adjacency per stage stands within sqrt(2s) (corr. P1 Thm 47.2), decided exactly with the brackets of P1 Thm 25.3
+  C.9    | cost               | the split costs 17M + 4 operations (odd M: + 1 + floor(M/2)); each reading 7M + 7; less than every scheme at every row
+  C.10   | the continuum      | d'Alembert's continuum departs from the finite answer by at most one count, at every stage
+  C.11   | grid schemes       | leapfrog and central+RK4 at Courant 0.5 depart from the finite answer and the departure grows with t
+  C.12   | independence       | classical.py imports no Relational Lysis module
+  C.13   | faults             | each injected fault fails its check
+
+Table C3 - outputs and verdicts. All of 36 checks pass.
+  [PASS] C.1 the reading returns the asserted stages 0 and 1 exactly  (200 rings, M = 3..48, odd and even)
+  [PASS] C.2 leapfrog at Courant 1, stepped in exact arithmetic, equals the one-pass reading at every stage  (200 rings)
+  [PASS] C.3 the relation u(k+1) + u(k-1) = u_{i+1}(k) + u_{i-1}(k) holds at every content and stage  (444064 checks)
+  [PASS] C.4 counts built from two families: the reading returns f_{i-k} + g_{i+k} exactly at every content and stage  (100 rings, 3M stages each)
+  [PASS] C.5 R and L reproduce the data less its chain means exactly, and carry no chain mean  (200 rings)
+  [PASS] C.5 stages 0 and 1 leave unfixed exactly the configurations with chi_{i-1} = chi_{i+1}: dimension 2 (even M), 1 (odd M)  (M = 3..24)
+  [PASS] C.5 two families: R = f and L = g, each less its chain means, exactly; no constant is left free  (100 rings)
+  [PASS] C.6 the chain means follow the edge law at every stage: m0 + k(m1 - m0); (-1)^k (c0 - k(c0 + c1)) for even M  (200 rings)
+  [PASS] C.6 the part with zero chain sums repeats with period M in the stage  (200 rings)
+  [PASS] C.7 every count at every stage lies within the capacity bound fixed by the asserted counts  (200 rings)
+  [PASS] C.7 with no rate at an edge, every count at every stage stays within the bound at stage 0  (60 rings, 5M stages each)
+  [PASS] C.8 the Fibonacci brackets enclose s exactly: s_lo^2 + s_lo < 1 < s_hi^2 + s_hi  (s_lo = 1548008755920/2504730781961, s_hi = 956722026041/1548008755920)
+  [PASS] C.8 transfer of one adjacency per stage stands within the substrate speed sqrt(2s)
+  [PASS] C.8 fault caught: transfer of two adjacencies per stage exceeds sqrt(2s)
+  [PASS] C.8 the decision is exact on both sides: 1 is not beyond sqrt(2s), and 9/8 is not within it (sqrt(2s) = 1.1118...)
+  [PASS] C.9 M=256: the split costs 17M + 4 operations  (4356)
+  [PASS] C.9 M=256 t=2.994: the reading costs 7M + 7
+  [PASS] C.9 M=256 t=29.992: the reading costs 7M + 7
+  [PASS] C.9 M=256 t=299.998: the reading costs 7M + 7
+  [PASS] C.9 M=1024: the split costs 17M + 4 operations  (17412)
+  [PASS] C.9 M=1024 t=3.000: the reading costs 7M + 7
+  [PASS] C.9 M=1024 t=29.999: the reading costs 7M + 7
+  [PASS] C.9 odd M: the split costs 17M + 4 + 1 + floor(M/2) operations  (M = 3, 5, 11, 33)
+  [PASS] C.9 the reading costs less than every scheme at every row
+  [PASS] C.10 the continuum departs from the finite answer by at most one count at every row  (one count = 1e-12)
+  [PASS] C.11 gate: at M = 1024, t = 3 each scheme stands within 1e-3 of the finite answer before any cost is compared  (leapfrog 6.0e-05, central+RK4 8.1e-05)
+  [PASS] C.11 leapfrog and central+RK4 at Courant 0.5 depart, and the departure grows from t = 3 to t = 300  (growth 88x and 88x)
+  [PASS] C.12 classical.py imports no Relational Lysis module (syntax tree)
+  [PASS] C.13 fault caught: the rate enters the split with the wrong sign
+  [PASS] C.13 fault caught: the chain means left in the counts in each direction
+  [PASS] C.13 fault caught: the two halves of the single chain not tied (odd M)
+  [PASS] C.13 fault caught: both counts read from the same direction of transfer
+  [PASS] C.13 fault caught: the half dropped from R
+  [PASS] C.13 fault caught: the reading taken one stage late
+  [PASS] C.13 fault caught: the alternating edge part read without its sign per stage
+  [PASS] C.13 fault caught: the rate at the uniform edge dropped

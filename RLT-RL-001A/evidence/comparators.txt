@@ -1,0 +1,41 @@
+M=   6 k=     1 reading: 17 ops 1.60e-05s | stepping: 12 ops 1.30e-05s | squaring: 16 ops 1.00e-05s | packed squaring: None ops 1.00e-05s | reading, common denominator: 17 ops 7.00e-06s
+M=   6 k=     2 reading: 35 ops 1.80e-05s | stepping: 24 ops 1.50e-05s | squaring: 34 ops 1.20e-05s | packed squaring: None ops 1.40e-05s | reading, common denominator: 35 ops 9.00e-06s
+M=   6 k=     3 reading: 36 ops 1.80e-05s | stepping: 36 ops 2.20e-05s | squaring: 37 ops 1.40e-05s | packed squaring: None ops 1.30e-05s | reading, common denominator: 36 ops 9.00e-06s
+M=   6 k=    10 reading: 57 ops 2.00e-05s | stepping: 120 ops 7.00e-05s | squaring: 63 ops 1.80e-05s | packed squaring: None ops 1.70e-05s | reading, common denominator: 57 ops 1.10e-05s
+M=   6 k=   100 reading: 285 ops 3.30e-05s | stepping: 1200 ops 8.51e-04s | squaring: 105 ops 3.00e-05s | packed squaring: None ops 2.80e-05s | reading, common denominator: 285 ops 4.90e-05s
+M=   6 k=  1000 reading: 2538 ops 2.50e-04s | stepping: 12000 ops 1.23e-02s | squaring: 153 ops 5.00e-05s | packed squaring: None ops 7.80e-05s | reading, common denominator: 2538 ops 5.74e-04s
+M=   6 k= 10000 reading: 25042 ops 1.09e-02s | stepping: 120000 ops 5.02e-01s | squaring: 202 ops 1.96e-04s | packed squaring: None ops 4.25e-04s | reading, common denominator: 25042 ops 1.43e-02s
+M=   6 k=100000 reading: 250045 ops 9.50e-01s | stepping: 1200000 ops 4.10e+01s | squaring: 244 ops 4.35e-03s | packed squaring: None ops 1.08e-02s | reading, common denominator: 250045 ops 9.94e-01s
+M=   8 k=     1 reading: 21 ops 1.60e-05s | stepping: 16 ops 1.00e-05s | squaring: 20 ops 8.00e-06s | packed squaring: None ops 1.10e-05s | reading, common denominator: 21 ops 8.00e-06s
+M=   8 k=     2 reading: 43 ops 2.60e-05s | stepping: 32 ops 1.90e-05s | squaring: 42 ops 1.30e-05s | packed squaring: None ops 1.60e-05s | reading, common denominator: 43 ops 1.10e-05s
+M=   8 k=     3 reading: 53 ops 2.50e-05s | stepping: 48 ops 2.70e-05s | squaring: 53 ops 1.50e-05s | packed squaring: None ops 1.80e-05s | reading, common denominator: 53 ops 1.20e-05s
+M=   8 k=    10 reading: 82 ops 3.00e-05s | stepping: 160 ops 8.80e-05s | squaring: 98 ops 2.40e-05s | packed squaring: None ops 2.30e-05s | reading, common denominator: 82 ops 1.60e-05s
+M=   8 k=   100 reading: 310 ops 4.60e-05s | stepping: 1600 ops 1.01e-03s | squaring: 180 ops 4.70e-05s | packed squaring: None ops 3.80e-05s | reading, common denominator: 310 ops 5.40e-05s
+M=   8 k=  1000 reading: 2563 ops 2.57e-04s | stepping: 16000 ops 1.36e-02s | squaring: 261 ops 8.50e-05s | packed squaring: None ops 9.60e-05s | reading, common denominator: 2563 ops 5.85e-04s
+M=   8 k= 10000 reading: 25067 ops 1.12e-02s | stepping: 160000 ops 3.84e-01s | squaring: 340 ops 1.04e-03s | packed squaring: None ops 1.45e-03s | reading, common denominator: 25067 ops 1.51e-02s
+M=   8 k=100000 reading: 250070 ops 9.57e-01s | stepping: 1600000 ops 2.77e+01s | squaring: 422 ops 2.95e-02s | packed squaring: None ops 3.63e-02s | reading, common denominator: 250070 ops 1.02e+00s
+M=  16 k=     1 reading: 37 ops 2.90e-05s | stepping: 32 ops 1.90e-05s | squaring: 36 ops 1.40e-05s | packed squaring: None ops 1.80e-05s | reading, common denominator: 37 ops 1.20e-05s
+M=  16 k=     2 reading: 75 ops 3.90e-05s | stepping: 64 ops 3.50e-05s | squaring: 74 ops 2.10e-05s | packed squaring: None ops 2.70e-05s | reading, common denominator: 75 ops 2.20e-05s
+M=  16 k=     3 reading: 93 ops 4.60e-05s | stepping: 96 ops 5.40e-05s | squaring: 93 ops 2.50e-05s | packed squaring: None ops 3.10e-05s | reading, common denominator: 93 ops 2.00e-05s
+M=  16 k=    10 reading: 230 ops 1.00e-04s | stepping: 320 ops 1.76e-04s | squaring: 272 ops 5.50e-05s | packed squaring: None ops 6.20e-05s | reading, common denominator: 230 ops 4.40e-05s
+M=  16 k=   100 reading: 458 ops 1.53e-04s | stepping: 3200 ops 2.28e-03s | squaring: 586 ops 1.29e-04s | packed squaring: None ops 9.60e-05s | reading, common denominator: 458 ops 8.70e-05s
+M=  16 k=  1000 reading: 2711 ops 6.18e-04s | stepping: 32000 ops 5.45e-02s | squaring: 910 ops 2.98e-04s | packed squaring: None ops 2.88e-04s | reading, common denominator: 2711 ops 6.71e-04s
+M=  16 k= 10000 reading: 25215 ops 1.76e-02s | stepping: 320000 ops 5.64e+00s | squaring: 1213 ops 3.32e-03s | packed squaring: None ops 4.71e-03s | reading, common denominator: 25215 ops 1.69e-02s
+M=  16 k=100000 reading: 250218 ops 1.27e+00s | stepping: TIMEOUT | squaring: 1540 ops 1.32e-01s | packed squaring: None ops 1.87e-01s | reading, common denominator: 250218 ops 1.10e+00s
+M=  64 k=     1 reading: 133 ops 1.04e-04s | stepping: 128 ops 7.40e-05s | squaring: 132 ops 4.70e-05s | packed squaring: None ops 6.50e-05s | reading, common denominator: 133 ops 4.10e-05s
+M=  64 k=     2 reading: 267 ops 1.48e-04s | stepping: 256 ops 1.37e-04s | squaring: 266 ops 6.90e-05s | packed squaring: None ops 9.80e-05s | reading, common denominator: 267 ops 6.00e-05s
+M=  64 k=     3 reading: 333 ops 1.75e-04s | stepping: 384 ops 2.10e-04s | squaring: 333 ops 8.80e-05s | packed squaring: None ops 1.17e-04s | reading, common denominator: 333 ops 7.30e-05s
+M=  64 k=    10 reading: 1065 ops 4.78e-04s | stepping: 1280 ops 7.20e-04s | squaring: 1104 ops 2.14e-04s | packed squaring: None ops 2.62e-04s | reading, common denominator: 1065 ops 1.89e-04s
+M=  64 k=   100 reading: 3362 ops 2.10e-03s | stepping: 12800 ops 9.58e-03s | squaring: 5975 ops 1.12e-03s | packed squaring: None ops 7.74e-04s | reading, common denominator: 3362 ops 6.18e-04s
+M=  64 k=  1000 reading: 5615 ops 8.02e-03s | stepping: 128000 ops 2.69e-01s | squaring: 11268 ops 2.67e-03s | packed squaring: None ops 2.11e-03s | reading, common denominator: 5615 ops 1.59e-03s
+M=  64 k= 10000 reading: 28119 ops 1.47e-01s | stepping: 1280000 ops 3.36e+01s | squaring: 16128 ops 2.24e-02s | packed squaring: None ops 3.35e-02s | reading, common denominator: 28119 ops 2.52e-02s
+M=  64 k=100000 reading: 253122 ops 7.90e+00s | stepping: TIMEOUT | squaring: 21212 ops 9.59e-01s | packed squaring: None ops 1.40e+00s | reading, common denominator: 253122 ops 1.62e+00s
+M= 256 k=     1 reading: 517 ops 4.19e-04s | stepping: 512 ops 2.80e-04s | squaring: 516 ops 1.86e-04s | packed squaring: None ops 2.43e-04s | reading, common denominator: 517 ops 1.65e-04s
+M= 256 k=     2 reading: 1035 ops 6.10e-04s | stepping: 1024 ops 5.59e-04s | squaring: 1034 ops 2.85e-04s | packed squaring: None ops 4.01e-04s | reading, common denominator: 1035 ops 2.61e-04s
+M= 256 k=     3 reading: 1293 ops 7.10e-04s | stepping: 1536 ops 8.24e-04s | squaring: 1293 ops 3.41e-04s | packed squaring: None ops 4.50e-04s | reading, common denominator: 1293 ops 3.03e-04s
+M= 256 k=    10 reading: 4137 ops 1.86e-03s | stepping: 5120 ops 2.81e-03s | squaring: 4176 ops 8.28e-04s | packed squaring: None ops 1.04e-03s | reading, common denominator: 4137 ops 7.65e-04s
+M= 256 k=   100 reading: 39015 ops 2.53e-02s | stepping: 51200 ops 3.79e-02s | squaring: 43915 ops 7.85e-03s | packed squaring: None ops 7.69e-03s | reading, common denominator: 39015 ops 6.72e-03s
+M= 256 k=  1000 reading: 51791 ops 1.25e-01s | stepping: 512000 ops 1.10e+00s | squaring: 130058 ops 2.87e-02s | packed squaring: None ops 2.00e-02s | reading, common denominator: 51791 ops 1.17e-02s
+M= 256 k= 10000 reading: 74295 ops 2.21e+00s | stepping: TIMEOUT | squaring: 208925 ops 3.06e-01s | packed squaring: None ops 3.13e-01s | reading, common denominator: 74295 ops 6.84e-02s
+M= 256 k=100000 reading: TIMEOUT | stepping: TIMEOUT | squaring: 289467 ops 8.69e+00s | packed squaring: None ops 1.07e+01s | reading, common denominator: 299298 ops 3.16e+00s
+RAM counterexample cells: 24; reading cheapest in 15 of 40; N-2 detected: True

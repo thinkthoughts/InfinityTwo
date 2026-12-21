@@ -3,7 +3,9 @@
     python3 -I classify_faults.py SCRIPTS_DIR OUT.json
 
 Appendix H counts any non-zero exit as caught. Here each named protocol's run is classified:
-VERDICT (the protocol finished and printed a [FAIL] line), CRASH (a traceback, no verdict table), TIMEOUT, or MISSED."""
+VERDICT (a check other than the protocol's own injected-fault section printed [FAIL]), SELF (only that section failed),
+ANCHOR (the protocol stopped because its own fault anchor had been overwritten: no check spoke), CRASH (any other traceback),
+TIMEOUT, or MISSED."""
 import importlib.util, json, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 from pathlib import Path
@@ -12,7 +14,9 @@ from pathlib import Path
 def classify(rc, out, err):
     if rc is None: return "TIMEOUT"
     if rc == 0: return "MISSED"
-    if re.search(r"^  \[FAIL\] ", out, re.M): return "VERDICT"
+    failed = re.findall(r"^  \[FAIL\] .*$", out, re.M)
+    if failed: return "VERDICT" if any(" fault caught: " not in l for l in failed) else "SELF"
+    if "fault anchor not found once" in err: return "ANCHOR"
     return "CRASH" if "Traceback" in err else "OTHER"
 
 
@@ -34,7 +38,7 @@ def main():
                 det[p] = {"class": "TIMEOUT", "failed": [], "error": None}
         shutil.rmtree(d)
         cl = {v["class"] for v in det.values()}
-        best = next((c for c in ("VERDICT", "CRASH", "TIMEOUT", "OTHER") if c in cl), "MISSED" if applied else "NOT_APPLIED")
+        best = next((c for c in ("VERDICT", "CRASH", "TIMEOUT", "SELF", "ANCHOR", "OTHER") if c in cl), "MISSED" if applied else "NOT_APPLIED")
         rows.append({"fault": i, "description": desc, "file": fname, "detected_by": best, "protocols": det})
         print(f"F.{i:02d} {best:8s} " + " ".join(f"{p}:{v['class']}" for p, v in det.items()), flush=True)
     c = Counter(r["detected_by"] for r in rows)
