@@ -83,6 +83,7 @@ This is a gap in reporting. No accepted verdict changes.
 - The recorded universe height is syntactic and says nothing about logical strength.
 - Literature on Lean's strength concerns the whole theory. The strength these 33 theorems need was left unmeasured.
 - The author's paper and exact wording of the question were unavailable here.
+- The first replay differed in one field, a label for tied universe heights that followed Python's hash order. The tool now breaks ties by name; no other field changed.
 - One developer environment. The 51 library proofs built from generated certificates were regenerated in a scratch copy of RLT.
 
 ## Reproduce

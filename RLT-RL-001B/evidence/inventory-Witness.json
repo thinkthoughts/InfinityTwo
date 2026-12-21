@@ -64,7 +64,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "Exists.intro",
+    "max_sort_at": "Exists",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "5aa3dd7f5e0e1deb0e7dfee13d7088831086eb4f65d249d29301b18fc156d213"
@@ -129,7 +129,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 3,
-    "max_sort_at": "Eq.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "ee34f318ed26db343c373834dae2b1d81f72ecf862556524df1fcc12a59ffc15"
@@ -157,7 +157,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "7d8a88b1a496f08f66985ad5076f7aae126c0f5f20923765c908af0f9e1de1d1"
@@ -190,7 +190,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "3028926a1df1cc18a222d915fb3bc86aa974120a7c97a1e08086594e42e59ac8"
@@ -223,7 +223,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "Nat.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "3ee1655c8d862e1e37fd77377b0a78ddffe680f24a493a6357073f2b7a574820"
@@ -248,7 +248,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Nat.rec",
     "largest_nat_literal": 1,
     "undeclared": [],
     "names_sha256": "4718a499cdd1e10f757f2448be12038a3546198214a5130ebb7874fe36acab55"
@@ -271,7 +271,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Nat.rec",
     "largest_nat_literal": 1,
     "undeclared": [],
     "names_sha256": "4718a499cdd1e10f757f2448be12038a3546198214a5130ebb7874fe36acab55"
@@ -294,7 +294,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Nat.rec",
     "largest_nat_literal": 1,
     "undeclared": [],
     "names_sha256": "af9e85b763859fd4775d666d414a8c57d9f7412c3786b49daa29e726d2366999"
@@ -317,7 +317,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.Val",
+    "max_sort_at": "PUnit",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "e78a98f38bde0cc416394463a3d2cd5c766a3a23b25d93fc1b75b6940dfbec3b"
@@ -338,7 +338,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.Val",
+    "max_sort_at": "PUnit",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "e78a98f38bde0cc416394463a3d2cd5c766a3a23b25d93fc1b75b6940dfbec3b"
@@ -426,7 +426,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Nat.rec",
     "largest_nat_literal": 4,
     "undeclared": [],
     "names_sha256": "5e5c1a80a264fea0c3431653cc6f7fda28d6c4e2c4a2b7b32efb9ba757e30bd2"
@@ -495,7 +495,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.Tally",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "c11226f8b0b7699d0ad41044b48d52adb82a7ec41a4871c9d43a4cb51fc2e8c3"
@@ -583,7 +583,7 @@
      "W.next_ne"
     ],
     "max_sort": 1,
-    "max_sort_at": "Exists.intro",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "6ec3981465535e6a3e915c926c7eb1cd34aa35aaaae90343648f2cbabc7e8431"
@@ -606,7 +606,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.q1_q2_force",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "95dba254b9cd9fbe0fc70fcdca5d618f8a5288fe22c513713c06ab47bf7caff2"
@@ -627,7 +627,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.q1_q2_force",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "95dba254b9cd9fbe0fc70fcdca5d618f8a5288fe22c513713c06ab47bf7caff2"
@@ -648,7 +648,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 1,
-    "max_sort_at": "W.q1_q2_force",
+    "max_sort_at": "Eq",
     "largest_nat_literal": -1,
     "undeclared": [],
     "names_sha256": "62802819ea2e710501e93d783efa14c821161e6665089f73248dbd7c9d32f618"

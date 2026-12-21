@@ -72,7 +72,7 @@ class Export:
     def closure(self, root, mode):
         """mode: statement | embedded | proof. Level arguments are carried from the root, which must have none."""
         d = self.D[root]; assert not d["lp"], "root is universe polymorphic"
-        seen, st, top, big, missing = set(), [(root, ())], (0, None), -1, set()
+        seen, st, top, big, missing = set(), [(root, ())], (0, root), -1, set()
         while st:
             n, us = st.pop()
             if (n, us) in seen: continue
@@ -84,7 +84,7 @@ class Export:
                 cs, ss, b = self.consts(p); big = max(big, b)
                 for s in ss:
                     x = self.level(s, env)
-                    if x > top[0]: top = (x, n)
+                    if x > top[0] or x == top[0] and n < top[1]: top = (x, n)  # ties: first name, whatever the hash seed
                 for m, ls in cs:
                     if ls is None: st.append((m, us[-len(self.D[m]["lp"]):] if len(self.D[m]["lp"]) and len(us) >= len(self.D[m]["lp"]) else (0,) * len(self.D[m]["lp"])))
                     else: st.append((m, tuple(self.level(x, env) for x in ls)))

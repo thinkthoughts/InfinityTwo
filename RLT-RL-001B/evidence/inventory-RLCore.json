@@ -25,7 +25,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "410b42b00048c49cf8e58a078a67b23b2c0aea592081ba3c4568b5c7a3ee48de"
@@ -58,7 +58,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "a6c00a46cf49eb0711a912be00666c33812f03784b8376e6c14eb4c5a445f95e"
@@ -131,7 +131,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "0cb7ed95ae93fae4f524e10071e69a7c9377089f0982645677988f9164110646"
@@ -164,7 +164,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "64faa2f4626da025973422134497e88d098f118be4a38a86d87d568c394c1f43"
@@ -197,7 +197,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "e401e3a55b589febb153844f67c0220326aff0a70577425a45da0b33cbe0af1c"
@@ -258,7 +258,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "068674806a1842e10f13cdcafadf0d01e974c4a47510a1874ececd771e8a1553"
@@ -362,7 +362,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "d1241285599671455bdd186160c09b66964405fdfcc603e12f686ee9b5f5a749"
@@ -468,7 +468,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "c9b51da836e3b7c0a396bb01198f134d421ce948afe865e50049be097ce694b1"
@@ -572,7 +572,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "2ad0027469a7ec7fb8ff0b52d0255a1edd1a6fe64c4e58692befe873bff0b426"
@@ -677,7 +677,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "03c13572401a4ccdd8c8569dba105ab9f4e84c1c4634a6d4a0629a12bdd7c068"
@@ -783,7 +783,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "a25db4ef638c380e0ca2594297551c7e360e592490156191c95bef2679786fc9"
@@ -822,7 +822,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "27826cb2ff357636a3eaf3f35923f5f503f1025736f58a2b104f6cce881ac132"
@@ -883,7 +883,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "559a0159357db19445b908cd9a34679e8d974e3a318141907f1c1f95a8f56fcb"
@@ -987,7 +987,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "a705d6ba5182685b48f79c7567deed4aec84c58d09bec0aad0b45fd12ac59235"
@@ -1093,7 +1093,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "18dce88b8318cd7dbbfe42c6e2af1e73ad4ebc37112a5235ad7d0c36465d04f6"
@@ -1132,7 +1132,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "8f8f10b5b2bde8d62d694955d721b6e9d245b33bdb271f662953e90ffda535f8"
@@ -1193,7 +1193,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "d309bac672bee75db4d0d9e16dd6c7287f12e7dcda00a07dd372f6e0b1b36e62"
@@ -1299,7 +1299,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "List.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "ea954abe452bfc015f9391bbf26878b480f771bf02d1c6c15c2be53184e774bb"
@@ -1372,7 +1372,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "7ca228b99b3e72a88f274e91a3260f89e837527b9c1b5eb51bafae34ecef13e5"
@@ -1405,7 +1405,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "88ff190411eca65587ee62c57c6dd7d0384a7b1df430246089262a49cc030b0d"
@@ -1477,7 +1477,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "fc2e0018ded4be07a81ae9d48a98efc5f92582c950959147d21a8c889908e0fb"
@@ -1510,7 +1510,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "17b72e213ea12ec5914d1b81747678b64666e08e109664869e527bbfc63e8ebc"
@@ -1582,7 +1582,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "9c130add9da66ad17a0f4bec8058263b3d334765d4bba40316ff4c0b1e3512f7"
@@ -1615,7 +1615,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "15b093b4cabd3bf9556917c4869ed63c5a6bcaa2fdf59424ea71a8dcec21c95b"
@@ -1687,7 +1687,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "b2fa1fa1191a907fb3e4e10163b22f9ae7f3279cec104e487d2b6d51aa4fb1e4"
@@ -1720,7 +1720,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "outParam",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "a228d92277472c2deef8213e613a6d2f854831a81c2379c3159c40d82de00eeb"
@@ -1792,7 +1792,7 @@
     "axioms": [],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "Nat.rec",
+    "max_sort_at": "List.rec",
     "largest_nat_literal": 1114112,
     "undeclared": [],
     "names_sha256": "f4f8b3bdcf7639030f5b63501032a91ee86e9b557675b2df6228f63423e4d691"
@@ -1825,7 +1825,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "Nat.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "b1ce51a1fd97231a2de8b16381d3a564844becf6da809c4f531cadfd121c9810"
@@ -1858,7 +1858,7 @@
     ],
     "beyond_permitted": [],
     "max_sort": 2,
-    "max_sort_at": "Nat.rec",
+    "max_sort_at": "Eq",
     "largest_nat_literal": 4294967296,
     "undeclared": [],
     "names_sha256": "472c8845a4a4828a463ce8a97e79c9ee421fb91eeb58133993ecc4304349af62"
