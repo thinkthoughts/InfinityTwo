@@ -1,0 +1,684 @@
+{
+ "format": "rlt-rl-001a/hardening-result/1",
+ "tree_kind": "baseline",
+ "controls": [
+  {
+   "id": "P01",
+   "gap": "AH-1",
+   "mutation": "untouched replay evidence",
+   "required": "VERIFIED",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R01",
+   "gap": "AH-1",
+   "mutation": "module RLHeat absent",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R02",
+   "gap": "AH-1",
+   "mutation": "an unregistered module added",
+   "required": "EVIDENCE",
+   "verdict": "REFUSED",
+   "exit": 1,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "    r = b[\"modules\"][mod]",
+    "        ~~~~~~~~~~~~^^^^^",
+    "KeyError: 'RLOther'"
+   ]
+  },
+  {
+   "id": "R03",
+   "gap": "AH-1",
+   "mutation": "engine nanoda absent from the RLCore comparison and summary",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R04",
+   "gap": "AH-1",
+   "mutation": "one record that is not a theorem target absent",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R05",
+   "gap": "AH-1",
+   "mutation": "one record renamed",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R06",
+   "gap": "AH-1",
+   "mutation": "one record duplicated",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R07",
+   "gap": "AH-1",
+   "mutation": "one registered theorem absent from the summary",
+   "required": "EVIDENCE",
+   "verdict": "REFUSED",
+   "exit": 1,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "RL.alternating_persists: statement or axioms differ"
+   ]
+  },
+  {
+   "id": "R08",
+   "gap": "AH-1",
+   "mutation": "an unregistered theorem added to the summary",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R09",
+   "gap": "AH-1",
+   "mutation": "raw comparison file absent",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R10",
+   "gap": "AH-1",
+   "mutation": "raw comparison bound to another export digest",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "R11",
+   "gap": "AH-1",
+   "mutation": "the patched Nanoda recorded as the pinned one",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O01",
+   "gap": "AH-2",
+   "mutation": "one theorem without an outcome for one engine",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O02",
+   "gap": "AH-2",
+   "mutation": "one other record rejected by OxiLean",
+   "required": "FAIL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O03",
+   "gap": "AH-2",
+   "mutation": "one other record ERROR in the pinned Nanoda",
+   "required": "ERROR",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O04",
+   "gap": "AH-2",
+   "mutation": "one other record unsupported in OxiLean",
+   "required": "UNSUPPORTED",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O05",
+   "gap": "AH-2",
+   "mutation": "OxiLean run on RLCore ended by the time limit",
+   "required": "TIMEOUT",
+   "verdict": "REFUSED",
+   "exit": 1,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "RL.stages_periodic oxilean: {'closure': 'TIMEOUT', 'local': 'TIMEOUT'} recorded {'closure': 'PASS', 'local': 'PASS'}",
+    "RL.stages_reflect oxilean: {'closure': 'TIMEOUT', 'local': 'TIMEOUT'} recorded {'closure': 'PASS', 'local': 'PASS'}",
+    "RL.total_stages oxilean: {'closure': 'TIMEOUT', 'local': 'TIMEOUT'} recorded {'closure': 'PASS', 'local': 'PASS'}"
+   ]
+  },
+  {
+   "id": "O06",
+   "gap": "AH-2",
+   "mutation": "patched Nanoda declared NOT_RUN",
+   "required": "NOT_RUN",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O07",
+   "gap": "AH-2",
+   "mutation": "closure FAIL on one record while every local outcome is PASS",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O08",
+   "gap": "AH-2",
+   "mutation": "an outcome outside the vocabulary",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O09",
+   "gap": "AH-2",
+   "mutation": "PASS recorded where the engine's own report says rejected",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O10",
+   "gap": "AH-2",
+   "mutation": "summary all PASS, raw comparison holding a FAIL",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O11",
+   "gap": "AH-2",
+   "mutation": "engine report altered after its digest was recorded",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "O12",
+   "gap": "AH-2",
+   "mutation": "one record without its closure outcome",
+   "required": "EVIDENCE",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N01",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome ERROR in one engine",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N02",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome TIMEOUT in one engine",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N03",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome UNSUPPORTED in one engine",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N04",
+   "gap": "AH-3",
+   "mutation": "N-7 NOT_RUN in an engine that ran elsewhere",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N05",
+   "gap": "AH-3",
+   "mutation": "one engine absent from N-7",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N06",
+   "gap": "AH-3",
+   "mutation": "N-7 rejected for an unrelated reason",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N07",
+   "gap": "AH-3",
+   "mutation": "N-7 absent",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N08",
+   "gap": "AH-3",
+   "mutation": "N-7 run on an export other than the registered altered one",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "N09",
+   "gap": "AH-3",
+   "mutation": "N-7 with a second record rejected",
+   "required": "CONTROL",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay: as recorded"
+   ]
+  },
+  {
+   "id": "L01",
+   "gap": "AH-3",
+   "mutation": "live: replay with OxiLean only; does N-7 count as detected by the engines that never ran?",
+   "required": "NOT_RUN",
+   "verdict": "ACCEPTED",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "replay exit 0",
+    "N-7 {'nanoda': 'NOT_RUN', 'nanoda-patched-candidate': 'NOT_RUN', 'oxilean': 'FAIL'} as_registered True"
+   ]
+  },
+  {
+   "id": "P02",
+   "gap": "AH-4",
+   "mutation": "every stage PASS, seal and archive good",
+   "required": "PASS",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": true,
+   "baseline_as_predicted": true,
+   "tail": [
+    "9fa593b2452dd2794f9d9246ef183ea3b3a771429c9a9435bdc14bb03eb9691c  <work>/P02/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F01",
+   "gap": "AH-4",
+   "mutation": "tar exits 1",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F02",
+   "gap": "AH-4",
+   "mutation": "tar exits 0 and writes a truncated archive",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "796dc5566d2392eff62349e62b7f5d64e1f66df0ca52ed27066b2abef5a2d936  <work>/F02/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F03",
+   "gap": "AH-4",
+   "mutation": "the manifest cannot be written",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "3c7a0314647d291c85529c37d6a35648f1c9850e5e096e3b8c55b2d856832e17  <work>/F03/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS",
+    "sh: 5: cannot create SHA256SUMS: Is a directory"
+   ]
+  },
+  {
+   "id": "F04",
+   "gap": "AH-4",
+   "mutation": "one stage absent from the stage record",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "f60d94fa1fe23b273d9141c359781f89592fee322e8e4dd706b1c03386e6e770  <work>/F04/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F05",
+   "gap": "AH-4",
+   "mutation": "one stage recorded twice",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "d00bf6bdf86eaad1be97a7a27d9cc0b8145bc1ff6484d2b489f11a824f43d833  <work>/F05/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F06",
+   "gap": "AH-4",
+   "mutation": "a stage with an unknown status word",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "9f06ae8eb03ad1235f36c9320aa888037cdac5e6ca3e57b1c2b11da918d5d20b  <work>/F06/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F07",
+   "gap": "AH-4",
+   "mutation": "a symbolic link in the evidence",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "f044960f508fa21e2b581173b95bd2618f4c7e37f5f6deeb991e015406ca4198  <work>/F07/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F08",
+   "gap": "AH-4",
+   "mutation": "the archive lacks one sealed file",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "4b41b343bfb50a27c45b6475e531c80cd9caccbc5d25b55c9857a7a223bbdbc4  <work>/F08/acc.tar.gz",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F09",
+   "gap": "AH-4",
+   "mutation": "one stage NOT_RUN and tar exits 1",
+   "required": "FAIL",
+   "verdict": "INCOMPLETE",
+   "exit": 3,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "RL_ACCEPTANCE=INCOMPLETE"
+   ]
+  },
+  {
+   "id": "F10",
+   "gap": "AH-4",
+   "mutation": "the archive path is occupied by a directory",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "tar (child): <work>/F10/acc.tar.gz: Cannot open: Is a directory",
+    "tar (child): Error is not recoverable: exiting now",
+    "tar: Child returned status 2",
+    "tar: Error is not recoverable: exiting now"
+   ]
+  },
+  {
+   "id": "P03",
+   "gap": "AH-5",
+   "mutation": "tests against the upstream Scripts",
+   "required": "PASS",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": true,
+   "baseline_as_predicted": true,
+   "tail": [
+    "",
+    "FAILED (errors=1)"
+   ]
+  },
+  {
+   "id": "T01",
+   "gap": "AH-5",
+   "mutation": "tests that cannot import the Scripts at all",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "baseline_as_predicted": true,
+   "tail": [
+    "",
+    "FAILED (errors=1)"
+   ]
+  }
+ ],
+ "not_as_required": [
+  "P01",
+  "R01",
+  "R02",
+  "R03",
+  "R04",
+  "R05",
+  "R06",
+  "R07",
+  "R08",
+  "R09",
+  "R10",
+  "R11",
+  "O01",
+  "O02",
+  "O03",
+  "O04",
+  "O05",
+  "O06",
+  "O07",
+  "O08",
+  "O09",
+  "O10",
+  "O11",
+  "O12",
+  "N01",
+  "N02",
+  "N03",
+  "N04",
+  "N05",
+  "N06",
+  "N07",
+  "N08",
+  "N09",
+  "L01",
+  "F01",
+  "F02",
+  "F03",
+  "F04",
+  "F05",
+  "F06",
+  "F07",
+  "F08",
+  "F09",
+  "F10",
+  "T01"
+ ],
+ "not_run": []
+}
