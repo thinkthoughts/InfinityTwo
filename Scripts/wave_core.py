@@ -25,6 +25,8 @@ from fractions import Fraction
 def advect_read(P, V, C, Q, k):
     """Returns [(address, count)] for every content at stage k, and the RAM operations charged."""
     M = len(P); d = Fraction(C, Q) * k; ops = 2
+    if len(V) != M:
+        raise ValueError('one count per content')
     out = []
     for i in range(M):
         out.append(((P[i] + d) % (2 * M), V[i])); ops += 2
@@ -44,6 +46,8 @@ def _chain_means(V):
 def wave_split(V, V1):
     """One pass over the asserted counts. Returns (R, L, (m0, m1, c0, c1), ops)."""
     M = len(V); ops = 0
+    if len(V1) != M:
+        raise ValueError('one count at stage 1 per content')
     a0, b0, o = _chain_means(V); ops += o
     a1, b1, o = _chain_means(V1); ops += o
     m0, m1, c0, c1 = (a0 + b0) / 2, (a1 + b1) / 2, (a0 - b0) / 2, (a1 - b1) / 2; ops += 8

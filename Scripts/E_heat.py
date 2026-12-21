@@ -43,7 +43,7 @@ def stepped(V, K):
 
 def certify_classical(path):
     tree = ast.parse(open(path).read())
-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
+    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
     return mods <= {'math'}
 
 def mutant(old, new):
@@ -62,6 +62,7 @@ def main():
             u, ops = X.heat_read(V, k); reads.append(u)
             w, wops = X.path_weights(M, k)
             nz = [d for d in range(M) if w[d]]; pairs = sum(1 for d in nz if 0 < d < M - d); singles = len(nz) - 2 * pairs
+            f9b += (wops != (k // 2 + 1) + (k + 1) // 2 + 3 * (k // 2) + max(k.bit_length(), 1) + len(nz))   # path weights: one sum per path count and per mirrored one, 3 per step of the recurrence, 2^k, one division per weight
             f9b += (ops - wops != M * (singles + 2 * pairs + (singles + pairs) - 1))    # one product per distinct weight, one sum per mirrored pair, one per further term
             if k >= 1:
                 per = (ops - wops) / M

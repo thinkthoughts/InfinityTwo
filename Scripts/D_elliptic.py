@@ -50,7 +50,7 @@ def staged(u0, u1, A, B, G, K):
 
 def certify_classical(path):
     tree = ast.parse(open(path).read())
-    mods = {n.names[0].name if isinstance(n, ast.Import) else n.module for n in ast.walk(tree) if isinstance(n, (ast.Import, ast.ImportFrom))}
+    mods = {a.name for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names} | {n.module for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
     return mods <= {'math'}
 
 def mutant(old, new):

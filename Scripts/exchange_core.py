@@ -12,6 +12,8 @@ from fractions import Fraction
 
 def path_weights(M, k):
     """w_d for d = 0 .. M-1 (displacement d around the ring), and the operations charged to form them."""
+    if k < 0:
+        raise ValueError('the stage is a count: k >= 0')
     c = [0] * M; b = 1; ops = 0
     for j in range(k // 2 + 1):
         c[(2 * j - k) % M] += b; ops += 1
