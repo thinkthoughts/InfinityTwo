@@ -1,0 +1,8 @@
+RL_ACCEPTANCE=PASS
+commit 74376ec1a459808162b7cea9d1899d0ca6efb852
+sealed files 84
+manifest sha256 6ca5db6999941afffb144508ca24c8e23f8618db795b5d95c9687b3db8a0738e
+archive acceptance.tar.gz
+archive sha256 647ab4a7a08cf4747f600258bc2da8a0fe2c6e32b92268ac07871f1d6d858f90
+seal VERIFIED
+archive VERIFIED

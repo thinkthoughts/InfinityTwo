@@ -1,0 +1,14 @@
+S01-SOURCE	PASS	branch, sealed evidence, upstream pin
+S02-BASELINE	PASS	259 checks, 65 faults, logs identical
+S03-PATCH-SCOPE	PASS	corrections apply to the pin; logs and README untouched
+S04-CANDIDATE	PASS	corrected tree gives the published logs
+S05-FAULT-CLASSES	PASS	how each fault is detected, as recorded
+S06-PROBES	PASS	H-1 to H-8, X-1 to X-3, as recorded
+S07-CONTROLS	PASS	N-1, N-3, N-4
+S08-TESTS	PASS	eight regression tests pass
+S09-TESTS-REJECT	PASS	the same tests fail on upstream (N-8)
+S10-COMPARATORS	PASS	exact outputs equal, operation counts as recorded
+S11-LEAN-TOOLCHAIN	PASS	official Lean 4.37.0-rc1
+S12-LEAN	PASS	proofs, axioms, export digests, N-5, N-6
+S13-REPLAY	PASS	every record, local and closure, in three engines; N-7 rejected as registered
+S14-HARDENING	PASS	47 adversarial controls as registered
