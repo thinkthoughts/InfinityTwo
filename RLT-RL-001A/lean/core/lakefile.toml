@@ -1,0 +1,5 @@
+name = "rlcore"
+defaultTargets = ["RLCore"]
+
+[[lean_lib]]
+name = "RLCore"
