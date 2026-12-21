@@ -1,0 +1,362 @@
+{
+ "format": "rlt-rl-001a/hardening-controls/1",
+ "baseline": "e7f8b4775a1629c5f471dae4498bc2e36752f047",
+ "gaps": [
+  {
+   "id": "AH-1",
+   "title": "Rosters",
+   "gap": "`check.py replay` walks the modules and engines the run happens to contain, and looks at the 33 theorems only. A missing module, engine, or any of the other 32,071 records goes unnoticed"
+  },
+  {
+   "id": "AH-2",
+   "title": "Outcomes",
+   "gap": "a missing outcome or NOT_RUN is skipped, and the outcomes of records other than the 33 theorems are never judged. Nothing separates FAIL, ERROR, UNSUPPORTED and TIMEOUT"
+  },
+  {
+   "id": "AH-3",
+   "title": "Control N-7",
+   "gap": "`replay.py` accepts any outcome except PASS, so ERROR, TIMEOUT or an engine that never ran counts as a detected fault. `check.py` does not read N-7"
+  },
+  {
+   "id": "AH-4",
+   "title": "Seal and archive",
+   "gap": "the exit codes of the manifest and of `tar` are not used, nothing is verified, `result.txt` says PASS before sealing, and a missing stage is not noticed"
+  },
+  {
+   "id": "AH-5",
+   "title": "Control N-8",
+   "gap": "added here as the same kind of gap as AH-3: `tests_reject_upstream` accepts exit 1 for any reason, an import error included"
+  }
+ ],
+ "controls": [
+  {
+   "id": "P01",
+   "gap": "AH-1",
+   "mutation": "untouched replay evidence",
+   "required": "VERIFIED",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R01",
+   "gap": "AH-1",
+   "mutation": "module RLHeat absent",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R02",
+   "gap": "AH-1",
+   "mutation": "an unregistered module added",
+   "required": "EVIDENCE",
+   "baseline_prediction": "refuses"
+  },
+  {
+   "id": "R03",
+   "gap": "AH-1",
+   "mutation": "engine nanoda absent from the RLCore comparison and summary",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R04",
+   "gap": "AH-1",
+   "mutation": "one record that is not a theorem target absent",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R05",
+   "gap": "AH-1",
+   "mutation": "one record renamed",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R06",
+   "gap": "AH-1",
+   "mutation": "one record duplicated",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R07",
+   "gap": "AH-1",
+   "mutation": "one registered theorem absent from the summary",
+   "required": "EVIDENCE",
+   "baseline_prediction": "refuses"
+  },
+  {
+   "id": "R08",
+   "gap": "AH-1",
+   "mutation": "an unregistered theorem added to the summary",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R09",
+   "gap": "AH-1",
+   "mutation": "raw comparison file absent",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R10",
+   "gap": "AH-1",
+   "mutation": "raw comparison bound to another export digest",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "R11",
+   "gap": "AH-1",
+   "mutation": "the patched Nanoda recorded as the pinned one",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O01",
+   "gap": "AH-2",
+   "mutation": "one theorem without an outcome for one engine",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O02",
+   "gap": "AH-2",
+   "mutation": "one other record rejected by OxiLean",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O03",
+   "gap": "AH-2",
+   "mutation": "one other record ERROR in the pinned Nanoda",
+   "required": "ERROR",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O04",
+   "gap": "AH-2",
+   "mutation": "one other record unsupported in OxiLean",
+   "required": "UNSUPPORTED",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O05",
+   "gap": "AH-2",
+   "mutation": "OxiLean run on RLCore ended by the time limit",
+   "required": "TIMEOUT",
+   "baseline_prediction": "refuses"
+  },
+  {
+   "id": "O06",
+   "gap": "AH-2",
+   "mutation": "patched Nanoda declared NOT_RUN",
+   "required": "NOT_RUN",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O07",
+   "gap": "AH-2",
+   "mutation": "closure FAIL on one record while every local outcome is PASS",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O08",
+   "gap": "AH-2",
+   "mutation": "an outcome outside the vocabulary",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O09",
+   "gap": "AH-2",
+   "mutation": "PASS recorded where the engine's own report says rejected",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O10",
+   "gap": "AH-2",
+   "mutation": "summary all PASS, raw comparison holding a FAIL",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O11",
+   "gap": "AH-2",
+   "mutation": "engine report altered after its digest was recorded",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "O12",
+   "gap": "AH-2",
+   "mutation": "one record without its closure outcome",
+   "required": "EVIDENCE",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N01",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome ERROR in one engine",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N02",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome TIMEOUT in one engine",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N03",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome UNSUPPORTED in one engine",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N04",
+   "gap": "AH-3",
+   "mutation": "N-7 NOT_RUN in an engine that ran elsewhere",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N05",
+   "gap": "AH-3",
+   "mutation": "one engine absent from N-7",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N06",
+   "gap": "AH-3",
+   "mutation": "N-7 rejected for an unrelated reason",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N07",
+   "gap": "AH-3",
+   "mutation": "N-7 absent",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N08",
+   "gap": "AH-3",
+   "mutation": "N-7 run on an export other than the registered altered one",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "N09",
+   "gap": "AH-3",
+   "mutation": "N-7 with a second record rejected",
+   "required": "CONTROL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "L01",
+   "gap": "AH-3",
+   "mutation": "live: replay with OxiLean only; does N-7 count as detected by the engines that never ran?",
+   "required": "NOT_RUN",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "P02",
+   "gap": "AH-4",
+   "mutation": "every stage PASS, seal and archive good",
+   "required": "PASS",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F01",
+   "gap": "AH-4",
+   "mutation": "tar exits 1",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F02",
+   "gap": "AH-4",
+   "mutation": "tar exits 0 and writes a truncated archive",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F03",
+   "gap": "AH-4",
+   "mutation": "the manifest cannot be written",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F04",
+   "gap": "AH-4",
+   "mutation": "one stage absent from the stage record",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F05",
+   "gap": "AH-4",
+   "mutation": "one stage recorded twice",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F06",
+   "gap": "AH-4",
+   "mutation": "a stage with an unknown status word",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F07",
+   "gap": "AH-4",
+   "mutation": "a symbolic link in the evidence",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F08",
+   "gap": "AH-4",
+   "mutation": "the archive lacks one sealed file",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "F09",
+   "gap": "AH-4",
+   "mutation": "one stage NOT_RUN and tar exits 1",
+   "required": "FAIL",
+   "baseline_prediction": "INCOMPLETE"
+  },
+  {
+   "id": "F10",
+   "gap": "AH-4",
+   "mutation": "the archive path is occupied by a directory",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "P03",
+   "gap": "AH-5",
+   "mutation": "tests against the upstream Scripts",
+   "required": "PASS",
+   "baseline_prediction": "accepts"
+  },
+  {
+   "id": "T01",
+   "gap": "AH-5",
+   "mutation": "tests that cannot import the Scripts at all",
+   "required": "FAIL",
+   "baseline_prediction": "accepts"
+  }
+ ]
+}
