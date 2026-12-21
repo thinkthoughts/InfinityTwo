@@ -1,0 +1,4505 @@
+{
+ "format": "rlt-rl-001c/rlt-report/1",
+ "entries": [
+  {
+   "id": "admissible.h45.bounds",
+   "path": "tests/rlt007s1/accept/BOUNDS.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.distinct.g0",
+   "path": "tests/rlt007s1/accept/DG_0.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.distinct.g1",
+   "path": "tests/rlt007s1/accept/DG_1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.distinct.g2",
+   "path": "tests/rlt007s1/accept/DG_2.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.distinct.g3",
+   "path": "tests/rlt007s1/accept/DG_3.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.101_3",
+   "path": "tests/rlt007s4/accept/OM_101.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.103_1",
+   "path": "tests/rlt007s4/accept/OM_103.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.107_1",
+   "path": "tests/rlt007s4/accept/OM_107.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.109_3",
+   "path": "tests/rlt007s4/accept/OM_109.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.113_4",
+   "path": "tests/rlt007s4/accept/OM_113.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.11_9",
+   "path": "tests/rlt006/accept/OM_11.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.127_1",
+   "path": "tests/rlt007s4/accept/OM_127.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.131_1",
+   "path": "tests/rlt007s4/accept/OM_131.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.137_1",
+   "path": "tests/rlt007s4/accept/OM_137.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.139_3",
+   "path": "tests/rlt007s4/accept/OM_139.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.13_3",
+   "path": "tests/rlt006/accept/OM_13.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.149_3",
+   "path": "tests/rlt007s4/accept/OM_149.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.151_1",
+   "path": "tests/rlt007s4/accept/OM_151.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.157_1",
+   "path": "tests/rlt007s4/accept/OM_157.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.163_3",
+   "path": "tests/rlt007s4/accept/OM_163.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.167_1",
+   "path": "tests/rlt007s4/accept/OM_167.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.173_1",
+   "path": "tests/rlt007s4/accept/OM_173.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.179_4",
+   "path": "tests/rlt007s4/accept/OM_179.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.17_1",
+   "path": "tests/rlt006/accept/OM_17.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.181_3",
+   "path": "tests/rlt007s4/accept/OM_181.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.191_4",
+   "path": "tests/rlt007s4/accept/OM_191.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.193_3",
+   "path": "tests/rlt007s4/accept/OM_193.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.197_1",
+   "path": "tests/rlt007s4/accept/OM_197.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.199_3",
+   "path": "tests/rlt007s4/accept/OM_199.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.19_13",
+   "path": "tests/rlt006/accept/OM_19.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.211_3",
+   "path": "tests/rlt007s4/accept/OM_211.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.23_17",
+   "path": "tests/rlt006/accept/OM_23.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.29_4",
+   "path": "tests/rlt006/accept/OM_29.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.2_1",
+   "path": "tests/rlt006/accept/OM_02.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.31_11",
+   "path": "tests/rlt006/accept/OM_31.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.37_4",
+   "path": "tests/rlt006/accept/OM_37.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.3_1",
+   "path": "tests/rlt006/accept/OM_03.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.41_4",
+   "path": "tests/rlt006/accept/OM_41.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.43_3",
+   "path": "tests/rlt006/accept/OM_43.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.47_1",
+   "path": "tests/rlt007s4/accept/OM_047.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.53_6",
+   "path": "tests/rlt007s4/accept/OM_053.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.59_6",
+   "path": "tests/rlt007s4/accept/OM_059.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.5_3",
+   "path": "tests/rlt006/accept/OM_05.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.61_1",
+   "path": "tests/rlt007s4/accept/OM_061.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.67_1",
+   "path": "tests/rlt007s4/accept/OM_067.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.71_4",
+   "path": "tests/rlt007s4/accept/OM_071.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.73_3",
+   "path": "tests/rlt007s4/accept/OM_073.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.79_3",
+   "path": "tests/rlt007s4/accept/OM_079.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.7_6",
+   "path": "tests/rlt006/accept/OM_07.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.83_3",
+   "path": "tests/rlt007s4/accept/OM_083.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.89_1",
+   "path": "tests/rlt007s4/accept/OM_089.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.97_1",
+   "path": "tests/rlt007s4/accept/OM_097.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "admissible.h45.omits.tail_1",
+   "path": "tests/rlt007s3/accept/TAIL.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "arith.add.29_1_30",
+   "path": "tests/accept/R_math29_pairing.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ADD",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "arith.conditional.2x3_7",
+   "path": "tests/accept/M1_conditional.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 1,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "dvd.1_8",
+   "path": "tests/rlt005/accept/PD_1_8.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "dvd.2_0",
+   "path": "tests/m3e/accept/PD_00.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 4
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 4
+    }
+   },
+   "goal_holds_in": "saturating 0..3"
+  },
+  {
+   "id": "dvd.2_10",
+   "path": "tests/m3e/accept/PD_10.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 12
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 12
+    }
+   },
+   "goal_holds_in": "saturating 0..11"
+  },
+  {
+   "id": "dvd.2_12",
+   "path": "tests/m3e/accept/PD_12.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 14
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 14
+    }
+   },
+   "goal_holds_in": "saturating 0..13"
+  },
+  {
+   "id": "dvd.2_14",
+   "path": "tests/m3e/accept/PD_14.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 16
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 16
+    }
+   },
+   "goal_holds_in": "saturating 0..15"
+  },
+  {
+   "id": "dvd.2_16",
+   "path": "tests/m3e/accept/PD_16.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 18
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 18
+    }
+   },
+   "goal_holds_in": "saturating 0..17"
+  },
+  {
+   "id": "dvd.2_18",
+   "path": "tests/m3e/accept/PD_18.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 20
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 20
+    }
+   },
+   "goal_holds_in": "saturating 0..19"
+  },
+  {
+   "id": "dvd.2_2",
+   "path": "tests/m3e/accept/PD_02.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 4
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 4
+    }
+   },
+   "goal_holds_in": "saturating 0..3"
+  },
+  {
+   "id": "dvd.2_20",
+   "path": "tests/m3e/accept/PD_20.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 22
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 22
+    }
+   },
+   "goal_holds_in": "saturating 0..21"
+  },
+  {
+   "id": "dvd.2_22",
+   "path": "tests/m3e/accept/PD_22.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 24
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 24
+    }
+   },
+   "goal_holds_in": "saturating 0..23"
+  },
+  {
+   "id": "dvd.2_24",
+   "path": "tests/m3e/accept/PD_24.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 26
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 26
+    }
+   },
+   "goal_holds_in": "saturating 0..25"
+  },
+  {
+   "id": "dvd.2_26",
+   "path": "tests/m3e/accept/PD_26.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 28
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 28
+    }
+   },
+   "goal_holds_in": "saturating 0..27"
+  },
+  {
+   "id": "dvd.2_28",
+   "path": "tests/m3e/accept/PD_28.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 30
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 30
+    }
+   },
+   "goal_holds_in": "saturating 0..29"
+  },
+  {
+   "id": "dvd.2_4",
+   "path": "tests/m3e/accept/PD_04.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 6
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 6
+    }
+   },
+   "goal_holds_in": "saturating 0..5"
+  },
+  {
+   "id": "dvd.2_6",
+   "path": "tests/m3e/accept/PD_06.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 8
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 8
+    }
+   },
+   "goal_holds_in": "saturating 0..7"
+  },
+  {
+   "id": "dvd.2_8",
+   "path": "tests/m3c/accept/CA01_two_divides_eight.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "dvd.3_15",
+   "path": "tests/m3e/accept/PD_15.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 17
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 17
+    }
+   },
+   "goal_holds_in": "saturating 0..16"
+  },
+  {
+   "id": "dvd.3_21",
+   "path": "tests/m3e/accept/PD_21.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 23
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 23
+    }
+   },
+   "goal_holds_in": "saturating 0..22"
+  },
+  {
+   "id": "dvd.3_27",
+   "path": "tests/m3e/accept/PD_27.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 29
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 29
+    }
+   },
+   "goal_holds_in": "saturating 0..28"
+  },
+  {
+   "id": "dvd.3_3",
+   "path": "tests/m3e/accept/PD_03.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 5
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 5
+    }
+   },
+   "goal_holds_in": "saturating 0..4"
+  },
+  {
+   "id": "dvd.3_9",
+   "path": "tests/m3e/accept/PD_09.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 11
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 11
+    }
+   },
+   "goal_holds_in": "saturating 0..10"
+  },
+  {
+   "id": "dvd.4_8",
+   "path": "tests/rlt005/accept/PD_4_8.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "dvd.5_25",
+   "path": "tests/m3e/accept/PD_25.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 27
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 27
+    }
+   },
+   "goal_holds_in": "saturating 0..26"
+  },
+  {
+   "id": "dvd.5_5",
+   "path": "tests/m3e/accept/PD_05.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "dvd.8_8",
+   "path": "tests/rlt005/accept/PD_8_8.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "dvd.free235.1",
+   "path": "tests/m3e/accept/F_01.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "dvd.free235.11",
+   "path": "tests/m3e/accept/F_11.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..12"
+  },
+  {
+   "id": "dvd.free235.13",
+   "path": "tests/m3e/accept/F_13.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..14"
+  },
+  {
+   "id": "dvd.free235.17",
+   "path": "tests/m3e/accept/F_17.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..18"
+  },
+  {
+   "id": "dvd.free235.19",
+   "path": "tests/m3e/accept/F_19.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..20"
+  },
+  {
+   "id": "dvd.free235.23",
+   "path": "tests/m3e/accept/F_23.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..24"
+  },
+  {
+   "id": "dvd.free235.29",
+   "path": "tests/m3e/accept/F_29.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..30"
+  },
+  {
+   "id": "dvd.free235.7",
+   "path": "tests/m3c/accept/CA05_free235_seven.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.not.2_1",
+   "path": "tests/m3e/accept/ND_2_01.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..3"
+  },
+  {
+   "id": "dvd.not.2_11",
+   "path": "tests/m3e/accept/ND_2_11.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..12"
+  },
+  {
+   "id": "dvd.not.2_13",
+   "path": "tests/m3e/accept/ND_2_13.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..14"
+  },
+  {
+   "id": "dvd.not.2_17",
+   "path": "tests/m3e/accept/ND_2_17.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..18"
+  },
+  {
+   "id": "dvd.not.2_19",
+   "path": "tests/m3e/accept/ND_2_19.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..20"
+  },
+  {
+   "id": "dvd.not.2_23",
+   "path": "tests/m3e/accept/ND_2_23.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..24"
+  },
+  {
+   "id": "dvd.not.2_29",
+   "path": "tests/m3e/accept/ND_2_29.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..30"
+  },
+  {
+   "id": "dvd.not.2_7",
+   "path": "tests/m3c/accept/CA02_two_not_divides_seven.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.not.3_1",
+   "path": "tests/m3e/accept/ND_3_01.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..4"
+  },
+  {
+   "id": "dvd.not.3_11",
+   "path": "tests/m3e/accept/ND_3_11.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..12"
+  },
+  {
+   "id": "dvd.not.3_13",
+   "path": "tests/m3e/accept/ND_3_13.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..14"
+  },
+  {
+   "id": "dvd.not.3_17",
+   "path": "tests/m3e/accept/ND_3_17.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..18"
+  },
+  {
+   "id": "dvd.not.3_19",
+   "path": "tests/m3e/accept/ND_3_19.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..20"
+  },
+  {
+   "id": "dvd.not.3_23",
+   "path": "tests/m3e/accept/ND_3_23.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..24"
+  },
+  {
+   "id": "dvd.not.3_29",
+   "path": "tests/m3e/accept/ND_3_29.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..30"
+  },
+  {
+   "id": "dvd.not.3_5",
+   "path": "tests/rlt005/accept/ND_3_5.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "dvd.not.3_7",
+   "path": "tests/m3c/accept/CA03_three_not_divides_seven.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.not.5_1",
+   "path": "tests/m3e/accept/ND_5_01.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "dvd.not.5_11",
+   "path": "tests/m3e/accept/ND_5_11.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..12"
+  },
+  {
+   "id": "dvd.not.5_13",
+   "path": "tests/m3e/accept/ND_5_13.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..14"
+  },
+  {
+   "id": "dvd.not.5_17",
+   "path": "tests/m3e/accept/ND_5_17.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..18"
+  },
+  {
+   "id": "dvd.not.5_19",
+   "path": "tests/m3e/accept/ND_5_19.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..20"
+  },
+  {
+   "id": "dvd.not.5_23",
+   "path": "tests/m3e/accept/ND_5_23.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..24"
+  },
+  {
+   "id": "dvd.not.5_29",
+   "path": "tests/m3e/accept/ND_5_29.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..30"
+  },
+  {
+   "id": "dvd.not.5_3",
+   "path": "tests/rlt005/accept/ND_5_3.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "dvd.not.5_7",
+   "path": "tests/m3c/accept/CA04_five_not_divides_seven.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.not.6_2",
+   "path": "tests/rlt005/accept/ND_6_2.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..7"
+  },
+  {
+   "id": "dvd.not.7_1",
+   "path": "tests/rlt005/accept/ND_7_1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.witnesswise.2_7",
+   "path": "tests/m3c/accept/CA06_two_witnesswise.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.witnesswise.3_7",
+   "path": "tests/m3c/accept/CA07_three_witnesswise.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "dvd.witnesswise.5_7",
+   "path": "tests/m3c/accept/CA08_five_witnesswise.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..8"
+  },
+  {
+   "id": "matchable.coprime_one",
+   "path": "tests/rlt005/accept/MCO_one_is_coprime_to_all.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 3
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 3"
+    }
+   },
+   "goal_holds_in": "saturating 0..2"
+  },
+  {
+   "id": "matchable.divisors.8",
+   "path": "tests/rlt005/accept/MD8_divisors_of_eight.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..4"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 4"
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "matchable.not.8.contradiction",
+   "path": "tests/rlt005/accept/MC_no_assignment.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "matchable.not.8.nonvacuous",
+   "path": "tests/rlt005/accept/MNV_conditions_without_distinctness.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 3"
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "matchable.not.8",
+   "path": "tests/rlt005/accept/MN8_eight_is_not_matchable.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..4"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 4"
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "matchable.not_coprime.2_2",
+   "path": "tests/rlt005/accept/MNC_two_not_coprime_to_two.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..3"
+  },
+  {
+   "id": "matchable.odd_partner.2",
+   "path": "tests/rlt005/accept/MO2_partner_of_2_is_odd.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "matchable.odd_partner.4",
+   "path": "tests/rlt005/accept/MO4_partner_of_4_is_odd.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 7
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "matchable.odd_partner.8",
+   "path": "tests/rlt005/accept/MO8_partner_of_8_is_odd.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 10
+    }
+   },
+   "goal_holds_in": "saturating 0..9"
+  },
+  {
+   "id": "matchable.partners.4",
+   "path": "tests/rlt005/accept/MP4_partners_one_to_four.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..5"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 5"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "matchable.pigeonhole.1_3",
+   "path": "tests/rlt005/accept/MPH_three_values_in_one_three.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 5
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 5
+    }
+   },
+   "goal_holds_in": "saturating 0..4"
+  },
+  {
+   "id": "mod30.backward",
+   "path": "tests/m3e/accept/E_BWD.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..30"
+  },
+  {
+   "id": "mod30.classification",
+   "path": "tests/m3e/accept/E_T1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "mod30.forward",
+   "path": "tests/m3e/accept/E_FWD.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "mod30.forward_at.7",
+   "path": "tests/m3e/accept/EA_07.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "order.below.0",
+   "path": "tests/m3d/accept/DA04_nothing_below_zero.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: saturating 0..1",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 2
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..1"
+  },
+  {
+   "id": "order.below.1",
+   "path": "tests/m3d/accept/DA03_below_one.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 2"
+    }
+   },
+   "goal_holds_in": "saturating 0..2"
+  },
+  {
+   "id": "order.below.3",
+   "path": "tests/m3d/accept/DA02_below_three.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..3"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 4"
+    }
+   },
+   "goal_holds_in": "saturating 0..4"
+  },
+  {
+   "id": "order.below.30",
+   "path": "tests/m3d/accept/DA01_below_thirty.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..30"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 31"
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "order.below.5",
+   "path": "tests/rlt005/accept/B5_below_five.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..5"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 6"
+    }
+   },
+   "goal_holds_in": "saturating 0..6"
+  },
+  {
+   "id": "order.below30_at.7",
+   "path": "tests/m3d/accept/DA05_seven_from_the_enumeration.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "order.split.o1",
+   "path": "tests/rlt007s2a/accept/O_1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 43
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 43
+    }
+   },
+   "goal_holds_in": "saturating 0..42"
+  },
+  {
+   "id": "order.split.o2",
+   "path": "tests/rlt007s2a/accept/O_2.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 81
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 81
+    }
+   },
+   "goal_holds_in": "saturating 0..80"
+  },
+  {
+   "id": "order.split.o3",
+   "path": "tests/rlt007s2a/accept/O_3.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 115
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 115
+    }
+   },
+   "goal_holds_in": "saturating 0..114"
+  },
+  {
+   "id": "order.split.o4",
+   "path": "tests/rlt007s2a/accept/O_4.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 159
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 159
+    }
+   },
+   "goal_holds_in": "saturating 0..158"
+  },
+  {
+   "id": "order.split.o5",
+   "path": "tests/rlt007s2a/accept/O_5.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 193
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 193
+    }
+   },
+   "goal_holds_in": "saturating 0..192"
+  },
+  {
+   "id": "order.split.o6",
+   "path": "tests/rlt007s2a/accept/O_6.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 215
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 215
+    }
+   },
+   "goal_holds_in": "saturating 0..214"
+  },
+  {
+   "id": "primes.below_213",
+   "path": "tests/rlt007s2a/accept/C.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  },
+  {
+   "id": "primes.exhaustive.r1",
+   "path": "tests/rlt007s2a/accept/E_1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 43
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 43
+    }
+   },
+   "goal_holds_in": "saturating 0..42"
+  },
+  {
+   "id": "primes.exhaustive.r2",
+   "path": "tests/rlt007s2a/accept/E_2.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 81
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 81
+    }
+   },
+   "goal_holds_in": "saturating 0..80"
+  },
+  {
+   "id": "primes.exhaustive.r3",
+   "path": "tests/rlt007s2a/accept/E_3.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 115
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 115
+    }
+   },
+   "goal_holds_in": "saturating 0..114"
+  },
+  {
+   "id": "primes.exhaustive.r4",
+   "path": "tests/rlt007s2a/accept/E_4.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 159
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 159
+    }
+   },
+   "goal_holds_in": "saturating 0..158"
+  },
+  {
+   "id": "primes.exhaustive.r5",
+   "path": "tests/rlt007s2a/accept/E_5.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 193
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 193
+    }
+   },
+   "goal_holds_in": "saturating 0..192"
+  },
+  {
+   "id": "primes.exhaustive.r6",
+   "path": "tests/rlt007s2a/accept/E_6.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 215
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 215
+    }
+   },
+   "goal_holds_in": "saturating 0..214"
+  },
+  {
+   "id": "primes.nonprime.i1",
+   "path": "tests/rlt007s2a/accept/N_1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 42
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 42
+    }
+   },
+   "goal_holds_in": "saturating 0..41"
+  },
+  {
+   "id": "primes.nonprime.i2",
+   "path": "tests/rlt007s2a/accept/N_2.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 80
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 80
+    }
+   },
+   "goal_holds_in": "saturating 0..79"
+  },
+  {
+   "id": "primes.nonprime.i3",
+   "path": "tests/rlt007s2a/accept/N_3.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 114
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 114
+    }
+   },
+   "goal_holds_in": "saturating 0..113"
+  },
+  {
+   "id": "primes.nonprime.i4",
+   "path": "tests/rlt007s2a/accept/N_4.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 158
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 158
+    }
+   },
+   "goal_holds_in": "saturating 0..157"
+  },
+  {
+   "id": "primes.nonprime.i5",
+   "path": "tests/rlt007s2a/accept/N_5.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 192
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 192
+    }
+   },
+   "goal_holds_in": "saturating 0..191"
+  },
+  {
+   "id": "primes.nonprime.i6",
+   "path": "tests/rlt007s2a/accept/N_6.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 214
+    }
+   },
+   "goal_holds_in": "saturating 0..213"
+  }
+ ]
+}

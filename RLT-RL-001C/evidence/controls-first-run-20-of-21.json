@@ -1,0 +1,223 @@
+{
+ "H-1": {
+  "as_required": true,
+  "seen": "detected: recursive_types, universe_quantified; the theory grants the listed items whether or not they are used"
+ },
+ "H-2": {
+  "as_required": true,
+  "seen": [
+   "detected: universe_quantified; the theory grants the listed items whether or not they are used",
+   []
+  ]
+ },
+ "H-5": {
+  "as_required": true,
+  "seen": [
+   "detected: universe_quantified; the theory grants the listed items whether or not they are used",
+   [
+    "C.Church"
+   ]
+  ]
+ },
+ "H-3": {
+  "as_required": true,
+  "seen": [
+   "W.Tally"
+  ]
+ },
+ "H-4": {
+  "as_required": true,
+  "seen": [
+   "C.ForAllTypes"
+  ]
+ },
+ "H-4b": {
+  "as_required": true,
+  "seen": [
+   "C.Packed.mk"
+  ]
+ },
+ "H-6": {
+  "as_required": true,
+  "seen": [
+   [
+    "C.Rose",
+    "List"
+   ],
+   [
+    "C.A",
+    "C.B"
+   ]
+  ]
+ },
+ "H-7": {
+  "as_required": true,
+  "seen": [
+   "C.Loop"
+  ]
+ },
+ "H-8": {
+  "as_required": true,
+  "seen": "detected: universe_quantified; the theory grants the listed items whether or not they are used"
+ },
+ "H-9": {
+  "as_required": true,
+  "seen": [
+   "Nat"
+  ]
+ },
+ "H-10": {
+  "as_required": true,
+  "seen": [
+   "W.Stock",
+   "W.first",
+   "W.next",
+   "W.next_inj",
+   "W.next_ne"
+  ]
+ },
+ "H-11": {
+  "as_required": true,
+  "seen": "no registered commitment detected; the theory grants the listed items whether or not they are used"
+ },
+ "H-12": {
+  "as_required": true,
+  "seen": {
+   "status": "INCOMPLETE",
+   "reason": "INCOMPLETE C.hidden: undeclared ['W.Tally']"
+  }
+ },
+ "H-13": {
+  "as_required": true,
+  "seen": {
+   "status": "REFUSED",
+   "reason": "C.no_such_theorem: no such theorem in the export"
+  }
+ },
+ "H-14": {
+  "as_required": true,
+  "seen": {
+   "status": "REFUSED",
+   "reason": "witness C.admitted rests on ['sorryAx']"
+  }
+ },
+ "H-15 (added): witness of another statement": {
+  "as_required": true,
+  "seen": {
+   "status": "REFUSED",
+   "reason": "the witness has another statement"
+  }
+ },
+ "L-1": {
+  "as_required": true,
+  "seen": {
+   "id": "M3e.ND_2_01",
+   "path": "tests/m3e/accept/ND_2_01.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..3"
+  }
+ },
+ "L-2": {
+  "as_required": true,
+  "seen": {
+   "id": "M3e.EA_07",
+   "path": "tests/m3e/accept/EA_07.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [
+    "add_succ",
+    "add_zero",
+    "mul_succ",
+    "mul_zero",
+    "q1_succ_inj",
+    "q2_zero_ne_succ",
+    "q3_zero_or_succ"
+   ],
+   "assumptions": 0,
+   "commitment": "infinite models only",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q1_succ_inj",
+     "countermodel": "saturating 0..1"
+    },
+    "q2_zero_ne_succ": {
+     "status": "NECESSARY",
+     "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+     "countermodel": "integers modulo 1"
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  }
+ },
+ "L-3": {
+  "as_required": true,
+  "seen": {
+   "id": "RL001C.L3",
+   "path": "tests/L3.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ADD",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 2,
+   "commitment": "infinite models only"
+  }
+ },
+ "L-4": {
+  "as_required": true,
+  "seen": {
+   "id": "R.math29.pairing",
+   "path": "tests/accept/R_math29_pairing.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ADD",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  }
+ },
+ "L-5": {
+  "as_required": false,
+  "seen": {
+   "q1_succ_inj": {
+    "status": "NECESSARY",
+    "relative_to": "ROBINSON-Q less q1_succ_inj",
+    "countermodel": "saturating 0..1"
+   },
+   "q2_zero_ne_succ": {
+    "status": "NECESSARY",
+    "relative_to": "ROBINSON-Q less q2_zero_ne_succ",
+    "countermodel": "integers modulo 1"
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+'F.accepted_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F.simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'F.iter_law' does not depend on any axioms
+'F.parity_law' does not depend on any axioms
+'F.conf_stage' does not depend on any axioms
+'F.counter_forced' does not depend on any axioms
+'F.iter_add_instance' does not depend on any axioms
+'F.table_partial' depends on axioms: [propext, Classical.choice]
+'W.six_enumerated' does not depend on any axioms

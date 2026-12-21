@@ -1,0 +1,38 @@
+{
+ "format": "rlt-rl-001c/rlt-report/1",
+ "entries": [
+  {
+   "id": "RL001C.R1",
+   "path": "tests/R1.rlt",
+   "status": "REPORTED",
+   "granted": "ROBINSON-Q",
+   "used": [],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers",
+   "demonstrated": {
+    "q1_succ_inj": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    },
+    "q2_zero_ne_succ": {
+     "status": "UNDETERMINED",
+     "tried_up_to": 32
+    }
+   },
+   "goal_holds_in": "saturating 0..31"
+  },
+  {
+   "id": "RL001C.L3",
+   "path": "tests/L3.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ADD",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 2,
+   "commitment": "infinite models only"
+  }
+ ]
+}

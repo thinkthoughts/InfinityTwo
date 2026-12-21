@@ -1,0 +1,8 @@
+[
+ {"target": "RL.six_site_example", "commitment": "recursive_types", "status": "REMOVABLE_BY_RESTATEMENT", "witness": "W.six_enumerated",
+  "link": ["F.accepted_of_finite", "F.finite_of_accepted"], "relative_to": "Lean; the link itself reaches Nat and rational arithmetic"},
+ {"target": "RL.six_site_example", "commitment": "axioms", "status": "REMOVABLE_BY_RESTATEMENT", "witness": "W.six_enumerated",
+  "link": ["F.accepted_of_finite", "F.finite_of_accepted"], "relative_to": "Lean; the link itself reports the three axioms"},
+ {"target": "W.iter_add", "commitment": "recursive_types", "status": "REMOVABLE_BY_RESTATEMENT", "witness": "F.iter_law",
+  "link": ["F.iter_add_instance"], "relative_to": "Lean; Nat is exchanged for quantification over types and predicates"}
+]

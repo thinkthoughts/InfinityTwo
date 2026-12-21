@@ -1,0 +1,182 @@
+{
+ "S-7": {
+  "same_statement": true,
+  "uses_finite": true,
+  "avoids_accepted": true
+ },
+ "S-8": {
+  "same_statement": true,
+  "uses_accepted": true,
+  "avoids_finite": true
+ },
+ "S-9": {
+  "W.six_enumerated": {
+   "recursive_types": 0,
+   "axioms": 0
+  },
+  "F.simulation": {
+   "recursive_types": 14,
+   "axioms": 3
+  },
+  "F.accepted_of_finite": {
+   "recursive_types": 14,
+   "axioms": 3
+  },
+  "F.finite_of_accepted": {
+   "recursive_types": 14,
+   "axioms": 3
+  }
+ },
+ "S-10": {
+  "rows": [
+   [
+    "even to odd",
+    0,
+    0,
+    0,
+    0,
+    true
+   ],
+   [
+    "even to odd",
+    1,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "even to odd",
+    2,
+    0,
+    0,
+    0,
+    true
+   ],
+   [
+    "even to odd",
+    3,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "even to odd",
+    4,
+    0,
+    0,
+    0,
+    true
+   ],
+   [
+    "even to odd",
+    5,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "odd to even",
+    0,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "odd to even",
+    1,
+    0,
+    0,
+    0,
+    true
+   ],
+   [
+    "odd to even",
+    2,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "odd to even",
+    3,
+    0,
+    0,
+    0,
+    true
+   ],
+   [
+    "odd to even",
+    4,
+    2,
+    2,
+    2,
+    true
+   ],
+   [
+    "odd to even",
+    5,
+    0,
+    0,
+    0,
+    true
+   ]
+  ],
+  "all_hold": true,
+  "distinct_table_entries_used": [
+   [
+    0,
+    0
+   ],
+   [
+    2,
+    2
+   ]
+  ]
+ },
+ "F-3 outside Lean": {
+  "rejected": true,
+  "row": [
+   [
+    0,
+    0,
+    0,
+    1,
+    false
+   ]
+  ]
+ },
+ "unaltered": [
+  0,
+  []
+ ],
+ "F-1": {
+  "detected": true,
+  "failing": [
+   "mean_exact"
+  ]
+ },
+ "F-2": {
+  "detected": true,
+  "failing": [
+   "left_mod",
+   "read_left"
+  ]
+ },
+ "F-3": {
+  "detected": true,
+  "failing": [
+   "accepted_of_finite",
+   "finite_of_accepted",
+   "six_enumerated"
+  ]
+ },
+ "F-4": {
+  "proved": true
+ },
+ "ok": true
+}

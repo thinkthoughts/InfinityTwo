@@ -1,0 +1,2260 @@
+{
+ "format": "rlt-rl-001c/report/1",
+ "theory": "Lean 4.37.0-rc1",
+ "export_sha256": "886ba27cd42bf5cbde0621263497b7e52b8e72d218b337d3da23fa650722dca2",
+ "granted": [
+  "infinite types, by inductive declaration (no axiom; `#print axioms` is silent)",
+  "an unbounded hierarchy of universes, each larger than any type indexed by a member (no axiom)",
+  "quantification over all propositions and predicates (impredicative Prop)",
+  "function types over infinite domains",
+  "quotient types"
+ ],
+ "blind_spots": [
+  "infinity supplied as a hypothesis on a type variable",
+  "whether a recursive type really is infinite (it is reported as a candidate)",
+  "functions on infinite domains, beyond the domain itself being reported",
+  "logical strength needed",
+  "faithfulness of the export to its source"
+ ],
+ "reports": [
+  {
+   "target": "RL.stages_eq_pathSum",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.stages_add",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.stages_periodic",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.total_stages",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.stages_bounds",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.stages_reflect",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.fixed_iff_const",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.rule_injective",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.family_iff",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.exchange_unique",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.constants_of_total",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.family_admissible",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.four_premises_insufficient",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.KList",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.premises_needed",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.reversal_iff_half",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.stages_alt",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.alternating_persists",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.PPoly",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "RL.six_site_example",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": [
+     {
+      "target": "RL.six_site_example",
+      "commitment": "recursive_types",
+      "status": "REMOVABLE_BY_RESTATEMENT",
+      "witness": "W.six_enumerated",
+      "link": [
+       "F.accepted_of_finite",
+       "F.finite_of_accepted"
+      ],
+      "relative_to": "Lean; the link itself reaches Nat and rational arithmetic"
+     }
+    ],
+    "axioms": [
+     {
+      "target": "RL.six_site_example",
+      "commitment": "axioms",
+      "status": "REMOVABLE_BY_RESTATEMENT",
+      "witness": "W.six_enumerated",
+      "link": [
+       "F.accepted_of_finite",
+       "F.finite_of_accepted"
+      ],
+      "relative_to": "Lean; the link itself reports the three axioms"
+     }
+    ],
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.infinite_type_exists",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.no_small_index",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.stages_add_plain",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.iter_add",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": [
+     {
+      "target": "W.iter_add",
+      "commitment": "recursive_types",
+      "status": "REMOVABLE_BY_RESTATEMENT",
+      "witness": "F.iter_law",
+      "link": [
+       "F.iter_add_instance"
+      ],
+      "relative_to": "Lean; Nat is exchanged for quantification over types and predicates"
+     }
+    ],
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.six_enumerated",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {},
+   "summary": "no registered commitment detected; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.detour",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.tally_refl",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "W.Tally"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "W.Tally"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.stock_infinite",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [
+      "W.Stock"
+     ],
+     "beyond_permitted": [
+      "W.Stock"
+     ],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [
+      "W.Stock",
+      "W.first",
+      "W.next",
+      "W.next_inj",
+      "W.next_ne"
+     ],
+     "beyond_permitted": [
+      "W.Stock",
+      "W.first",
+      "W.next",
+      "W.next_inj",
+      "W.next_ne"
+     ],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {
+    "axioms": "UNDETERMINED"
+   },
+   "summary": "detected: axioms; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "W.q1_q2_force",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.pos_injective",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.pos_range",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.val_injective",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.mean_exact",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.left_mod",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.right_mod",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.read_left",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.read_right",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.simulation",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.encoding_unique",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.encoding_exists",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.table_partial",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.start_encodes",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.read_six",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.accepted_of_finite",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.finite_of_accepted",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.six_site_from_finite",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.finite_from_six_site",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Int.Internal.Linear.Expr",
+      "Int.Internal.Linear.Poly",
+      "Lean.Data.AC.Expr",
+      "Lean.Grind.CommRing.Expr",
+      "Lean.Grind.CommRing.Mon",
+      "Lean.Grind.CommRing.Poly",
+      "Lean.Grind.Linarith.Expr",
+      "Lean.Grind.Linarith.Poly",
+      "Lean.Name",
+      "Lean.RArray",
+      "Lean.Syntax",
+      "List",
+      "Nat",
+      "Nat.Internal.Linear.Expr"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 3
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.period_needed",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Lean.Name",
+      "Lean.Syntax",
+      "List",
+      "Nat"
+     ],
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ],
+     "beyond_permitted": [],
+     "quotient": true,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "axioms": "UNDETERMINED",
+    "quotient": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, axioms, quotient; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.iter_law",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": true
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {
+    "universe_quantified": "UNDETERMINED",
+    "predicate_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: universe_quantified, predicate_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.conf_stage",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {},
+   "summary": "no registered commitment detected; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.parity_law",
+   "detected": {
+    "statement": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {},
+   "summary": "no registered commitment detected; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.iter_add_instance",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.counter_forced",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2,
+     "universe_quantified": true,
+     "universe_in_own_words": true,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 2
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED",
+    "universe_quantified": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types, universe_quantified; the theory grants the listed items whether or not they are used"
+  },
+  {
+   "target": "F.counter_forced_nonvacuous",
+   "detected": {
+    "statement": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1,
+     "universe_quantified": false,
+     "universe_in_own_words": false,
+     "universe_through": [],
+     "predicate_quantified": false
+    },
+    "proof": {
+     "recursive_types": [
+      "Nat"
+     ],
+     "axioms": [],
+     "beyond_permitted": [],
+     "quotient": false,
+     "max_sort": 1
+    }
+   },
+   "demonstrated": {
+    "recursive_types": "UNDETERMINED"
+   },
+   "summary": "detected: recursive_types; the theory grants the listed items whether or not they are used"
+  }
+ ]
+}
