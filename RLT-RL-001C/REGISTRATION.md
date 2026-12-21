@@ -85,3 +85,6 @@ For RLT, "granted" is the registered axiom set, "detected" is the axioms used by
 ## Boundaries
 
 A reporting specification and an audit script. It judges no proof. 001A, 001B, RLT and RLT-RV are read only; scratch proofs stay outside RLT.
+
+---
+**Erratum, 2026-12-21, after the results.** The base commit is `9cabba377379d4c0b0732368058d52e173577370` (`9cabba3`). `9cabbab` above is a transcription error. Nothing else in this registration changed.

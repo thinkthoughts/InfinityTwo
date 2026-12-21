@@ -51,3 +51,6 @@ One table placing `six_enumerated`, T-2, `iter_add`, `no_small_index` and `six_s
 ## Stop
 
 Results, limits and next questions, then independent review. No reproof of other 001A theorems, no new axiom set, no kernel change.
+
+---
+**Erratum, 2026-12-21, after the results.** The base commit is `9cabba377379d4c0b0732368058d52e173577370` (`9cabba3`). `9cabbab` above is a transcription error. Nothing else in this registration changed.
