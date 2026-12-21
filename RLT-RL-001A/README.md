@@ -19,4 +19,6 @@ RL_COMMIT=<candidate> sh RLT-RL-001A/acceptance.sh ~/rl-001a-acceptance
 
 `RL_ACCEPTANCE=PASS` needs every stage. Any missing backend gives `INCOMPLETE`, never `PASS`. Options and exit codes are at the top of [acceptance.sh](acceptance.sh).
 
+The developer dry run at `011f0a7` (fresh clone, non-root, 83 minutes, all 13 stages PASS) is in [evidence/dryrun-011f0a7-stages.tsv](evidence/dryrun-011f0a7-stages.tsv). It ran on the development host and does not count as independent acceptance. Later commits change only the time and memory notes in `acceptance.sh`, this file and the dry-run record.
+
 AI disclosure: Claude (Anthropic) wrote the registration, tools, proofs, corrections and reports under Dan Hawkley's direction. Follows the [RLT research policy](https://github.com/thinkthoughts/rlt/blob/main/POLICY.md).

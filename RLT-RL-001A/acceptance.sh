@@ -3,11 +3,11 @@
 #
 #   sh RLT-RL-001A/acceptance.sh OUT_DIR
 #
-# Needs git, python3 (3.8+), about 45 minutes, network to github.com. Writes only to OUT_DIR and to lean/*/.lake.
+# Needs git, python3 (3.8+), about 90 minutes, 6 GB of free memory, 12 GB of disk, network to github.com. Writes only to OUT_DIR and to lean/*/.lake.
 #   RL_COMMIT                  expected 40-hex commit of this branch (recommended: refuses any other HEAD)
 #   RL_LEAN_BIN                bin directory of the official Lean 4.37.0-rc1 (lean, lake, leanexport); unset: downloaded and digest-checked
 #   RL_CORE_ONLY=1             skip the Mathlib module (saves about 6 GB); the result can then be INCOMPLETE at best
-#   RL_SKIP_H=1                skip the 65-fault audit and its classification (about 35 minutes); INCOMPLETE at best
+#   RL_SKIP_H=1                skip the 65-fault audit and its classification (about 55 minutes); INCOMPLETE at best
 #   RL_RLT_RV                  clean checkout of thinkthoughts/rlt-rv at 5b8a95e3541be478cee18e3a52305681daa41641; unset: fetched
 #   RLT_SDK_OXILEAN_VERIFY, RLT_SDK_OXILEAN_PROVENANCE, RLT_SDK_NANODA_PINNED, RLT_SDK_NANODA_PATCHED   the accepted backends; unset: NOT_RUN
 #
