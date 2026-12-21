@@ -1,0 +1,23 @@
+'RL.Config' does not depend on any axioms
+'RL.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RL.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RL.lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RL.pathSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RL.alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat' does not depend on any axioms
+'Rat.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.neg' does not depend on any axioms
+'Rat.div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.maybeNormalize' depends on axioms: [propext]
+'Int.sub' does not depend on any axioms
+@[irreducible] protected def Rat.mul : Rat → Rat → Rat :=
+fun a b =>
+  let g1 := a.num.natAbs.gcd b.den;
+  let g2 := b.num.natAbs.gcd a.den;
+  { num := a.num.divExact ↑g1 ⋯ * b.num.divExact ↑g2 ⋯, den := a.den.divExact g2 ⋯ * b.den.divExact g1 ⋯, den_nz := ⋯,
+    reduced := ⋯ }
+'iter_add' does not depend on any axioms

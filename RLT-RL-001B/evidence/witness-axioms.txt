@@ -1,0 +1,9 @@
+'W.infinite_type_exists' does not depend on any axioms
+'W.no_small_index' does not depend on any axioms
+'W.stages_add_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'W.iter_add' does not depend on any axioms
+'W.six_enumerated' does not depend on any axioms
+'W.detour' does not depend on any axioms
+'W.tally_refl' does not depend on any axioms
+'W.stock_infinite' depends on axioms: [W.Stock, W.first, W.next, W.next_inj, W.next_ne]
+'W.q1_q2_force' does not depend on any axioms

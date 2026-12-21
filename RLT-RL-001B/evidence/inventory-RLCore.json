@@ -1,0 +1,1869 @@
+{
+ "format": "rlt-rl-001b/inventory/1",
+ "export_sha256": "505c3dddd9f03847d6a4a434b01c0a9fa9e53c15a309a91fd07de2f770317c67",
+ "records": 4463,
+ "theorems": {
+  "RL.stages_eq_pathSum": {
+   "statement": {
+    "declarations": 424,
+    "kinds": {
+     "ctor": 65,
+     "def": 211,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 42
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "410b42b00048c49cf8e58a078a67b23b2c0aea592081ba3c4568b5c7a3ee48de"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 2019,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 742,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 1003
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "a6c00a46cf49eb0711a912be00666c33812f03784b8376e6c14eb4c5a445f95e"
+   },
+   "proof": {
+    "declarations": 4229,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 197,
+     "def": 1451,
+     "inductive": 146,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 148,
+     "thm": 2279
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "43f7b4c3fe91b7a5f380a912b8222f28948128d798bdd3502ccbeee2a2759cbf"
+   }
+  },
+  "RL.stages_add": {
+   "statement": {
+    "declarations": 406,
+    "kinds": {
+     "ctor": 65,
+     "def": 197,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 38
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "0cb7ed95ae93fae4f524e10071e69a7c9377089f0982645677988f9164110646"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1951,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 715,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "64faa2f4626da025973422134497e88d098f118be4a38a86d87d568c394c1f43"
+   },
+   "proof": {
+    "declarations": 1955,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 717,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "e401e3a55b589febb153844f67c0220326aff0a70577425a45da0b33cbe0af1c"
+   }
+  },
+  "RL.stages_periodic": {
+   "statement": {
+    "declarations": 407,
+    "kinds": {
+     "ctor": 65,
+     "def": 198,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 38
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "b35e29d78c118a273fc8a55207153700b50062e89003c307062d00315e56aabc"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1952,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 716,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "068674806a1842e10f13cdcafadf0d01e974c4a47510a1874ececd771e8a1553"
+   },
+   "proof": {
+    "declarations": 3560,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 188,
+     "def": 1302,
+     "inductive": 139,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 141,
+     "thm": 1782
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "0932bac66e636f05dd0c99e7a40bc5bff075c70582e43269e339854c0e70115f"
+   }
+  },
+  "RL.total_stages": {
+   "statement": {
+    "declarations": 413,
+    "kinds": {
+     "ctor": 65,
+     "def": 202,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 40
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "726261ac68f96b8057726561e709161a73910753255fa004c224ef1cae8bcdf8"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1958,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 720,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "d1241285599671455bdd186160c09b66964405fdfcc603e12f686ee9b5f5a749"
+   },
+   "proof": {
+    "declarations": 3972,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 194,
+     "def": 1414,
+     "inductive": 143,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 145,
+     "thm": 2068
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "d1229d1e0214d81f070802a3e0ce62eade0cde357351416bb2826e25ab53ea59"
+   }
+  },
+  "RL.stages_bounds": {
+   "statement": {
+    "declarations": 422,
+    "kinds": {
+     "ctor": 65,
+     "def": 207,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 44
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "96cd33b75d3670c65c55ad01ce4295757aea1260876203509495dd56062345f4"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1953,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 717,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "c9b51da836e3b7c0a396bb01198f134d421ce948afe865e50049be097ce694b1"
+   },
+   "proof": {
+    "declarations": 3789,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 191,
+     "def": 1323,
+     "inductive": 142,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 144,
+     "thm": 1981
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "f9f601d5ff5e3d88d7d2f5331e13e6cbeeac1c8392555ef3eb44a9ea41f42ab2"
+   }
+  },
+  "RL.stages_reflect": {
+   "statement": {
+    "declarations": 407,
+    "kinds": {
+     "ctor": 65,
+     "def": 198,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 38
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "01b0f2fb1ea307fb7d8752dd05cd36a1ad54a73e498b754a02a5673f96e62d66"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1952,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 716,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "2ad0027469a7ec7fb8ff0b52d0255a1edd1a6fe64c4e58692befe873bff0b426"
+   },
+   "proof": {
+    "declarations": 3909,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 192,
+     "def": 1396,
+     "inductive": 142,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 144,
+     "thm": 2027
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "fc0987565d2bc61595a91150a67ebc8120bedb76ec4d0be27a3f2bf292ab94d6"
+   }
+  },
+  "RL.fixed_iff_const": {
+   "statement": {
+    "declarations": 407,
+    "kinds": {
+     "ctor": 66,
+     "def": 195,
+     "inductive": 53,
+     "rec": 55,
+     "thm": 38
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "39ab3140fceb20615fc60215d7174ed9973fa9df77c2cf6ac27720d374a01ae9"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1949,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 713,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "03c13572401a4ccdd8c8569dba105ab9f4e84c1c4634a6d4a0629a12bdd7c068"
+   },
+   "proof": {
+    "declarations": 3974,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 194,
+     "def": 1405,
+     "inductive": 143,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 145,
+     "thm": 2079
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "353410e5e21d453525d3c26eaca8c2627cc2ebf40abe623d5af5246ddabc0a1d"
+   }
+  },
+  "RL.rule_injective": {
+   "statement": {
+    "declarations": 378,
+    "kinds": {
+     "ctor": 64,
+     "def": 179,
+     "inductive": 51,
+     "rec": 53,
+     "thm": 31
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "ac6b225588897b05f9b126850396bec64709d1a6725e2fa179a1ed736c734d85"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1931,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 704,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 953
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "a25db4ef638c380e0ca2594297551c7e360e592490156191c95bef2679786fc9"
+   },
+   "proof": {
+    "declarations": 3549,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 158,
+     "def": 1201,
+     "inductive": 123,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 125,
+     "thm": 1934
+    },
+    "recursive_types": [
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "27826cb2ff357636a3eaf3f35923f5f503f1025736f58a2b104f6cce881ac132"
+   }
+  },
+  "RL.family_iff": {
+   "statement": {
+    "declarations": 395,
+    "kinds": {
+     "ctor": 65,
+     "def": 189,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 35
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "2f45faf8d6b61e9e8c803d803dca90dcb1b55ba07ba9a0005112a41caf1dde9c"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1950,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 716,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 960
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "559a0159357db19445b908cd9a34679e8d974e3a318141907f1c1f95a8f56fcb"
+   },
+   "proof": {
+    "declarations": 3915,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 186,
+     "def": 1334,
+     "inductive": 142,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 144,
+     "thm": 2101
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "82030e10840923a40a92717f631eb7ff037c34e3f829aa7d42680978bf5e4d58"
+   }
+  },
+  "RL.exchange_unique": {
+   "statement": {
+    "declarations": 432,
+    "kinds": {
+     "ctor": 66,
+     "def": 212,
+     "inductive": 53,
+     "rec": 55,
+     "thm": 46
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "bb887b6627f31dfa3c6a16295df70c6be79bdb1e2c9164815655394da95da882"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1959,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 721,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "a705d6ba5182685b48f79c7567deed4aec84c58d09bec0aad0b45fd12ac59235"
+   },
+   "proof": {
+    "declarations": 4132,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 197,
+     "def": 1421,
+     "inductive": 146,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 148,
+     "thm": 2212
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "ea9d9eef265d3ce84822d76f6beedd1c1d63ce499daafea6ea3063641db566c4"
+   }
+  },
+  "RL.constants_of_total": {
+   "statement": {
+    "declarations": 388,
+    "kinds": {
+     "ctor": 64,
+     "def": 187,
+     "inductive": 51,
+     "rec": 53,
+     "thm": 33
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "2862fe404f76de2d4f9e0807a46d0046c59124fa60cd33debd5e8ba27cdaceb8"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1942,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 712,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 956
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "18dce88b8318cd7dbbfe42c6e2af1e73ad4ebc37112a5235ad7d0c36465d04f6"
+   },
+   "proof": {
+    "declarations": 3483,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 156,
+     "def": 1209,
+     "inductive": 121,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 123,
+     "thm": 1866
+    },
+    "recursive_types": [
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "8f8f10b5b2bde8d62d694955d721b6e9d245b33bdb271f662953e90ffda535f8"
+   }
+  },
+  "RL.family_admissible": {
+   "statement": {
+    "declarations": 432,
+    "kinds": {
+     "ctor": 65,
+     "def": 215,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 46
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "6c3d3a22de8f0198ec88d0dc86565fcafd57b01f3bf1a3fe7b78657cd13f7df5"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1963,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 725,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "d309bac672bee75db4d0d9e16dd6c7287f12e7dcda00a07dd372f6e0b1b36e62"
+   },
+   "proof": {
+    "declarations": 4255,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 197,
+     "def": 1441,
+     "inductive": 146,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 148,
+     "thm": 2315
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "f09c764b4d3f4c53952574e84c9aa18092db20fbfe388826dad27e0c938e6adb"
+   }
+  },
+  "RL.four_premises_insufficient": {
+   "statement": {
+    "declarations": 433,
+    "kinds": {
+     "ctor": 65,
+     "def": 216,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 46
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "9e6a0c14e9bde25aad5db2fe3b239b548ee48dabf17cf0371771107e891c537b"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1964,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 726,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "ea954abe452bfc015f9391bbf26878b480f771bf02d1c6c15c2be53184e774bb"
+   },
+   "proof": {
+    "declarations": 4282,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 197,
+     "def": 1446,
+     "inductive": 146,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 148,
+     "thm": 2337
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.KList",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "0932d635d3999bb9200e5d283fd1e1186b88860ce9fadcae74714e11c44996a7"
+   }
+  },
+  "RL.premises_needed": {
+   "statement": {
+    "declarations": 430,
+    "kinds": {
+     "ctor": 65,
+     "def": 213,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 46
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "7ca228b99b3e72a88f274e91a3260f89e837527b9c1b5eb51bafae34ecef13e5"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1960,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 722,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "88ff190411eca65587ee62c57c6dd7d0384a7b1df430246089262a49cc030b0d"
+   },
+   "proof": {
+    "declarations": 3925,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 192,
+     "def": 1398,
+     "inductive": 142,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 144,
+     "thm": 2041
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "5b1829a6db4a092d4f107907a330e952b362db4cacfc4a467a39a0dae278635a"
+   }
+  },
+  "RL.reversal_iff_half": {
+   "statement": {
+    "declarations": 426,
+    "kinds": {
+     "ctor": 66,
+     "def": 206,
+     "inductive": 53,
+     "rec": 55,
+     "thm": 46
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "fc2e0018ded4be07a81ae9d48a98efc5f92582c950959147d21a8c889908e0fb"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1949,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 713,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "17b72e213ea12ec5914d1b81747678b64666e08e109664869e527bbfc63e8ebc"
+   },
+   "proof": {
+    "declarations": 4058,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 192,
+     "def": 1443,
+     "inductive": 142,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 144,
+     "thm": 2129
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "fc1542a3e7abf4e85033a144ccfdfadad225ae6e3b603af7bec8904829eb3526"
+   }
+  },
+  "RL.stages_alt": {
+   "statement": {
+    "declarations": 430,
+    "kinds": {
+     "ctor": 65,
+     "def": 211,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 48
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "9c130add9da66ad17a0f4bec8058263b3d334765d4bba40316ff4c0b1e3512f7"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1956,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 718,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "15b093b4cabd3bf9556917c4869ed63c5a6bcaa2fdf59424ea71a8dcec21c95b"
+   },
+   "proof": {
+    "declarations": 4316,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 213,
+     "def": 1502,
+     "inductive": 163,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 165,
+     "thm": 2265
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "f084864d037c2faac31acbbc3d5323c8934382540c9289942a71e8141aba02e2"
+   }
+  },
+  "RL.alternating_persists": {
+   "statement": {
+    "declarations": 430,
+    "kinds": {
+     "ctor": 65,
+     "def": 211,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 48
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "b2fa1fa1191a907fb3e4e10163b22f9ae7f3279cec104e487d2b6d51aa4fb1e4"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1956,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 718,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "a228d92277472c2deef8213e613a6d2f854831a81c2379c3159c40d82de00eeb"
+   },
+   "proof": {
+    "declarations": 4321,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 213,
+     "def": 1502,
+     "inductive": 163,
+     "opaque": 2,
+     "quot": 3,
+     "rec": 165,
+     "thm": 2270
+    },
+    "recursive_types": [
+     "Int.Internal.Linear.Expr",
+     "Int.Internal.Linear.Poly",
+     "Lean.Data.AC.Expr",
+     "Lean.Grind.CommRing.Expr",
+     "Lean.Grind.CommRing.Mon",
+     "Lean.Grind.CommRing.PPoly",
+     "Lean.Grind.CommRing.Poly",
+     "Lean.Grind.Linarith.Expr",
+     "Lean.Grind.Linarith.Poly",
+     "Lean.Name",
+     "Lean.RArray",
+     "Lean.Syntax",
+     "List",
+     "Nat",
+     "Nat.Internal.Linear.Expr"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "List.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "7cc6bea0c3433919c6cda85b69f4b8187c1fb86c7b5115dfd54e7f4460ce11f1"
+   }
+  },
+  "RL.six_site_example": {
+   "statement": {
+    "declarations": 434,
+    "kinds": {
+     "ctor": 65,
+     "def": 215,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 48
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Nat.rec",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "f4f8b3bdcf7639030f5b63501032a91ee86e9b557675b2df6228f63423e4d691"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1960,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 722,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 964
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Nat.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "b1ce51a1fd97231a2de8b16381d3a564844becf6da809c4f531cadfd121c9810"
+   },
+   "proof": {
+    "declarations": 1992,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 739,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 979
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Nat.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "472c8845a4a4828a463ce8a97e79c9ee421fb91eeb58133993ecc4304349af62"
+   }
+  }
+ },
+ "isRec_flag_disagreements": []
+}

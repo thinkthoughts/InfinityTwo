@@ -1,0 +1,659 @@
+{
+ "format": "rlt-rl-001b/inventory/1",
+ "export_sha256": "5338815eb89bf0866aab2f443f007023a17373f5781e614443518a7588ad025b",
+ "records": 1802,
+ "theorems": {
+  "W.infinite_type_exists": {
+   "statement": {
+    "declarations": 14,
+    "kinds": {
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Exists",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "0eca3f4f9c516ec9980e286b0e82eca8b86b13bcdaae5a43605d23ce24248100"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 14,
+    "kinds": {
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Exists",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "0eca3f4f9c516ec9980e286b0e82eca8b86b13bcdaae5a43605d23ce24248100"
+   },
+   "proof": {
+    "declarations": 23,
+    "kinds": {
+     "ctor": 5,
+     "def": 7,
+     "inductive": 5,
+     "rec": 5,
+     "thm": 1
+    },
+    "recursive_types": [
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Exists.intro",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "5aa3dd7f5e0e1deb0e7dfee13d7088831086eb4f65d249d29301b18fc156d213"
+   }
+  },
+  "W.no_small_index": {
+   "statement": {
+    "declarations": 10,
+    "kinds": {
+     "ctor": 2,
+     "def": 1,
+     "inductive": 3,
+     "rec": 3,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "50d88e29356e40f3eb21f4619b54c988b42807b2d8801673066062debf5885d7"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 10,
+    "kinds": {
+     "ctor": 2,
+     "def": 1,
+     "inductive": 3,
+     "rec": 3,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "50d88e29356e40f3eb21f4619b54c988b42807b2d8801673066062debf5885d7"
+   },
+   "proof": {
+    "declarations": 37,
+    "kinds": {
+     "ctor": 5,
+     "def": 14,
+     "inductive": 6,
+     "rec": 6,
+     "thm": 6
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 3,
+    "max_sort_at": "Eq.rec",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "ee34f318ed26db343c373834dae2b1d81f72ecf862556524df1fcc12a59ffc15"
+   }
+  },
+  "W.stages_add_plain": {
+   "statement": {
+    "declarations": 406,
+    "kinds": {
+     "ctor": 65,
+     "def": 197,
+     "inductive": 52,
+     "rec": 54,
+     "thm": 38
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1114112,
+    "undeclared": [],
+    "names_sha256": "7d8a88b1a496f08f66985ad5076f7aae126c0f5f20923765c908af0f9e1de1d1"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 1951,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 715,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "3028926a1df1cc18a222d915fb3bc86aa974120a7c97a1e08086594e42e59ac8"
+   },
+   "proof": {
+    "declarations": 1953,
+    "kinds": {
+     "axiom": 3,
+     "ctor": 99,
+     "def": 717,
+     "inductive": 83,
+     "opaque": 1,
+     "quot": 3,
+     "rec": 85,
+     "thm": 962
+    },
+    "recursive_types": [
+     "Lean.Name",
+     "Lean.Syntax",
+     "List",
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": true,
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "Nat.rec",
+    "largest_nat_literal": 4294967296,
+    "undeclared": [],
+    "names_sha256": "3ee1655c8d862e1e37fd77377b0a78ddffe680f24a493a6357073f2b7a574820"
+   }
+  },
+  "W.iter_add": {
+   "statement": {
+    "declarations": 37,
+    "kinds": {
+     "ctor": 8,
+     "def": 14,
+     "inductive": 7,
+     "rec": 7,
+     "thm": 1
+    },
+    "recursive_types": [
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1,
+    "undeclared": [],
+    "names_sha256": "4718a499cdd1e10f757f2448be12038a3546198214a5130ebb7874fe36acab55"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 37,
+    "kinds": {
+     "ctor": 8,
+     "def": 14,
+     "inductive": 7,
+     "rec": 7,
+     "thm": 1
+    },
+    "recursive_types": [
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1,
+    "undeclared": [],
+    "names_sha256": "4718a499cdd1e10f757f2448be12038a3546198214a5130ebb7874fe36acab55"
+   },
+   "proof": {
+    "declarations": 51,
+    "kinds": {
+     "ctor": 8,
+     "def": 23,
+     "inductive": 7,
+     "rec": 7,
+     "thm": 6
+    },
+    "recursive_types": [
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 1,
+    "undeclared": [],
+    "names_sha256": "af9e85b763859fd4775d666d414a8c57d9f7412c3786b49daa29e726d2366999"
+   }
+  },
+  "W.six_enumerated": {
+   "statement": {
+    "declarations": 36,
+    "kinds": {
+     "ctor": 16,
+     "def": 9,
+     "inductive": 5,
+     "rec": 5,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.Val",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "e78a98f38bde0cc416394463a3d2cd5c766a3a23b25d93fc1b75b6940dfbec3b"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 36,
+    "kinds": {
+     "ctor": 16,
+     "def": 9,
+     "inductive": 5,
+     "rec": 5,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.Val",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "e78a98f38bde0cc416394463a3d2cd5c766a3a23b25d93fc1b75b6940dfbec3b"
+   },
+   "proof": {
+    "declarations": 42,
+    "kinds": {
+     "ctor": 17,
+     "def": 11,
+     "inductive": 6,
+     "rec": 6,
+     "thm": 2
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "8aa8828baedf32d9adaa22590ef3d96eb7de50413b9dfba4c7bb9ea9346d3e78"
+   }
+  },
+  "W.detour": {
+   "statement": {
+    "declarations": 9,
+    "kinds": {
+     "ctor": 3,
+     "def": 1,
+     "inductive": 2,
+     "rec": 2,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "Bool",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "7adb17ef8dcc474f51da5749bdbfcdcf51a9f7aa28cde01454e92ae273b3756c"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 9,
+    "kinds": {
+     "ctor": 3,
+     "def": 1,
+     "inductive": 2,
+     "rec": 2,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "Bool",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "7adb17ef8dcc474f51da5749bdbfcdcf51a9f7aa28cde01454e92ae273b3756c"
+   },
+   "proof": {
+    "declarations": 46,
+    "kinds": {
+     "ctor": 10,
+     "def": 18,
+     "inductive": 8,
+     "rec": 8,
+     "thm": 2
+    },
+    "recursive_types": [
+     "Nat"
+    ],
+    "nat": true,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 2,
+    "max_sort_at": "outParam",
+    "largest_nat_literal": 4,
+    "undeclared": [],
+    "names_sha256": "5e5c1a80a264fea0c3431653cc6f7fda28d6c4e2c4a2b7b32efb9ba757e30bd2"
+   }
+  },
+  "W.tally_refl": {
+   "statement": {
+    "declarations": 8,
+    "kinds": {
+     "ctor": 3,
+     "inductive": 2,
+     "rec": 2,
+     "thm": 1
+    },
+    "recursive_types": [
+     "W.Tally"
+    ],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "9cb3d1f53f18e7954d0e75fb37b8733f4a005998faa921e46930be9ef339daf0"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 8,
+    "kinds": {
+     "ctor": 3,
+     "inductive": 2,
+     "rec": 2,
+     "thm": 1
+    },
+    "recursive_types": [
+     "W.Tally"
+    ],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "9cb3d1f53f18e7954d0e75fb37b8733f4a005998faa921e46930be9ef339daf0"
+   },
+   "proof": {
+    "declarations": 9,
+    "kinds": {
+     "ctor": 3,
+     "def": 1,
+     "inductive": 2,
+     "rec": 2,
+     "thm": 1
+    },
+    "recursive_types": [
+     "W.Tally"
+    ],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.Tally",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "c11226f8b0b7699d0ad41044b48d52adb82a7ec41a4871c9d43a4cb51fc2e8c3"
+   }
+  },
+  "W.stock_infinite": {
+   "statement": {
+    "declarations": 15,
+    "kinds": {
+     "axiom": 1,
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [
+     "W.Stock"
+    ],
+    "beyond_permitted": [
+     "W.Stock"
+    ],
+    "max_sort": 1,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "b62a961f137aefc801153692ce32161ea150f0a87d515c2c65aa43b74ab4ef6f"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 15,
+    "kinds": {
+     "axiom": 1,
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [
+     "W.Stock"
+    ],
+    "beyond_permitted": [
+     "W.Stock"
+    ],
+    "max_sort": 1,
+    "max_sort_at": "Eq",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "b62a961f137aefc801153692ce32161ea150f0a87d515c2c65aa43b74ab4ef6f"
+   },
+   "proof": {
+    "declarations": 19,
+    "kinds": {
+     "axiom": 5,
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [
+     "W.Stock",
+     "W.first",
+     "W.next",
+     "W.next_inj",
+     "W.next_ne"
+    ],
+    "beyond_permitted": [
+     "W.Stock",
+     "W.first",
+     "W.next",
+     "W.next_inj",
+     "W.next_ne"
+    ],
+    "max_sort": 1,
+    "max_sort_at": "Exists.intro",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "6ec3981465535e6a3e915c926c7eb1cd34aa35aaaae90343648f2cbabc7e8431"
+   }
+  },
+  "W.q1_q2_force": {
+   "statement": {
+    "declarations": 14,
+    "kinds": {
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.q1_q2_force",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "95dba254b9cd9fbe0fc70fcdca5d618f8a5288fe22c513713c06ab47bf7caff2"
+   },
+   "statement_with_embedded_proofs": {
+    "declarations": 14,
+    "kinds": {
+     "ctor": 3,
+     "def": 2,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 1
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.q1_q2_force",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "95dba254b9cd9fbe0fc70fcdca5d618f8a5288fe22c513713c06ab47bf7caff2"
+   },
+   "proof": {
+    "declarations": 16,
+    "kinds": {
+     "ctor": 3,
+     "def": 3,
+     "inductive": 4,
+     "rec": 4,
+     "thm": 2
+    },
+    "recursive_types": [],
+    "nat": false,
+    "real": false,
+    "quotient": false,
+    "axioms": [],
+    "beyond_permitted": [],
+    "max_sort": 1,
+    "max_sort_at": "W.q1_q2_force",
+    "largest_nat_literal": -1,
+    "undeclared": [],
+    "names_sha256": "62802819ea2e710501e93d783efa14c821161e6665089f73248dbd7c9d32f618"
+   }
+  }
+ },
+ "isRec_flag_disagreements": []
+}
