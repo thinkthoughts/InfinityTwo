@@ -60,5 +60,26 @@ class PathWeightCharge(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0); self.assertIn("[FAIL] E.9 the charge equals a recount", r.stdout)
 
 
+class MutationAudit(unittest.TestCase):
+    """Appendix H must count what the checks detect, not a protocol tripping over its own fault anchors."""
+    @classmethod
+    def setUpClass(cls):
+        cls.H = importlib.import_module("H_mutation_audit")
+        cls.detected = staticmethod(getattr(cls.H, "detected", lambda rc, out: rc != 0))
+
+    def audit(self, old, new):
+        import shutil
+        d = self.H.copy_archive()
+        try:
+            self.assertTrue(self.H.mutate(d, "elliptic_core.py", old, new)); return self.detected(*self.H.run(d, "D_elliptic.py"))
+        finally: shutil.rmtree(d)
+
+    def test_an_edit_that_changes_nothing_is_not_a_detected_fault(self):
+        self.assertFalse(self.audit("S += g; T += S; ops += 2", "S += g;  T += S; ops += 2"))
+
+    def test_the_same_line_made_wrong_is_detected(self):
+        self.assertTrue(self.audit("S += g; T += S; ops += 2", "S += g; T += g; ops += 2"))
+
+
 if __name__ == "__main__":
     unittest.main()

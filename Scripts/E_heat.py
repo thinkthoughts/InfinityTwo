@@ -48,7 +48,7 @@ def certify_classical(path):
 
 def mutant(old, new):
     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'exchange_core.py')).read()
-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
+    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
     ns = {}; exec(compile(src.replace(old, new), 'exchange_core_mutant', 'exec'), ns); return ns
 
 def main():
@@ -145,6 +145,7 @@ def main():
     rf = random.Random(9)
     for desc, old, new in faults:
         ns = mutant(old, new); caught = False
+        if ns is None: chk(f'E.13 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
         for _ in range(30):
             M = rf.randint(3, 16); V = [F(rf.randint(-30, 30)) for _ in range(M)]; ref = stepped(V, 2 * M)
             try:

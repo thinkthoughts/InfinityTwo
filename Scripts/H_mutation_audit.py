@@ -164,6 +164,13 @@ def run(d, script, env=None):
     except subprocess.TimeoutExpired:
         return 99, 'timeout'
 
+def detected(rc, out):
+    """A fault is detected when a check other than the protocol's own injected-fault section fails, or the protocol stops
+    before its verdicts. A protocol whose own fault anchor was overwritten by the injected fault detects nothing by that."""
+    if rc in (0, 99): return False
+    failed = [l for l in out.splitlines() if l.startswith('  [FAIL] ')]
+    return any(' fault caught: ' not in l for l in failed) or 'checks pass.' not in out
+
 def mutate(d, fname, old, new):
     path = os.path.join(d, fname); s = open(path).read()
     if s.count(old) != 1: return False
@@ -178,8 +185,8 @@ def main():
     caught = 0
     for i, (desc, fname, old, new, prots) in enumerate(FAULTS, 1):
         d = copy_archive(); applied = mutate(d, fname, old, new)
-        res = {p: run(d, PROT[p])[0] for p in prots} if applied else {}
-        hit = applied and any(rc != 0 for rc in res.values()); caught += hit
+        runs = {p: run(d, PROT[p]) for p in prots} if applied else {}; res = {p: rc for p, (rc, _) in runs.items()}
+        hit = applied and any(detected(rc, o) for rc, o in runs.values()); caught += hit
         print(f'  F.{i:02d} {desc:62s} {fname:18s} ' + ' '.join(f'{p}:{"FAIL" if rc else "pass"}' for p, rc in res.items())
               + ('  -> caught' if hit else ('  -> NOT APPLIED' if not applied else '  -> MISSED')))
         sys.stdout.flush(); shutil.rmtree(d)

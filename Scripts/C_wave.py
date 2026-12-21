@@ -68,7 +68,7 @@ def certify_classical(path):
 def mutant(old, new):
     """wave_core with one source replacement (must match exactly once), loaded as a separate namespace."""
     src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'wave_core.py')).read()
-    if src.count(old) != 1: raise RuntimeError(f'fault anchor not found once: {old!r}')
+    if src.count(old) != 1: return None                                      # the anchor is gone: no fault was injected
     ns = {}; exec(compile(src.replace(old, new), 'wave_core_mutant', 'exec'), ns); return ns
 
 def main():
@@ -209,6 +209,7 @@ def main():
     rf = random.Random(7)
     for desc, old, new in faults:
         ns = mutant(old, new); caught = False
+        if ns is None: chk(f'C.13 fault caught: {desc}', False, 'not injected: anchor not found once'); continue
         for _ in range(40):
             M = rf.randint(3, 20)
             V = [F(rf.randint(-30, 30)) for _ in range(M)]; V1 = [F(rf.randint(-30, 30)) for _ in range(M)]
