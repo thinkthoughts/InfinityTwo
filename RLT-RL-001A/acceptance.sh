@@ -50,8 +50,8 @@ lean_ready() {
 
 export PYTHONDONTWRITEBYTECODE=1
 if ! stage S01-SOURCE "branch, sealed evidence, upstream pin" source_ok; then echo "RL_ACCEPTANCE=FAIL" | tee "$OUT/result.txt"; exit 1; fi
-H=""; [ -z "${RL_SKIP_H:-}" ] || H=--skip-h
-stage S02-BASELINE "259 checks, 65 faults, logs identical" "$PY" -I "$HERE/baseline/run_baseline.py" "$UP" "$OUT/baseline" $H
+H=""; N="259 checks, 65 faults, logs identical"; [ -z "${RL_SKIP_H:-}" ] || { H=--skip-h; N="234 checks without Appendix H, logs identical"; }
+stage S02-BASELINE "$N" "$PY" -I "$HERE/baseline/run_baseline.py" "$UP" "$OUT/baseline" $H
 stage S03-PATCH-SCOPE "corrections apply to the pin; logs and README untouched" patch_scope
 stage S04-CANDIDATE "corrected tree gives the published logs" "$PY" -I "$HERE/baseline/run_baseline.py" "$ROOT" "$OUT/candidate" --candidate $H
 if [ -n "${RL_SKIP_H:-}" ]; then row S02H-FAULT-AUDIT NOT_RUN "RL_SKIP_H set"; row S05-FAULT-CLASSES NOT_RUN "RL_SKIP_H set"; else
