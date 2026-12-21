@@ -4,7 +4,7 @@
 
 TREE is a checkout of the repository: the baseline e7f8b47 or a later one. Each mutation is applied to a copy of that
 tree's own sealed evidence, and that tree's own code judges it. The finalization is the text of that tree's acceptance.sh
-from its marker to the end, run with real or deliberately failing tools. Exit 0: every control has its required verdict."""
+from its marker to the end, run with real or deliberately failing tools. Exit 0: every control has its required verdict; 3: the same, but L01 was not run; 1: otherwise."""
 import argparse, copy, gzip, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 from pathlib import Path
@@ -127,14 +127,14 @@ def m_N09(v): v.sum["N-7"]["other_not_pass"] = [OTHER]; v.nat("N-7", NA, na_edit
 def judge(d):
     if NEW: p = subprocess.run([sys.executable, "-I", str(RL / "reciprocal" / "verify.py"), str(d / "replay")], capture_output=True, text=True)
     else: p = subprocess.run([sys.executable, "-I", str(RL / "check.py"), "replay", str(d), str(EV)], capture_output=True, text=True)
-    m = re.search(r"^REPLAY_VERDICT=(\w+)$", p.stdout, re.M); return (m[1] if m else "ACCEPTED" if p.returncode == 0 else "REFUSED"), p.returncode, (p.stdout + p.stderr).strip().splitlines()[-3:]
+    m = re.search(r"^REPLAY_VERDICT=(\w+)$", p.stdout, re.M); return (m[1] if m else "ACCEPTED" if p.returncode == 0 else "REFUSED"), p.returncode, ([l for l in p.stdout.splitlines() if re.match(r"(EVIDENCE|CONTROL|FAIL|ERROR|TIMEOUT|UNSUPPORTED|NOT_RUN): ", l)][:4] or (p.stdout + p.stderr).strip().splitlines()[-3:])
 
 STAGES = ["S01-SOURCE", "S02-BASELINE", "S03-PATCH-SCOPE", "S04-CANDIDATE", "S05-FAULT-CLASSES", "S06-PROBES", "S07-CONTROLS", "S08-TESTS", "S09-TESTS-REJECT", "S10-COMPARATORS",
           "S11-LEAN-TOOLCHAIN", "S12-LEAN", "S13-REPLAY"] + (["S14-HARDENING"] if NEW else [])
 REAL = shutil.which("tar")
 def finalize(cid):
     d = W / cid; o = d / "acc"; (o / "lean").mkdir(parents=True); (o / "note.txt").write_text("evidence\n"); (o / "S01-SOURCE.log").write_text("log\n"); b = d / "bin"; b.mkdir(); st = [(s, "PASS") for s in STAGES]
-    stub = {"F01": "exit 1", "F09": "exit 1", "F02": f'{REAL} "$@" || exit 1\nfor a; do case $a in *.tar.gz*) head -c 60 "$a" > "$a.t"; mv "$a.t" "$a"; exit 0;; esac; done', "F08": f'exec {REAL} --exclude=./note.txt "$@"'}.get(cid)
+    stub = {"F01": "exit 1", "F09": "exit 1", "F02": f'{REAL} "$@" || exit 1\nfor a; do case $a in *.tar.gz*) head -c 60 "$a" > "$a.t"; mv "$a.t" "$a"; exit 0;; esac; done', "F08": f'exec {REAL} --exclude=./note.txt --exclude=note.txt "$@"'}.get(cid)
     if stub: (b / "tar").write_text("#!/bin/sh\n" + stub + "\n"); (b / "tar").chmod(0o755)
     if cid == "F03": (o / "SHA256SUMS").mkdir()
     if cid == "F04": st = [x for x in st if x[0] != "S13-REPLAY"]
@@ -182,4 +182,4 @@ for c in REG["controls"]:
 shutil.rmtree(W, ignore_errors=True); skipped = [r["id"] for r in rows if r["verdict"] == "NOT_RUN_HERE"]
 bad = [r["id"] for r in rows if not r["as_required"] and r["id"] not in skipped]
 Path(A.out).write_text(json.dumps({"format": "rlt-rl-001a/hardening-result/1", "tree_kind": "corrected" if NEW else "baseline", "controls": rows, "not_as_required": bad, "not_run": skipped}, indent=1) + "\n")
-print(f"{len(rows) - len(bad) - len(skipped)}/{len(rows)} as required; not run {skipped}; not as required {bad}"); sys.exit(1 if bad else 0)
+print(f"{len(rows) - len(bad) - len(skipped)}/{len(rows)} as required; not run {skipped}; not as required {bad}"); sys.exit(1 if bad else 3 if skipped else 0)

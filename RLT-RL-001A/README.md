@@ -4,6 +4,7 @@ Branch `rlt-rl-001a`. Developer candidate, **held for independent VPS acceptance
 
 - [FINDINGS.md](findings/FINDINGS.md): start here
 - [CORRESPONDENCE.md](CORRESPONDENCE.md): finite against continuous, equation by equation; which premises give 1/2
+- [HARDENING.md](HARDENING.md): the acceptance procedure under attack
 - [REGISTRATION.md](REGISTRATION.md): claims, expectations and controls, committed first
 - [lean/](lean/): `core/RLCore.lean` (no Mathlib), `heat/RLHeat.lean`
 - [corrections/](corrections/): patch for upstream, PR draft, proposed README wording
@@ -17,8 +18,8 @@ export RLT_SDK_OXILEAN_VERIFY=… RLT_SDK_OXILEAN_PROVENANCE=… RLT_SDK_NANODA_
 RL_COMMIT=<candidate> sh RLT-RL-001A/acceptance.sh ~/rl-001a-acceptance
 ```
 
-`RL_ACCEPTANCE=PASS` needs every stage. Any missing backend gives `INCOMPLETE`, never `PASS`. Options and exit codes are at the top of [acceptance.sh](acceptance.sh).
+`RL_ACCEPTANCE=PASS` needs all fourteen stages, a checked seal and an archive read back against it. A missing backend gives `INCOMPLETE`. Options and exit codes are at the top of [acceptance.sh](acceptance.sh).
 
-The developer dry run at `011f0a7` (fresh clone, non-root, 83 minutes, all 13 stages PASS) is in [evidence/dryrun-011f0a7-stages.tsv](evidence/dryrun-011f0a7-stages.tsv). It ran on the development host and does not count as independent acceptance. Later commits change only the time and memory notes and one stage label in `acceptance.sh`, this file and the dry-run record.
+The procedure was hardened after `e7f8b47`: [HARDENING.md](HARDENING.md). The dry run of the earlier procedure is kept in [evidence/dryrun-011f0a7-stages.tsv](evidence/dryrun-011f0a7-stages.tsv).
 
 AI disclosure: Claude (Anthropic) wrote the registration, tools, proofs, corrections and reports under Dan Hawkley's direction. Follows the [RLT research policy](https://github.com/thinkthoughts/rlt/blob/main/POLICY.md).

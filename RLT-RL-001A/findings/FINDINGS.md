@@ -77,7 +77,7 @@ Measured time is less favourable to the archive's code: the squaring comparator 
 | RLCore (no Mathlib) | 4,463 | 4,463 PASS | 4,463 PASS | 4,463 PASS |
 | RLHeat (Mathlib) | 27,641 | 27,641 PASS | 27,641 PASS | 27,641 PASS |
 
-FAIL, UNSUPPORTED, TIMEOUT, ERROR and NOT_RUN were all zero, and there was no kernel disagreement. All engines read the same bytes, so agreement says nothing about whether the export is faithful to the source.
+FAIL, UNSUPPORTED, TIMEOUT, ERROR and NOT_RUN were all zero, and there was no kernel disagreement. The counts are the same for local and closure outcomes. All engines read the same bytes, so agreement says nothing about whether the export is faithful to the source.
 
 ## 7. Negative controls
 

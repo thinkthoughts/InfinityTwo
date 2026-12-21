@@ -1,6 +1,7 @@
 """Compare an acceptance run with the sealed developer evidence. Machine-dependent values (times, timeouts, bytes) are not compared.
+The replay is judged by reciprocal/verify.py.
 
-    python3 -I check.py classes|probes|comparators|replay OUT_DIR EVIDENCE_DIR"""
+    python3 -I check.py classes|probes|comparators OUT_DIR EVIDENCE_DIR"""
 import json, sys
 from pathlib import Path
 kind, out, ev = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3]); L = lambda p: json.loads(Path(p).read_text()); bad = []
@@ -23,14 +24,5 @@ elif kind == "comparators":
             for f in ("ram_ops", "word_ops"):
                 if x.get(f) is not None and m.get(f) is not None and x[f] != m[f]: bad.append(f"{c['M']},{c['k']} {n} {f}: {x[f]} recorded {m[f]}")
     if not a["ram_counterexamples"] or not a["N-2_detected"]: bad.append("no counterexample cell, or N-2 missed")
-elif kind == "replay":
-    a, b = L(out / "replay" / "summary.json"), L(ev / "replay" / "summary.json")
-    for mod, m in a["modules"].items():
-        r = b["modules"][mod]
-        if m["export_sha256"] != r["export_sha256"]: bad.append(f"{mod}: another export")
-        for n, t in r["targets"].items():
-            x = m["targets"].get(n, {})
-            if x.get("statement_closure_sha256") != t["statement_closure_sha256"] or x.get("axioms") != t["axioms"]: bad.append(f"{n}: statement or axioms differ")
-            for e, o in x.get("outcome", {}).items():
-                if o["local"] != "NOT_RUN" and o != t["outcome"][e]: bad.append(f"{n} {e}: {o} recorded {t['outcome'][e]}")
+else: bad.append(f"unknown kind {kind}")
 print("\n".join(bad) or f"{kind}: as recorded"); sys.exit(1 if bad else 0)

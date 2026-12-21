@@ -1,0 +1,56 @@
+{
+ "format": "rlt-rl-001a/replay-verdict/1",
+ "verdict": "VERIFIED",
+ "problem_counts": {},
+ "problems": {},
+ "outcomes": {
+  "RLCore oxilean": {
+   "local": {
+    "PASS": 4463
+   },
+   "closure": {
+    "PASS": 4463
+   }
+  },
+  "RLCore nanoda": {
+   "local": {
+    "PASS": 4463
+   },
+   "closure": {
+    "PASS": 4463
+   }
+  },
+  "RLCore nanoda-patched-candidate": {
+   "local": {
+    "PASS": 4463
+   },
+   "closure": {
+    "PASS": 4463
+   }
+  },
+  "RLHeat oxilean": {
+   "local": {
+    "PASS": 27641
+   },
+   "closure": {
+    "PASS": 27641
+   }
+  },
+  "RLHeat nanoda": {
+   "local": {
+    "PASS": 27641
+   },
+   "closure": {
+    "PASS": 27641
+   }
+  },
+  "RLHeat nanoda-patched-candidate": {
+   "local": {
+    "PASS": 27641
+   },
+   "closure": {
+    "PASS": 27641
+   }
+  }
+ }
+}

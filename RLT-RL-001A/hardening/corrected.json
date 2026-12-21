@@ -1,0 +1,635 @@
+{
+ "format": "rlt-rl-001a/hardening-result/1",
+ "tree_kind": "corrected",
+ "controls": [
+  {
+   "id": "P01",
+   "gap": "AH-1",
+   "mutation": "untouched replay evidence",
+   "required": "VERIFIED",
+   "verdict": "VERIFIED",
+   "exit": 0,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=VERIFIED"
+   ]
+  },
+  {
+   "id": "R01",
+   "gap": "AH-1",
+   "mutation": "module RLHeat absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: modules: ['RLCore'] registered ['RLCore', 'RLHeat']"
+   ]
+  },
+  {
+   "id": "R02",
+   "gap": "AH-1",
+   "mutation": "an unregistered module added",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: modules: ['RLCore', 'RLHeat', 'RLOther'] registered ['RLCore', 'RLHeat']"
+   ]
+  },
+  {
+   "id": "R03",
+   "gap": "AH-1",
+   "mutation": "engine nanoda absent from the RLCore comparison and summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']",
+    "EVIDENCE: RL.alternating_persists engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']",
+    "EVIDENCE: RL.constants_of_total engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']",
+    "EVIDENCE: RL.exchange_unique engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']"
+   ]
+  },
+  {
+   "id": "R04",
+   "gap": "AH-1",
+   "mutation": "one record that is not a theorem target absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore-primary.json.gz: the records are not the registered ones, in order"
+   ]
+  },
+  {
+   "id": "R05",
+   "gap": "AH-1",
+   "mutation": "one record renamed",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore-primary.json.gz: the records are not the registered ones, in order",
+    "EVIDENCE: RLCore oxilean summary local: {'PASS': 4463} registered {'PASS': 4462}",
+    "EVIDENCE: RLCore oxilean summary closure: {'PASS': 4463} registered {'PASS': 4462}",
+    "EVIDENCE: RLCore nanoda summary local: {'PASS': 4463} registered {'PASS': 4462}"
+   ]
+  },
+  {
+   "id": "R06",
+   "gap": "AH-1",
+   "mutation": "one record duplicated",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore-primary.json.gz: the records are not the registered ones, in order",
+    "EVIDENCE: RLCore oxilean summary local: {'PASS': 4464} registered {'PASS': 4463}",
+    "EVIDENCE: RLCore oxilean summary closure: {'PASS': 4464} registered {'PASS': 4463}",
+    "EVIDENCE: RLCore nanoda summary local: {'PASS': 4464} registered {'PASS': 4463}"
+   ]
+  },
+  {
+   "id": "R07",
+   "gap": "AH-1",
+   "mutation": "one registered theorem absent from the summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore theorems: ['RL.constants_of_total', 'RL.exchange_unique', 'RL.family_admissible', 'RL.family_iff', 'RL.fixed_iff_const', 'RL.four_ registered ['RL.alternating_persists', 'RL.constants_of_total', 'RL.exchange_unique', 'RL.family_admissible', 'RL.family_iff', 'RL.",
+    "EVIDENCE: RL.alternating_persists statement: None registered 48603dd29855e4eda19ea6f769c344c8e51d6873c822ed4db5a2f4f89ac794d0",
+    "EVIDENCE: RL.alternating_persists axioms: None registered ['Classical.choice', 'Quot.sound', 'propext']",
+    "EVIDENCE: RL.alternating_persists engines: [] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']"
+   ]
+  },
+  {
+   "id": "R08",
+   "gap": "AH-1",
+   "mutation": "an unregistered theorem added to the summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore theorems: ['RL.alternating_persists', 'RL.constants_of_total', 'RL.exchange_unique', 'RL.family_admissible', 'RL.family_iff', 'RL. registered ['RL.alternating_persists', 'RL.constants_of_total', 'RL.exchange_unique', 'RL.family_admissible', 'RL.family_iff', 'RL."
+   ]
+  },
+  {
+   "id": "R09",
+   "gap": "AH-1",
+   "mutation": "raw comparison file absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: record incomplete or malformed: FileNotFoundError: [Errno 2] No such file or directory: '<work>/R09/replay/RLCore-primary.json.gz'"
+   ]
+  },
+  {
+   "id": "R10",
+   "gap": "AH-1",
+   "mutation": "raw comparison bound to another export digest",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore-primary.json.gz export: 0000000000000000000000000000000000000000000000000000000000000000 registered 505c3dddd9f03847d6a4a434b01c0a9fa9e53c15a309a91fd07de2f770317c67"
+   ]
+  },
+  {
+   "id": "R11",
+   "gap": "AH-1",
+   "mutation": "the patched Nanoda recorded as the pinned one",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: nanoda-pinned identity: ['patched-candidate', '7fa75d0c7ee002e5c472e831088308d71f6d14aa', '1.97.0', '7aa17cf6d5aca6a298db935f5a317076db2d1e25'] registered ['pinned', 'cf94c44954e71bc4085c49337491d23f49513b08', '1.97.0', '7aa17cf6d5aca6a298db935f5a317076db2d1e25']"
+   ]
+  },
+  {
+   "id": "O01",
+   "gap": "AH-2",
+   "mutation": "one theorem without an outcome for one engine",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RL.alternating_persists engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']",
+    "EVIDENCE: RL.alternating_persists nanoda summary: None registered {'local': 'PASS', 'closure': 'PASS'}"
+   ]
+  },
+  {
+   "id": "O02",
+   "gap": "AH-2",
+   "mutation": "one other record rejected by OxiLean",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "FAIL: RLCore oxilean Rat.add"
+   ]
+  },
+  {
+   "id": "O03",
+   "gap": "AH-2",
+   "mutation": "one other record ERROR in the pinned Nanoda",
+   "required": "ERROR",
+   "verdict": "ERROR",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "ERROR: RLCore nanoda Rat.add"
+   ]
+  },
+  {
+   "id": "O04",
+   "gap": "AH-2",
+   "mutation": "one other record unsupported in OxiLean",
+   "required": "UNSUPPORTED",
+   "verdict": "UNSUPPORTED",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "UNSUPPORTED: RLCore oxilean Rat.add"
+   ]
+  },
+  {
+   "id": "O05",
+   "gap": "AH-2",
+   "mutation": "OxiLean run on RLCore ended by the time limit",
+   "required": "TIMEOUT",
+   "verdict": "TIMEOUT",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "TIMEOUT: RLCore oxilean Nat",
+    "TIMEOUT: RLCore oxilean Int",
+    "TIMEOUT: RLCore oxilean List",
+    "TIMEOUT: RLCore oxilean Array"
+   ]
+  },
+  {
+   "id": "O06",
+   "gap": "AH-2",
+   "mutation": "patched Nanoda declared NOT_RUN",
+   "required": "NOT_RUN",
+   "verdict": "NOT_RUN",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "NOT_RUN: RLCore nanoda-patched-candidate: declared not run",
+    "NOT_RUN: RLHeat nanoda-patched-candidate: declared not run"
+   ]
+  },
+  {
+   "id": "O07",
+   "gap": "AH-2",
+   "mutation": "closure FAIL on one record while every local outcome is PASS",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean: closure {'PASS': 4462, 'FAIL': 1} although every record is PASS"
+   ]
+  },
+  {
+   "id": "O08",
+   "gap": "AH-2",
+   "mutation": "an outcome outside the vocabulary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean Rat.add: outcome missing or unknown: OK / PASS"
+   ]
+  },
+  {
+   "id": "O09",
+   "gap": "AH-2",
+   "mutation": "PASS recorded where the engine's own report says rejected",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean Rat.add: PASS recorded, the engine's report says FAIL"
+   ]
+  },
+  {
+   "id": "O10",
+   "gap": "AH-2",
+   "mutation": "summary all PASS, raw comparison holding a FAIL",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean Rat.add: FAIL recorded, the engine's report says PASS",
+    "EVIDENCE: RLCore oxilean summary local: {'PASS': 4463} registered {'PASS': 4462, 'FAIL': 1}",
+    "EVIDENCE: RLCore oxilean summary closure: {'PASS': 4463} registered {'PASS': 4462, 'FAIL': 1}",
+    "EVIDENCE: RLCore row classes: {'agree_pass': 4463} registered {'agree_pass': 4462, 'mutation': 1}"
+   ]
+  },
+  {
+   "id": "O11",
+   "gap": "AH-2",
+   "mutation": "engine report altered after its digest was recorded",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean: the engine report differs from its digest",
+    "EVIDENCE: RLCore oxilean Nat: PASS without a verdict in the engine's report",
+    "EVIDENCE: RLCore oxilean Int: PASS without a verdict in the engine's report",
+    "EVIDENCE: RLCore oxilean List: PASS without a verdict in the engine's report"
+   ]
+  },
+  {
+   "id": "O12",
+   "gap": "AH-2",
+   "mutation": "one record without its closure outcome",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore oxilean Rat.add: outcome missing or unknown: PASS / None",
+    "EVIDENCE: RLCore oxilean: closure {'PASS': 4462, None: 1} although every record is PASS",
+    "EVIDENCE: RLCore oxilean summary closure: {'PASS': 4463} registered {'PASS': 4462, None: 1}"
+   ]
+  },
+  {
+   "id": "N01",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome ERROR in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda recorded: ERROR registered FAIL",
+    "CONTROL: N-7 nanoda report: ERROR registered FAIL",
+    "CONTROL: N-7 nanoda: rejected for another reason: RL.alternating_persists: internal panic",
+    "CONTROL: N-7 nanoda: rejected for another reason: internal panic"
+   ]
+  },
+  {
+   "id": "N02",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome TIMEOUT in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda: its report is not usable",
+    "CONTROL: N-7 nanoda: the report's declarations are not the registered ones",
+    "CONTROL: N-7 nanoda recorded: TIMEOUT registered FAIL",
+    "CONTROL: N-7 nanoda report: None registered FAIL"
+   ]
+  },
+  {
+   "id": "N03",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome UNSUPPORTED in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda: its report is not usable",
+    "CONTROL: N-7 nanoda: the report's declarations are not the registered ones",
+    "CONTROL: N-7 nanoda recorded: UNSUPPORTED registered FAIL",
+    "CONTROL: N-7 nanoda report: None registered FAIL"
+   ]
+  },
+  {
+   "id": "N04",
+   "gap": "AH-3",
+   "mutation": "N-7 NOT_RUN in an engine that ran elsewhere",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda: not run here and run on RLCore, or the reverse"
+   ]
+  },
+  {
+   "id": "N05",
+   "gap": "AH-3",
+   "mutation": "one engine absent from N-7",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 engines: ['nanoda-patched-candidate', 'oxilean'] registered ['nanoda', 'nanoda-patched-candidate', 'oxilean']"
+   ]
+  },
+  {
+   "id": "N06",
+   "gap": "AH-3",
+   "mutation": "N-7 rejected for an unrelated reason",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda: rejected for another reason: RL.alternating_persists: unknown constant",
+    "CONTROL: N-7 nanoda: rejected for another reason: RL.alternating_persists: unknown constant"
+   ]
+  },
+  {
+   "id": "N07",
+   "gap": "AH-3",
+   "mutation": "N-7 absent",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 absent"
+   ]
+  },
+  {
+   "id": "N08",
+   "gap": "AH-3",
+   "mutation": "N-7 run on an export other than the registered altered one",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 export_sha256: 505c3dddd9f03847d6a4a434b01c0a9fa9e53c15a309a91fd07de2f770317c67 registered dc268b4e8d205d9b8696f04f1a42ed8f952db8eef5cb1bd61d2d416a4cc4a9c8",
+    "CONTROL: N-7 edited records: 0 registered 1"
+   ]
+  },
+  {
+   "id": "N09",
+   "gap": "AH-3",
+   "mutation": "N-7 with a second record rejected",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "CONTROL: N-7 nanoda other records not PASS: ['Rat.add'] registered []"
+   ]
+  },
+  {
+   "id": "L01",
+   "gap": "AH-3",
+   "mutation": "live: replay with OxiLean only; does N-7 count as detected by the engines that never ran?",
+   "required": "NOT_RUN",
+   "verdict": "NOT_RUN",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "replay exit 0",
+    "N-7 {'nanoda': 'NOT_RUN', 'nanoda-patched-candidate': 'NOT_RUN', 'oxilean': 'FAIL'} as_registered None",
+    "NOT_RUN: RLCore nanoda: declared not run",
+    "NOT_RUN: RLCore nanoda-patched-candidate: declared not run",
+    "NOT_RUN: RLHeat: declared not run"
+   ]
+  },
+  {
+   "id": "P02",
+   "gap": "AH-4",
+   "mutation": "every stage PASS, seal and archive good",
+   "required": "PASS",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": true,
+   "tail": [
+    "archive sha256 525c3a62e0631b7fce4dc6ae84d933ac50088804e2bfa13c92b63c9d93147330",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F01",
+   "gap": "AH-4",
+   "mutation": "tar exits 1",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: tar exit 1: ",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F02",
+   "gap": "AH-4",
+   "mutation": "tar exits 0 and writes a truncated archive",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: EOFError: Compressed file ended before the end-of-stream marker was reached",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F03",
+   "gap": "AH-4",
+   "mutation": "the manifest cannot be written",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: IsADirectoryError: [Errno 21] Is a directory: '<work>/F03/acc/SHA256SUMS'",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F04",
+   "gap": "AH-4",
+   "mutation": "one stage absent from the stage record",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 9e8bd64312bfb01dfb97a747900d2a076d223a5deabcf7903327d08a2358986c",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F05",
+   "gap": "AH-4",
+   "mutation": "one stage recorded twice",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 80a5fe11f2b80a6ff2e6ddd722ca06638abe260caf476b67259d7cdea3c255c1",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F06",
+   "gap": "AH-4",
+   "mutation": "a stage with an unknown status word",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 3ca6930735c9b829eff45cb0f0ab7217cd1653fda178a153acdfe5da55563c3d",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F07",
+   "gap": "AH-4",
+   "mutation": "a symbolic link in the evidence",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: link is not a regular file",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F08",
+   "gap": "AH-4",
+   "mutation": "the archive lacks one sealed file",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: the archive differs from the manifest: [('note.txt', 'bdcf4c994585af6dd6cb1cfbff78bcc73ab27dc30a299db5bb83766ca05b5de4')]",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F09",
+   "gap": "AH-4",
+   "mutation": "one stage NOT_RUN and tar exits 1",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "S05-FAULT-CLASSES NOT_RUN",
+    "seal or archive FAILED: OSError: tar exit 1: ",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F10",
+   "gap": "AH-4",
+   "mutation": "the archive path is occupied by a directory",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: acc.tar.gz or acc.part.tar.gz already exists",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "P03",
+   "gap": "AH-5",
+   "mutation": "tests against the upstream Scripts",
+   "required": "PASS",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": true,
+   "tail": [
+    "exit 1, ran ['8'], failed ['test_advection_counts_of_unequal_length_are_refused', 'test_an_edit_that_changes_nothing_is_not_a_detected_fault', 'test_appendix_e_recounts_the_path_weights', 'test_every_name_of_an_import_statement_is_read', 'test_negative_stage_is_refused', 'test_wave_stages_of_unequal"
+   ]
+  },
+  {
+   "id": "T01",
+   "gap": "AH-5",
+   "mutation": "tests that cannot import the Scripts at all",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "FAILED (errors=1)",
+    " exit 1, ran ['1'], failed [], errors ['test_contracts (unittest.loader._FailedTest.test_contracts)']: NOT as registered"
+   ]
+  }
+ ],
+ "not_as_required": [],
+ "not_run": []
+}

@@ -1,0 +1,668 @@
+{
+ "format": "rlt-rl-001a/hardening-result/1",
+ "tree_kind": "corrected",
+ "controls": [
+  {
+   "id": "P01",
+   "gap": "AH-1",
+   "mutation": "untouched replay evidence",
+   "required": "VERIFIED",
+   "verdict": "VERIFIED",
+   "exit": 0,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=VERIFIED"
+   ]
+  },
+  {
+   "id": "R01",
+   "gap": "AH-1",
+   "mutation": "module RLHeat absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLCore nanoda: local {'PASS': 4463} closure {'PASS': 4463}",
+    "RLCore nanoda-patched-candidate: local {'PASS': 4463} closure {'PASS': 4463}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R02",
+   "gap": "AH-1",
+   "mutation": "an unregistered module added",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R03",
+   "gap": "AH-1",
+   "mutation": "engine nanoda absent from the RLCore comparison and summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: RLCore-primary.json.gz engines: ['oxilean'] registered ['nanoda', 'oxilean']",
+    "RLCore oxilean: local {} closure {}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R04",
+   "gap": "AH-1",
+   "mutation": "one record that is not a theorem target absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R05",
+   "gap": "AH-1",
+   "mutation": "one record renamed",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R06",
+   "gap": "AH-1",
+   "mutation": "one record duplicated",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R07",
+   "gap": "AH-1",
+   "mutation": "one registered theorem absent from the summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R08",
+   "gap": "AH-1",
+   "mutation": "an unregistered theorem added to the summary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R09",
+   "gap": "AH-1",
+   "mutation": "raw comparison file absent",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "EVIDENCE: record incomplete or malformed: FileNotFoundError: [Errno 2] No such file or directory: '<work>/R09/replay/RLCore-primary.json.gz'",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R10",
+   "gap": "AH-1",
+   "mutation": "raw comparison bound to another export digest",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "R11",
+   "gap": "AH-1",
+   "mutation": "the patched Nanoda recorded as the pinned one",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O01",
+   "gap": "AH-2",
+   "mutation": "one theorem without an outcome for one engine",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O02",
+   "gap": "AH-2",
+   "mutation": "one other record rejected by OxiLean",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=FAIL"
+   ]
+  },
+  {
+   "id": "O03",
+   "gap": "AH-2",
+   "mutation": "one other record ERROR in the pinned Nanoda",
+   "required": "ERROR",
+   "verdict": "ERROR",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=ERROR"
+   ]
+  },
+  {
+   "id": "O04",
+   "gap": "AH-2",
+   "mutation": "one other record unsupported in OxiLean",
+   "required": "UNSUPPORTED",
+   "verdict": "UNSUPPORTED",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=UNSUPPORTED"
+   ]
+  },
+  {
+   "id": "O05",
+   "gap": "AH-2",
+   "mutation": "OxiLean run on RLCore ended by the time limit",
+   "required": "TIMEOUT",
+   "verdict": "TIMEOUT",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=TIMEOUT"
+   ]
+  },
+  {
+   "id": "O06",
+   "gap": "AH-2",
+   "mutation": "patched Nanoda declared NOT_RUN",
+   "required": "NOT_RUN",
+   "verdict": "NOT_RUN",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "RLHeat oxilean: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=NOT_RUN"
+   ]
+  },
+  {
+   "id": "O07",
+   "gap": "AH-2",
+   "mutation": "closure FAIL on one record while every local outcome is PASS",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O08",
+   "gap": "AH-2",
+   "mutation": "an outcome outside the vocabulary",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O09",
+   "gap": "AH-2",
+   "mutation": "PASS recorded where the engine's own report says rejected",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O10",
+   "gap": "AH-2",
+   "mutation": "summary all PASS, raw comparison holding a FAIL",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O11",
+   "gap": "AH-2",
+   "mutation": "engine report altered after its digest was recorded",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "O12",
+   "gap": "AH-2",
+   "mutation": "one record without its closure outcome",
+   "required": "EVIDENCE",
+   "verdict": "EVIDENCE",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=EVIDENCE"
+   ]
+  },
+  {
+   "id": "N01",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome ERROR in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N02",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome TIMEOUT in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N03",
+   "gap": "AH-3",
+   "mutation": "N-7 outcome UNSUPPORTED in one engine",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N04",
+   "gap": "AH-3",
+   "mutation": "N-7 NOT_RUN in an engine that ran elsewhere",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N05",
+   "gap": "AH-3",
+   "mutation": "one engine absent from N-7",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N06",
+   "gap": "AH-3",
+   "mutation": "N-7 rejected for an unrelated reason",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N07",
+   "gap": "AH-3",
+   "mutation": "N-7 absent",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N08",
+   "gap": "AH-3",
+   "mutation": "N-7 run on an export other than the registered altered one",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "N09",
+   "gap": "AH-3",
+   "mutation": "N-7 with a second record rejected",
+   "required": "CONTROL",
+   "verdict": "CONTROL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "RLHeat nanoda: local {'PASS': 27641} closure {'PASS': 27641}",
+    "RLHeat nanoda-patched-candidate: local {'PASS': 27641} closure {'PASS': 27641}",
+    "REPLAY_VERDICT=CONTROL"
+   ]
+  },
+  {
+   "id": "L01",
+   "gap": "AH-3",
+   "mutation": "live: replay with OxiLean only; does N-7 count as detected by the engines that never ran?",
+   "required": "NOT_RUN",
+   "verdict": "NOT_RUN",
+   "exit": 3,
+   "as_required": true,
+   "tail": [
+    "replay exit 0",
+    "N-7 {'nanoda': 'NOT_RUN', 'nanoda-patched-candidate': 'NOT_RUN', 'oxilean': 'FAIL'} as_registered None",
+    "NOT_RUN: RLHeat: declared not run",
+    "RLCore oxilean: local {'PASS': 4463} closure {'PASS': 4463}",
+    "REPLAY_VERDICT=NOT_RUN"
+   ]
+  },
+  {
+   "id": "P02",
+   "gap": "AH-4",
+   "mutation": "every stage PASS, seal and archive good",
+   "required": "PASS",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": true,
+   "tail": [
+    "archive sha256 44fe58b6f72a577687e3684c3f0ffd518b5783aada915657dae0d11969908be0",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F01",
+   "gap": "AH-4",
+   "mutation": "tar exits 1",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: tar exit 1: ",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F02",
+   "gap": "AH-4",
+   "mutation": "tar exits 0 and writes a truncated archive",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: EOFError: Compressed file ended before the end-of-stream marker was reached",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F03",
+   "gap": "AH-4",
+   "mutation": "the manifest cannot be written",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: IsADirectoryError: [Errno 21] Is a directory: '<work>/F03/acc/SHA256SUMS'",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F04",
+   "gap": "AH-4",
+   "mutation": "one stage absent from the stage record",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 dabf0aa8d80af2b89103d0329baf4debef82334af25d5be12371ebd5b724511b",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F05",
+   "gap": "AH-4",
+   "mutation": "one stage recorded twice",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 c4beb4b4be34ba227bc88b72bdfc452aa9ca7c1e345f5a8c6345c707a3df9267",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F06",
+   "gap": "AH-4",
+   "mutation": "a stage with an unknown status word",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "archive sha256 494e290075fd4c5c0423eb74fc371bdc142077d6a0b662cfa1f4cb84d96191f1",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F07",
+   "gap": "AH-4",
+   "mutation": "a symbolic link in the evidence",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: link is not a regular file",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F08",
+   "gap": "AH-4",
+   "mutation": "the archive lacks one sealed file",
+   "required": "FAIL",
+   "verdict": "PASS",
+   "exit": 0,
+   "as_required": false,
+   "tail": [
+    "archive sha256 44fe58b6f72a577687e3684c3f0ffd518b5783aada915657dae0d11969908be0",
+    "seal VERIFIED",
+    "archive VERIFIED",
+    "RL_ACCEPTANCE=PASS"
+   ]
+  },
+  {
+   "id": "F09",
+   "gap": "AH-4",
+   "mutation": "one stage NOT_RUN and tar exits 1",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "S05-FAULT-CLASSES NOT_RUN",
+    "seal or archive FAILED: OSError: tar exit 1: ",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "F10",
+   "gap": "AH-4",
+   "mutation": "the archive path is occupied by a directory",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "seal or archive FAILED: OSError: acc.tar.gz or acc.part.tar.gz already exists",
+    "RL_ACCEPTANCE=FAIL"
+   ]
+  },
+  {
+   "id": "P03",
+   "gap": "AH-5",
+   "mutation": "tests against the upstream Scripts",
+   "required": "PASS",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": false,
+   "tail": [
+    "FAILED (errors=1)",
+    " exit 1, ran ['1'], failed [], errors ['/home/claude/infinitytwo/tests/test_contracts (unittest.loader._FailedTest./home/claude/infinitytwo/tests/test_contracts)']: NOT as registered"
+   ]
+  },
+  {
+   "id": "T01",
+   "gap": "AH-5",
+   "mutation": "tests that cannot import the Scripts at all",
+   "required": "FAIL",
+   "verdict": "FAIL",
+   "exit": 1,
+   "as_required": true,
+   "tail": [
+    "FAILED (errors=1)",
+    " exit 1, ran ['1'], failed [], errors ['/home/claude/infinitytwo/tests/test_contracts (unittest.loader._FailedTest./home/claude/infinitytwo/tests/test_contracts)']: NOT as registered"
+   ]
+  }
+ ],
+ "not_as_required": [
+  "F08",
+  "P03"
+ ],
+ "not_run": []
+}
