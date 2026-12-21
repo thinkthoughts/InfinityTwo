@@ -14,4 +14,8 @@ Requirements and options are at the top of [acceptance.sh](acceptance.sh). `RL_A
 
 **What a PASS establishes.** The recorded evidence is reproduced on another machine, and the new Lean modules are accepted by two further checkers. All three checkers implement the same type theory and read the same export, so their agreement leaves the author's foundational question where 001C puts it. The replay engines accept declared axioms; which axioms are used is checked in S05 to S07.
 
+**Tried and refused**, on throwaway clones: an uncommitted change; altered evidence; a changed 001A file; a file outside the seal; and a quotation committed and later deleted. The replay judge also refuses eight altered records on every run, and nine for the control.
+
+A developer run takes about 16 minutes on two cores with Lean and Mathlib already present.
+
 AI disclosure: Claude (Anthropic) wrote the registrations, tools, proofs and reports under Dan Hawkley's direction.

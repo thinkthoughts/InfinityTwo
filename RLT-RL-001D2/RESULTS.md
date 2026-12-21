@@ -18,7 +18,7 @@ Both three-stage evolutions are verified in a finite system, with exact fraction
 | Part | File | Rests on `Nat` | Axioms |
 |---|---|---|---:|
 | Finite calculation: `finite_eight`, `finite_one` | [Fractions.lean](lean/Fractions.lean), importing nothing | no | 0 |
-| Rules: `plus_exact`, `twice_exact`, `left_exact`, `right_exact` | [Correspondence.lean](lean/Correspondence.lean) | yes | – |
+| Rules: `plus_exact`, `twice_exact`, `left_exact`, `right_exact` | [Correspondence.lean](lean/Correspondence.lean) | yes | 0 |
 | Correspondence with `RL.step` | [Correspondence.lean](lean/Correspondence.lean) | yes | 3 |
 
 **Rules.** The addition table is right in all 729 cases, the doubling table in all 16, and the neighbours are −1 and +1 modulo 6. Outside Lean, all 45 table rows hold by joining tally marks, with none missing.
@@ -62,7 +62,7 @@ Non-integer values can be handled exactly with nothing infinite detected in the 
 ## Limits
 
 - The tables stop at numerator 8 and denominator 8 (`sum_limit`, `denominator_limit`). A fourth stage from (1,0,0,0,0,0) needs 16.
-- The two starts use 14 of the 45 addition rows. The rest are covered by the rule check alone.
+- The two starts use 15 of the 45 addition rows. The rest are covered by the rule check alone.
 - Lean checks the finite file as well, so its theory is still present in the tool. The tally check is the evidence outside it.
 - These are statements about the discrete exchange rule. The continuous heat equation is untouched here; 001A covers that relation.
 - "Nothing detected" carries the blind spots listed in 001C.
