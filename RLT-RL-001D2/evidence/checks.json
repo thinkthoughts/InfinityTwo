@@ -1,0 +1,246 @@
+{
+ "R-4": {
+  "rows": 45,
+  "hold_by_tally": true,
+  "complete": true
+ },
+ "T-2": {
+  "eight": true,
+  "one": true,
+  "lean_rows": true,
+  "sums_used": {
+   "8": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4
+    ],
+    [
+     0,
+     8
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     4,
+     4
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "1": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     1
+    ]
+   ]
+  }
+ },
+ "C-5": {
+  "8": true,
+  "1": true
+ },
+ "unaltered": {
+  "rules": []
+ },
+ "faults": {
+  "N-1": {
+   "rules_eight_one": "CCC",
+   "predicted": "CCC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "1 doubled is 1"
+   ]
+  },
+  "N-2": {
+   "rules_eight_one": "CMC",
+   "predicted": "CMC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "1+1=3"
+   ]
+  },
+  "N-3": {
+   "rules_eight_one": "CMM",
+   "predicted": "CMM",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "5+3=7"
+   ]
+  },
+  "N-4": {
+   "rules_eight_one": "CMC",
+   "predicted": "CMC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "2 doubled is 2"
+   ]
+  },
+  "N-6": {
+   "rules_eight_one": "CC-",
+   "predicted": "CC-",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "2/2 reduced to ((1,), 2)"
+   ]
+  },
+  "N-7": {
+   "rules_eight_one": "CMC",
+   "predicted": "CMC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "mean 1/2 becomes 0"
+   ]
+  },
+  "N-8": {
+   "rules_eight_one": "CMC",
+   "predicted": "CMC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "mean 1/2 becomes 1"
+   ]
+  },
+  "N-9": {
+   "rules_eight_one": "CCC",
+   "predicted": "CCC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "site 0: (0, 1)"
+   ]
+  },
+  "N-10": {
+   "rules_eight_one": "CCC",
+   "predicted": "CCC",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "site 0: (4, 2)"
+   ]
+  },
+  "N-11": {
+   "rules_eight_one": "CMM",
+   "predicted": "CMM",
+   "as_predicted": true,
+   "first_rule_problem": [
+    "site 0: (1, 5)"
+   ]
+  },
+  "N-5": {
+   "rules_eight_one": "--C",
+   "predicted": "--C",
+   "as_predicted": true
+  }
+ },
+ "lean_faults": {
+  "unaltered": [
+   0,
+   []
+  ],
+  "N-2": {
+   "finite_file_fails_in": [
+    "finite_one"
+   ],
+   "rule_theorem_fails": true,
+   "as_predicted": true
+  },
+  "N-3": {
+   "finite_file_fails_in": [],
+   "rule_theorem_fails": true,
+   "as_predicted": true
+  },
+  "N-4": {
+   "finite_file_fails_in": [
+    "finite_one"
+   ],
+   "rule_theorem_fails": true,
+   "as_predicted": true
+  },
+  "N-11": {
+   "finite_file_fails_in": [],
+   "rule_theorem_fails": true,
+   "as_predicted": true
+  }
+ },
+ "T-1": {
+  "Q.finite_eight": {
+   "recursive_types": 0,
+   "axioms": 0,
+   "universe_quantified": false,
+   "beyond_permitted": []
+  },
+  "Q.finite_one": {
+   "recursive_types": 0,
+   "axioms": 0,
+   "universe_quantified": false,
+   "beyond_permitted": []
+  },
+  "QC.exchange_exact": {
+   "recursive_types": 15,
+   "axioms": 3,
+   "universe_quantified": false,
+   "beyond_permitted": []
+  },
+  "QC.rational_one": {
+   "recursive_types": 15,
+   "axioms": 3,
+   "universe_quantified": false,
+   "beyond_permitted": []
+  },
+  "QC.finite_of_rational_one": {
+   "recursive_types": 15,
+   "axioms": 3,
+   "universe_quantified": false,
+   "beyond_permitted": []
+  }
+ },
+ "C-3 and C-4": {
+  "rational_eight uses finite_eight": true,
+  "finite_of_rational_eight avoids finite_eight": true,
+  "rational_one uses finite_one": true,
+  "finite_of_rational_one avoids finite_one": true
+ },
+ "checks": 35,
+ "ok": true
+}
