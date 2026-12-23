@@ -523,5 +523,38 @@
   "predict": "not caught",
   "why": "P10 re-registered: its anchor occurs twice, so it was not run. Same fault, unique anchor",
   "detect": "exit"
+ },
+ {
+  "id": "T02a2",
+  "archive": "3sat",
+  "file": "Scripts/methods.py",
+  "old": "        p, lit = unit\n        asg[p] = (lit > 0)",
+  "new": "        p, lit = unit\n        asg[p] = (lit < 0)",
+  "run": [
+   "A_envelope",
+   "B_reversal",
+   "C_solved_state",
+   "D_instance1",
+   "E_instance2",
+   "F_generation",
+   "G_comparison",
+   "I_production"
+  ],
+  "predict": "not caught",
+  "why": "T02a re-registered: its anchor occurs twice (methods.py lines 146 and 332), so it was not run. Same fault in _propagate, unique anchor",
+  "detect": "exit"
+ },
+ {
+  "id": "T02b2",
+  "archive": "3sat",
+  "file": "Scripts/methods.py",
+  "old": "        p, lit = unit\n        asg[p] = (lit > 0)",
+  "new": "        p, lit = unit\n        asg[p] = (lit < 0)",
+  "run": [
+   "L_comparison"
+  ],
+  "predict": "caught by L",
+  "why": "T02b re-registered: its anchor occurs twice (methods.py lines 146 and 332), so it was not run. Same fault in _propagate, unique anchor",
+  "detect": "exit"
  }
 ]
