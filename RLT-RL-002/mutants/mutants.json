@@ -506,5 +506,22 @@
   "predict": "caught",
   "why": "triangle test drops one edge condition",
   "detect": "fail_text"
+ },
+ {
+  "id": "P10b",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "        if bears:\n            return k\n        k -= 1\n    return NO_COMMON_STRATIFIER\n\n\ndef b_stratification(X):",
+  "new": "        if bears:\n            return k\n        k -= 2\n    return NO_COMMON_STRATIFIER\n\n\ndef b_stratification(X):",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "not caught",
+  "why": "P10 re-registered: its anchor occurs twice, so it was not run. Same fault, unique anchor",
+  "detect": "exit"
  }
 ]
