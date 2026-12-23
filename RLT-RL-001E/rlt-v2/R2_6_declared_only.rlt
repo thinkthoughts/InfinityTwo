@@ -1,0 +1,22 @@
+; RLT-RL-001E Amendment 002, control R2-6: declares {Q1, Q2, 5 = 4}, uses only Q2.
+(rlt-proof
+  (id RL001E.R2_6)
+  (convention NAT-DEF)
+  (goal "¬(0 = 1)")
+  (assume q1 "∀x. ∀y. (x + 1 = y + 1 → x = y)")
+  (assume q2 "∀x. ¬(0 = x + 1)")
+  (assume f2 "5 = 4")
+  (mode conditional)
+  (axioms PEANO-ARITH)
+  (steps
+    (m1 (forall x (not (= 0 (+ x 1))))  (hyp q2))
+    (m2 (not (= 0 (+ 0 1)))             (forall-elim m1 0))
+    (b1 (= (+ 0 1) (S (+ 0 0)))         (inst add_succ (x 0) (y 0)))
+    (b2 (= (+ 0 0) 0)                   (inst add_zero (x 0)))
+    (b3 (= (S (+ 0 0)) 1)               (cong S b2))
+    (b4 (= (+ 0 1) 1)                   (trans b1 b3))
+    (h1 (= 0 1)                         (hyp h))
+    (h2 (= 1 (+ 0 1))                   (symm b4))
+    (h3 (= 0 (+ 0 1))                   (trans h1 h2))
+    (h4 false                           (imp-elim m2 h3))
+    (h5 (not (= 0 1))                   (imp-intro h h4))))

@@ -1,0 +1,512 @@
+{
+ "format": "rlt-rl-001c/rlt-report/2",
+ "entries": [
+  {
+   "id": "RL001E.EC1",
+   "path": "tests/rl001e/EC1_within_bound.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n0_5",
+    "n0_6",
+    "n0_7",
+    "n0_8",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n1_5",
+    "n1_6",
+    "n1_7",
+    "n1_8",
+    "n2_3",
+    "n2_4",
+    "n2_5",
+    "n2_6",
+    "n2_7",
+    "n2_8",
+    "n3_4",
+    "n3_5",
+    "n3_6",
+    "n3_7",
+    "n3_8",
+    "n4_5",
+    "n4_6",
+    "n4_7",
+    "n4_8",
+    "n5_6",
+    "n5_7",
+    "n5_8",
+    "n6_7",
+    "n6_8",
+    "n7_8",
+    "f2",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "used": [],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n0_5",
+    "n0_6",
+    "n0_7",
+    "n0_8",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n1_5",
+    "n1_6",
+    "n1_7",
+    "n1_8",
+    "n2_3",
+    "n2_4",
+    "n2_5",
+    "n2_6",
+    "n2_7",
+    "n2_8",
+    "n3_4",
+    "n3_5",
+    "n3_6",
+    "n3_7",
+    "n3_8",
+    "n4_5",
+    "n4_6",
+    "n4_7",
+    "n4_8",
+    "n5_6",
+    "n5_7",
+    "n5_8",
+    "n6_7",
+    "n6_8",
+    "n7_8",
+    "f2",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "integers modulo 1",
+    "note": "every equation holds in the one-element model"
+   },
+   "commitment_declared": {
+    "cls": "finite model",
+    "model": "saturating 0..8"
+   }
+  },
+  {
+   "id": "RL001E.EC2",
+   "path": "tests/rl001e/EC2_overflow.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f2",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "used": [
+    "f2"
+   ],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "integers modulo 1",
+    "note": "every equation holds in the one-element model"
+   },
+   "commitment_declared": {
+    "cls": "finite model",
+    "model": "saturating 0..4"
+   }
+  },
+  {
+   "id": "RL001E.EC7",
+   "path": "tests/rl001e/EC7_with_Q1.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f2",
+    "f3",
+    "q2",
+    "q1",
+    "f1"
+   ],
+   "used": [
+    "f2"
+   ],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f3",
+    "q2",
+    "q1",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "integers modulo 1",
+    "note": "every equation holds in the one-element model"
+   },
+   "commitment_declared": {
+    "cls": "inconsistent",
+    "refutation": {
+     "path": "tests/rl001e-v2/refute.RL001E.EC7.15.rlt",
+     "verdict": "ACCEPT",
+     "uses": [
+      "f2",
+      "q1",
+      "q2"
+     ],
+     "axioms_used": "add_succ, add_zero"
+    },
+    "basis": "a conditional proof of ¬(0 = 0) under this set, accepted by RLT's kernel"
+   }
+  },
+  {
+   "id": "RL001E.EC7b",
+   "path": "tests/rl001e/EC7b_uses_Q1.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f2",
+    "f3",
+    "q2",
+    "q1",
+    "f1"
+   ],
+   "used": [
+    "f2",
+    "q1",
+    "q2"
+   ],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f3",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "inconsistent",
+    "refutation": {
+     "path": "tests/rl001e-v2/refute.RL001E.EC7b.3.rlt",
+     "verdict": "ACCEPT",
+     "uses": [
+      "f2",
+      "q1",
+      "q2"
+     ],
+     "axioms_used": "add_succ, add_zero"
+    },
+    "basis": "a conditional proof of ¬(0 = 0) under this set, accepted by RLT's kernel"
+   },
+   "commitment_declared": {
+    "cls": "inconsistent",
+    "refutation": {
+     "path": "tests/rl001e-v2/refute.RL001E.EC7b.15.rlt",
+     "verdict": "ACCEPT",
+     "uses": [
+      "f2",
+      "q1",
+      "q2"
+     ],
+     "axioms_used": "add_succ, add_zero"
+    },
+    "basis": "a conditional proof of ¬(0 = 0) under this set, accepted by RLT's kernel"
+   }
+  },
+  {
+   "id": "RL001E.ET4",
+   "path": "tests/rl001e/ET4_fixed_point.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f2",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "used": [
+    "f2"
+   ],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "integers modulo 1",
+    "note": "every equation holds in the one-element model"
+   },
+   "commitment_declared": {
+    "cls": "finite model",
+    "model": "saturating 0..4"
+   }
+  },
+  {
+   "id": "RL001E.ET5",
+   "path": "tests/rl001e/ET5_top_plus_one.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f2",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "used": [
+    "f2"
+   ],
+   "unused": [
+    "n0_1",
+    "n0_2",
+    "n0_3",
+    "n0_4",
+    "n1_2",
+    "n1_3",
+    "n1_4",
+    "n2_3",
+    "n2_4",
+    "n3_4",
+    "f3",
+    "q2",
+    "f1"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "integers modulo 1",
+    "note": "every equation holds in the one-element model"
+   },
+   "commitment_declared": {
+    "cls": "finite model",
+    "model": "saturating 0..4"
+   }
+  },
+  {
+   "id": "RL001E.R2_5",
+   "path": "tests/rl001e/R2_5_q1_q2.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "inj",
+    "miss"
+   ],
+   "used": [
+    "inj",
+    "miss"
+   ],
+   "unused": [],
+   "commitment_used": {
+    "cls": "infinite models only",
+    "basis": "no finite model: S is injective and misses 0 (Q1 and Q2); consistent: ℕ satisfies every formula",
+    "each": [
+     {
+      "axiom": "add_succ",
+      "basis": "registered axiom, true in ℕ"
+     },
+     {
+      "axiom": "add_zero",
+      "basis": "registered axiom, true in ℕ"
+     },
+     {
+      "assumption": "inj",
+      "basis": "the form of Q1 or Q2"
+     },
+     {
+      "assumption": "miss",
+      "basis": "the form of Q1 or Q2"
+     }
+    ],
+    "refutation_attempt": null
+   },
+   "commitment_declared": {
+    "cls": "infinite models only",
+    "basis": "no finite model: S is injective and misses 0 (Q1 and Q2); consistent: ℕ satisfies every formula",
+    "each": [
+     {
+      "axiom": "add_succ",
+      "basis": "registered axiom, true in ℕ"
+     },
+     {
+      "axiom": "add_zero",
+      "basis": "registered axiom, true in ℕ"
+     },
+     {
+      "assumption": "inj",
+      "basis": "the form of Q1 or Q2"
+     },
+     {
+      "assumption": "miss",
+      "basis": "the form of Q1 or Q2"
+     }
+    ],
+    "refutation_attempt": null
+   }
+  },
+  {
+   "id": "RL001E.R2_6",
+   "path": "tests/rl001e/R2_6_declared_only.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "axioms_used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "declared": [
+    "q1",
+    "q2",
+    "f2"
+   ],
+   "used": [
+    "q2"
+   ],
+   "unused": [
+    "q1",
+    "f2"
+   ],
+   "commitment_used": {
+    "cls": "finite model",
+    "model": "saturating 0..1"
+   },
+   "commitment_declared": {
+    "cls": "inconsistent",
+    "refutation": {
+     "path": "tests/rl001e-v2/refute.RL001E.R2_6.3.rlt",
+     "verdict": "ACCEPT",
+     "uses": [
+      "f2",
+      "q1",
+      "q2"
+     ],
+     "axioms_used": "add_succ, add_zero"
+    },
+    "basis": "a conditional proof of ¬(0 = 0) under this set, accepted by RLT's kernel"
+   }
+  }
+ ]
+}

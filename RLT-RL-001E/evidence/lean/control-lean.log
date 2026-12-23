@@ -1,0 +1,17 @@
+FinSatControl.lean:9:2: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  0 ≤ c ≤ 1
+  0 ≤ b ≤ 1
+  b - c ≥ 1
+  0 ≤ a ≤ 1
+where
+ a := ↑↑((Sat 1).s y)
+ b := ↑↑y
+ c := ↑↑x
+FinSatControl.lean:8:13: warning: This simp argument is unused:
+  Fm.sat
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Tm.ev, scons_zero, scons_succ] at this ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
