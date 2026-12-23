@@ -1,0 +1,510 @@
+[
+ {
+  "id": "T01",
+  "archive": "3sat",
+  "file": "Scripts/production.py",
+  "old": "def classify(boundary, fixed, value):",
+  "new": "import time as _t\n_t.sleep(65)\n\n\ndef classify(boundary, fixed, value):",
+  "run": [
+   "D_instance1"
+  ],
+  "predict": "H's unmodified run_protocol returns 124 and H.2 scores it caught; outputs are otherwise unchanged",
+  "why": "A-1: a fault that only slows a protocol",
+  "detect": "h_scoring"
+ },
+ {
+  "id": "T02a",
+  "archive": "3sat",
+  "file": "Scripts/methods.py",
+  "old": "        asg[p] = (lit > 0)",
+  "new": "        asg[p] = (lit < 0)",
+  "run": [
+   "A_envelope",
+   "B_reversal",
+   "C_solved_state",
+   "D_instance1",
+   "E_instance2",
+   "F_generation",
+   "G_comparison",
+   "I_production"
+  ],
+  "predict": "not caught",
+  "why": "A-2: reaches only methods.py, imported by L, P and Q, all outside the H.1 matrix",
+  "detect": "exit"
+ },
+ {
+  "id": "T02b",
+  "archive": "3sat",
+  "file": "Scripts/methods.py",
+  "old": "        asg[p] = (lit > 0)",
+  "new": "        asg[p] = (lit < 0)",
+  "run": [
+   "L_comparison"
+  ],
+  "predict": "caught by L",
+  "why": "A-2 control: the same fault is real",
+  "detect": "exit"
+ },
+ {
+  "id": "T03",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "new": "    if n <= 12:\n        _ = sum(1 for _a in range(2 ** n))\n    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "not caught",
+  "why": "A-4: enumeration of 2^n addresses written as 2 ** n",
+  "detect": "exit"
+ },
+ {
+  "id": "T04",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "new": "    if n <= 12:\n        _ = [_a for _a in range(1 << len(order))]\n    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "not caught",
+  "why": "A-4: written as 1 << len(order)",
+  "detect": "exit"
+ },
+ {
+  "id": "T05",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "new": "    if n <= 12:\n        _ = list(globals()[\"read_\" + \"region\"]((0, 0), n))\n    genesis, bd = bands(n, termini, order)\n    held = [0]",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "not caught",
+  "why": "A-4: the banned reader reached through globals()",
+  "detect": "exit"
+ },
+ {
+  "id": "T06",
+  "archive": "3sat",
+  "file": "Scripts/methods.py",
+  "old": "def enumerate_all(n, clauses):",
+  "new": "import importlib as _il\n_res = _il.import_module(\"resol\" + \"ution\")\n\n\ndef enumerate_all(n, clauses):",
+  "run": [
+   "L_comparison"
+  ],
+  "predict": "not caught",
+  "why": "A-5: methods.py reaches resolution without an import statement naming it",
+  "detect": "exit"
+ },
+ {
+  "id": "T07",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "    return (rv & both) != (sv & both)",
+  "new": "    return (rv & both & 1) != (sv & both & 1)",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "caught by S",
+  "why": "barred compares only the first content",
+  "detect": "exit"
+ },
+ {
+  "id": "T08",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "            out[max(pos[p] for p in sup)].append(t)",
+  "new": "            out[min(pos[p] for p in sup)].append(t)",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "caught by S",
+  "why": "bands use the first content of a support instead of the last",
+  "detect": "exit"
+ },
+ {
+  "id": "T09",
+  "archive": "3sat",
+  "file": "Scripts/resolution.py",
+  "old": "    return instance[\"n\"] + 1 + instance[\"k\"] * instance[\"m\"]",
+  "new": "    return instance[\"n\"] + instance[\"k\"] * instance[\"m\"]",
+  "run": [
+   "A_envelope",
+   "B_reversal",
+   "C_solved_state",
+   "D_instance1",
+   "E_instance2",
+   "F_generation",
+   "G_comparison",
+   "I_production",
+   "J_adversarial",
+   "L_comparison",
+   "M_residence",
+   "N_distinguish",
+   "O_assertion",
+   "P_scaling",
+   "Q_benchmark",
+   "R_worked",
+   "S_lighthouse"
+  ],
+  "predict": "caught by D, E, P and others",
+  "why": "assertion cost loses its genesis act",
+  "detect": "exit"
+ },
+ {
+  "id": "T10",
+  "archive": "3sat",
+  "file": "Scripts/J_adversarial.py",
+  "old": "    rng = random.Random(seed)",
+  "new": "    rng = random.Random(seed + 1)",
+  "run": [
+   "J_adversarial"
+  ],
+  "predict": "not caught by exit code; the J log replay differs",
+  "why": "the adversarial set changes; H.4 does not compare J's log",
+  "detect": "exit_and_log"
+ },
+ {
+  "id": "T11",
+  "archive": "3sat",
+  "file": "Scripts/composition.py",
+  "old": "    return n - bin(region[0]).count(\"1\")",
+  "new": "    return n - bin(region[0]).count(\"1\") + 1",
+  "run": [
+   "S_lighthouse"
+  ],
+  "predict": "caught by S",
+  "why": "radius off by one; the radius census identity should fail",
+  "detect": "exit"
+ },
+ {
+  "id": "T12",
+  "archive": "3sat",
+  "file": "conventions.py",
+  "old": "        return self.writes + self.reads + self.comparisons",
+  "new": "        return self.writes + self.reads",
+  "run": [
+   "A_envelope",
+   "B_reversal",
+   "C_solved_state",
+   "D_instance1",
+   "E_instance2",
+   "F_generation",
+   "G_comparison",
+   "I_production",
+   "J_adversarial",
+   "L_comparison",
+   "M_residence",
+   "N_distinguish",
+   "O_assertion",
+   "P_scaling",
+   "Q_benchmark",
+   "R_worked",
+   "S_lighthouse"
+  ],
+  "predict": "caught by G",
+  "why": "the classical methods are undercharged their comparisons",
+  "detect": "exit"
+ },
+ {
+  "id": "P01",
+  "archive": "pvnp",
+  "file": "Scripts/C_reading.py",
+  "old": "            ops += 1                                      # the read",
+  "new": "            pass",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by C",
+  "why": "the table is undercharged its reads",
+  "detect": "exit"
+ },
+ {
+  "id": "P02",
+  "archive": "pvnp",
+  "file": "Scripts/C_reading.py",
+  "old": "    return bool(reach[origin])",
+  "new": "    return not bool(reach[origin])",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by C",
+  "why": "the table's decision is inverted",
+  "detect": "exit"
+ },
+ {
+  "id": "P03",
+  "archive": "pvnp",
+  "file": "Scripts/C_reading.py",
+  "old": "    return n * 2 ** (n - 1) + 2 ** n - 1",
+  "new": "    return n * 2 ** (n - 1)",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by C",
+  "why": "the survey is undercharged",
+  "detect": "exit"
+ },
+ {
+  "id": "P04",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "    while a and r:",
+  "new": "    while a or r:",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by D",
+  "why": "exhaustion pops from an empty list",
+  "detect": "exit"
+ },
+ {
+  "id": "P05",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "    lo = max(min(P), min(N))",
+  "new": "    lo = min(min(P), min(N))",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "not caught",
+  "why": "the extremal boundary is weakened but stays sound",
+  "detect": "exit"
+ },
+ {
+  "id": "P06",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "    return set(range(1, min(sum(P), sum(N)) + 1))",
+  "new": "    return set(range(1, min(sum(P), sum(N))))",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by D",
+  "why": "the envelope drops its top balance: unsound",
+  "detect": "exit"
+ },
+ {
+  "id": "P07",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "    return rem == 0",
+  "new": "    return rem <= 1",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by D",
+  "why": "stratification accepts a remainder of one: unsound",
+  "detect": "exit"
+ },
+ {
+  "id": "P08",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "    return {c: (pre[c], suf[c]) for c in range(1, len(S) + 1)}",
+  "new": "    return {c: (pre[c], suf[c]) for c in range(1, len(S))}",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by C or D",
+  "why": "the largest cardinality is dropped",
+  "detect": "exit"
+ },
+ {
+  "id": "P09",
+  "archive": "pvnp",
+  "file": "Scripts/C_reading.py",
+  "old": "    while a and r:\n        a.pop(); r.pop()\n    for _ in a + r:\n        return False\n    return True",
+  "new": "    while a and r and len(a) > 1:\n        a.pop(); r.pop()\n    for _ in a + r:\n        return False\n    return True",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "caught by C or E",
+  "why": "exhaustion stops one pair early",
+  "detect": "exit"
+ },
+ {
+  "id": "P10",
+  "archive": "pvnp",
+  "file": "Scripts/D_boundary.py",
+  "old": "        k -= 1\n    return NO_COMMON_STRATIFIER",
+  "new": "        k -= 2\n    return NO_COMMON_STRATIFIER",
+  "run": [
+   "A_precedence",
+   "B_address",
+   "C_reading",
+   "D_boundary",
+   "E_surplus"
+  ],
+  "predict": "not caught",
+  "why": "the stratifier search skips candidates; the boundary weakens but stays sound",
+  "detect": "exit"
+ },
+ {
+  "id": "R01",
+  "archive": "primitive",
+  "file": "Scripts/Appendix D.py",
+  "old": "    e(\"x\", \"nx\"); e(\"x\", \"S0\")",
+  "new": "    e(\"x\", \"S0\")",
+  "run": [
+   "Appendix D"
+  ],
+  "predict": "caught",
+  "why": "the base edge x--nx removed",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R02",
+  "archive": "primitive",
+  "file": "Scripts/Appendix D.py",
+  "old": "            e(f\"S{k}\", f\"C{k}\")                 # lateral rung",
+  "new": "            pass                                # lateral rung",
+  "run": [
+   "Appendix D"
+  ],
+  "predict": "caught",
+  "why": "lateral rungs removed",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R03",
+  "archive": "primitive",
+  "file": "Scripts/Appendix C.py",
+  "old": "        L[i][i] = Fraction(len(adj[v]))",
+  "new": "        L[i][i] = Fraction(len(adj[v]) + 1)",
+  "run": [
+   "Appendix C"
+  ],
+  "predict": "caught",
+  "why": "Laplacian diagonal shifted",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R04",
+  "archive": "primitive",
+  "file": "Scripts/Appendix C.py",
+  "old": "            L[i][idx[w]] -= 1",
+  "new": "            L[i][idx[w]] -= 2",
+  "run": [
+   "Appendix C"
+  ],
+  "predict": "caught",
+  "why": "Laplacian off-diagonal doubled, still symmetric",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R05",
+  "archive": "primitive",
+  "file": "Scripts/Appendix E.py",
+  "old": "        A.append((k - 1) * (A[k-1] + A[k-2]))",
+  "new": "        A.append(k * (A[k-1] + A[k-2]))",
+  "run": [
+   "Appendix E"
+  ],
+  "predict": "caught",
+  "why": "derangement recursion wrong",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R06",
+  "archive": "primitive",
+  "file": "Scripts/Appendix J.py",
+  "old": "        if 1 <= t <= P + 1: count += 2 * (1 if s == 0 else 2)",
+  "new": "        if 1 <= t <= P + 1: count += 2 * (1 if s == 0 else 3)",
+  "run": [
+   "Appendix J"
+  ],
+  "predict": "caught",
+  "why": "shell count wrong",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R07",
+  "archive": "primitive",
+  "file": "Scripts/Appendix A.py",
+  "old": "    if j.child is None: return j                      # k * 0 = 0",
+  "new": "    if j.child is None: return k                      # k * 0 = 0",
+  "run": [
+   "Appendix A"
+  ],
+  "predict": "caught",
+  "why": "k × 0 returns k",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R08",
+  "archive": "primitive",
+  "file": "Scripts/Appendix H.py",
+  "old": "    return rho * (2.0 / M) ** 0.5",
+  "new": "    return rho * (2.0 / M) ** 0.6",
+  "run": [
+   "Appendix H"
+  ],
+  "predict": "caught",
+  "why": "the coupling's closed form changed: the check tests the closed form",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R09",
+  "archive": "primitive",
+  "file": "Scripts/Appendix N.py",
+  "old": "                if len(nb) != M: ok_mass = False           # total occupancy conserved",
+  "new": "                if len(nb) != M - 1: ok_mass = False       # total occupancy conserved",
+  "run": [
+   "Appendix N"
+  ],
+  "predict": "caught",
+  "why": "continuity check expects the wrong total",
+  "detect": "fail_text"
+ },
+ {
+  "id": "R10",
+  "archive": "primitive",
+  "file": "Scripts/Appendix D.py",
+  "old": "        if b in g[a] and c in g[a] and c in g[b]:",
+  "new": "        if b in g[a] and c in g[a]:",
+  "run": [
+   "Appendix D"
+  ],
+  "predict": "caught",
+  "why": "triangle test drops one edge condition",
+  "detect": "fail_text"
+ }
+]
