@@ -1,0 +1,162 @@
+{
+ "ET-1'": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true,
+  "6": true,
+  "7": true,
+  "8": true
+ },
+ "ET-2' finite part": {
+  "1": {
+   "models_up_to_size": 3,
+   "labelled": 2,
+   "classes": 1
+  },
+  "2": {
+   "models_up_to_size": 4,
+   "labelled": 6,
+   "classes": 1
+  },
+  "3": {
+   "models_up_to_size": 5,
+   "labelled": 24,
+   "classes": 1
+  },
+  "4": {
+   "models_up_to_size": 6,
+   "labelled": 120,
+   "classes": 1
+  }
+ },
+ "ET-2a / EC-10, t = 0": 0,
+ "ET-2b / EC-9, N independent": {
+  "2": {
+   "satisfies_all_but_N": true
+  },
+  "3": {
+   "satisfies_all_but_N": true
+  },
+  "4": {
+   "satisfies_all_but_N": true
+  },
+  "5": {
+   "satisfies_all_but_N": true
+  },
+  "6": {
+   "satisfies_all_but_N": true
+  },
+  "7": {
+   "satisfies_all_but_N": true
+  },
+  "8": {
+   "satisfies_all_but_N": true
+  }
+ },
+ "ET-2c / EC-6b, F1 N F2 alone": {
+  "1": {
+   "labelled": 2,
+   "with_all": 2
+  },
+  "2": {
+   "labelled": 6,
+   "with_all": 6
+  },
+  "3": {
+   "labelled": 24,
+   "with_all": 24
+  },
+  "4": {
+   "labelled": 120,
+   "with_all": 120
+  }
+ },
+ "EC-5, F1 dropped": {
+  "1": {
+   "1": [
+    "F1"
+   ],
+   "2": [
+    "F1"
+   ],
+   "3": [
+    "F1"
+   ]
+  },
+  "2": {
+   "1": [
+    "F1"
+   ],
+   "2": [
+    "F1"
+   ],
+   "3": [
+    "F1"
+   ]
+  },
+  "3": {
+   "1": [
+    "F1"
+   ],
+   "2": [
+    "F1"
+   ],
+   "3": [
+    "F1"
+   ]
+  },
+  "4": {
+   "1": [
+    "F1"
+   ],
+   "2": [
+    "F1"
+   ],
+   "3": [
+    "F1"
+   ]
+  },
+  "5": {
+   "1": [
+    "F1"
+   ],
+   "2": [
+    "F1"
+   ],
+   "3": [
+    "F1"
+   ]
+  }
+ },
+ "EC-6, full injectivity": {
+  "1": 0,
+  "2": 0,
+  "3": 0,
+  "4": 0
+ },
+ "ET-3a test": {
+  "3": {
+   "no_overflow_agree": 525,
+   "no_overflow_disagree": 0,
+   "overflow_agree": 2406,
+   "overflow_disagree": 1069,
+   "overflow_counterexample": "('and', ('=', ('+', ('S', ('n', 0), ('n', 4)), ('*', ('n', 3), ('n', 1))), ('+', ('*', ('n', 4), ('n', 4)), ('n', 0))), ('=', ('n', 4), ('*', ('n', 3), ('S', ('n', 4), ('n', 3)))))"
+  },
+  "5": {
+   "no_overflow_agree": 1450,
+   "no_overflow_disagree": 0,
+   "overflow_agree": 2145,
+   "overflow_disagree": 405,
+   "overflow_counterexample": "('and', ('imp', ('all', 'x0', 3, ('=', ('+', ('v', 'x0'), ('S', ('v', 'x0'), ('v', 'x0'))), ('S', ('S', ('v', 'x0'), ('n', 4)), ('v', 'x0')))), ('=', ('*', ('*', ('n', 1), ('n', 4)), ('*', ('n', 0), ("
+  },
+  "8": {
+   "no_overflow_agree": 2314,
+   "no_overflow_disagree": 0,
+   "overflow_agree": 1566,
+   "overflow_disagree": 120,
+   "overflow_counterexample": "('not', ('=', ('+', ('+', ('n', 4), ('n', 4)), ('*', ('n', 1), ('n', 1))), ('*', ('S', ('n', 2), ('n', 2)), ('*', ('n', 2), ('n', 4)))))"
+  }
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "format": "rlt-rl-001c/rlt-report/1",
+ "entries": [
+  {
+   "id": "RL001E.EC1",
+   "path": "tests/rl001e/EC1_within_bound.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 0,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "RL001E.EC2",
+   "path": "tests/rl001e/EC2_overflow.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 1,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "RL001E.EC7",
+   "path": "tests/rl001e/EC7_with_Q1.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 1,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "RL001E.EC7b",
+   "path": "tests/rl001e/EC7b_uses_Q1.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 3,
+   "commitment": "infinite models only"
+  },
+  {
+   "id": "RL001E.ET4",
+   "path": "tests/rl001e/ET4_fixed_point.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 1,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  },
+  {
+   "id": "RL001E.ET5",
+   "path": "tests/rl001e/ET5_top_plus_one.rlt",
+   "status": "REPORTED",
+   "granted": "PEANO-ARITH",
+   "used": [
+    "add_succ",
+    "add_zero"
+   ],
+   "assumptions": 1,
+   "commitment": "finite model: integers modulo 1",
+   "note": "every equation holds in the one-element model, so acceptance here separates no two numbers"
+  }
+ ]
+}

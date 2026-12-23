@@ -1,0 +1,65 @@
+RLT check       tests/rl001e/ET5_top_plus_one.rlt
+proof id        RL001E.ET5
+written goal    "4 + 1 = 4"
+  tokens        4 · + · 1 · = · 4
+written assume  n0_1 : "¬(0 = 1)"
+written assume  n0_2 : "¬(0 = 2)"
+written assume  n0_3 : "¬(0 = 3)"
+written assume  n0_4 : "¬(0 = 4)"
+written assume  n1_2 : "¬(1 = 2)"
+written assume  n1_3 : "¬(1 = 3)"
+written assume  n1_4 : "¬(1 = 4)"
+written assume  n2_3 : "¬(2 = 3)"
+written assume  n2_4 : "¬(2 = 4)"
+written assume  n3_4 : "¬(3 = 4)"
+written assume  f2 : "5 = 4"
+written assume  f3 : "∀x. ∀y. (x + 1 = y + 1 → (x = y ∨ x + 1 = 4))"
+written assume  q2 : "∀x. ¬(0 = x + 1)"
+written assume  f1 : "∀x. (x = 0 ∨ (x = 1 ∨ (x = 2 ∨ (x = 3 ∨ x = 4))))"
+convention      NAT-DEF (authority: interpretation)
+checked goal    4 + 1 = 4
+  kernel form   +(S(S(S(S(0)))), S(0)) = S(S(S(S(0))))
+declared        n0_1 : ¬(0 = 1)
+  kernel form   ¬(0 = S(0))
+declared        n0_2 : ¬(0 = 2)
+  kernel form   ¬(0 = S(S(0)))
+declared        n0_3 : ¬(0 = 3)
+  kernel form   ¬(0 = S(S(S(0))))
+declared        n0_4 : ¬(0 = 4)
+  kernel form   ¬(0 = S(S(S(S(0)))))
+declared        n1_2 : ¬(1 = 2)
+  kernel form   ¬(S(0) = S(S(0)))
+declared        n1_3 : ¬(1 = 3)
+  kernel form   ¬(S(0) = S(S(S(0))))
+declared        n1_4 : ¬(1 = 4)
+  kernel form   ¬(S(0) = S(S(S(S(0)))))
+declared        n2_3 : ¬(2 = 3)
+  kernel form   ¬(S(S(0)) = S(S(S(0))))
+declared        n2_4 : ¬(2 = 4)
+  kernel form   ¬(S(S(0)) = S(S(S(S(0)))))
+declared        n3_4 : ¬(3 = 4)
+  kernel form   ¬(S(S(S(0))) = S(S(S(S(0)))))
+declared        f2 : 5 = 4
+  kernel form   S(S(S(S(S(0))))) = S(S(S(S(0))))
+declared        f3 : ∀x. ∀y. (x + 1 = y + 1 → (x = y ∨ x + 1 = 4))
+  kernel form   ∀x. ∀y. (+(x, S(0)) = +(y, S(0)) → (x = y ∨ +(x, S(0)) = S(S(S(S(0))))))
+declared        q2 : ∀x. ¬(0 = x + 1)
+  kernel form   ∀x. ¬(0 = +(x, S(0)))
+declared        f1 : ∀x. (x = 0 ∨ (x = 1 ∨ (x = 2 ∨ (x = 3 ∨ x = 4))))
+  kernel form   ∀x. (x = 0 ∨ (x = S(0) ∨ (x = S(S(0)) ∨ (x = S(S(S(0))) ∨ x = S(S(S(S(0))))))))
+mode            conditional (Γ ⊆ declared assumptions)
+axiom set       PEANO-ARITH (spec/peano-arith.rlt, source OLP-ROBINSON-Q)
+  sha256        00ceffa9a60b53286f350edbf2f1a5f48a14169a9b09a82cbedc6f9956ff01e4
+  axiom         add_zero : ∀ x. x + 0 = x
+  axiom         add_succ : ∀ x y. x + S(y) = S(x + y)
+  axiom         mul_zero : ∀ x. x × 0 = 0
+  axiom         mul_succ : ∀ x y. x × S(y) = (x × y) + x
+  status        assumed: the SHA-256 binds these axioms' exact content to the approved file; their mathematical truth and any physical correspondence remain assumptions
+steps           6
+proved          4 + 1 = 4
+assumptions     Γ = { f2 : 5 = 4 }
+axioms used     add_succ, add_zero
+rules used      cong, hyp, inst, trans
+result kind     closed (one equation between numeral expressions; it establishes this statement only, not a general theorem)
+verdict         ACCEPT — conditional theorem relative to registered axiom set PEANO-ARITH
+  scope         the checked equation follows from the listed axioms under Γ; the axioms remain assumptions, and the reading point's meanings and physical claims keep their own separate status
