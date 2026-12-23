@@ -1,0 +1,55 @@
+{
+ "export_sha256": "69612a67eee102f3eac5dd20579722b4116a177529a25caf5ba58df438f9070b",
+ "records": 5814,
+ "target": "FinSat.ec6",
+ "swapped_in": "FinSat.et1",
+ "export": {
+  "oxilean": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  },
+  "nanoda": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  },
+  "nanoda-patched-candidate": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  }
+ },
+ "control": {
+  "oxilean": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "FinSat.ec6",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  },
+  "nanoda": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "FinSat.ec6",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  },
+  "nanoda-patched-candidate": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "FinSat.ec6",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  }
+ }
+}

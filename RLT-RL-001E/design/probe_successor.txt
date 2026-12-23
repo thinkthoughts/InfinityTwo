@@ -1,0 +1,8 @@
+0 original F3: 0  corrected F3: 0
+1 original F3: 0  corrected F3: 2
+2 original F3: 0  corrected F3: 6
+3 original F3: 0  corrected F3: 24
+4 original F3: 0  corrected F3: 120
+drop F3 and Q2 (F1,N,F2 only): [2, 6, 24, 120]
+drop N (F1,F2,F3,Q2): [[0, 2], [0, 2, 6], [0, 2, 6, 24], [0, 2, 6, 24, 120]]
+drop F1 (N,F2,F3,Q2), sizes t+1..t+3: [[2, 12, 84], [6, 48, 420], [24, 240, 2520]]
