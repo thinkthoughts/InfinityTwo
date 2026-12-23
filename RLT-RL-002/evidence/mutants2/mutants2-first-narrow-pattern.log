@@ -1,0 +1,36 @@
+T01    caught=False D:TIMEOUT
+T02a ANCHOR
+T02b ANCHOR
+T03    caught=False S:PASS
+T04    caught=False S:PASS
+T05    caught=False S:PASS
+T06    caught=False L:PASS
+T07    caught=False S:CRASH
+T08    caught=False S:CRASH
+T09    caught=True  A:PASS B:PASS C:PASS D:DETECTED E:DETECTED F:DETECTED G:DETECTED I:PASS J:PASS L:DETECTED M:DETECTED N:PASS O:DETECTED P:PASS Q:PASS R:PASS S:PASS
+T10    caught=False J:PASS
+T11    caught=True  S:DETECTED
+T12    caught=False A:PASS B:PASS C:PASS D:PASS E:PASS F:PASS G:PASS I:PASS J:PASS L:PASS M:PASS N:PASS O:PASS P:PASS Q:PASS R:PASS S:PASS
+P01    caught=False A:PASS B:PASS C:OTHER D:PASS E:PASS
+P02    caught=False A:PASS B:PASS C:OTHER D:PASS E:PASS
+P03    caught=False A:PASS B:PASS C:PASS D:PASS E:PASS
+P04    caught=False A:PASS B:PASS C:PASS D:PASS E:PASS
+P05    caught=False A:PASS B:PASS C:PASS D:PASS E:PASS
+P06    caught=False A:PASS B:PASS C:PASS D:CRASH E:PASS
+P07    caught=False A:PASS B:PASS C:PASS D:OTHER E:PASS
+P08    caught=False A:PASS B:PASS C:CRASH D:OTHER E:PASS
+P09    caught=False A:PASS B:PASS C:OTHER D:PASS E:PASS
+P10 ANCHOR
+R01    caught=True  Appendix D:DETECTED
+R02    caught=True  Appendix D:DETECTED
+R03    caught=True  Appendix C:DETECTED
+R04    caught=True  Appendix C:DETECTED
+R05    caught=True  Appendix E:DETECTED
+R06    caught=True  Appendix J:DETECTED
+R07    caught=False Appendix A:CRASH
+R08    caught=True  Appendix H:DETECTED
+R09    caught=True  Appendix N:DETECTED
+R10    caught=False Appendix D:CRASH
+P10b   caught=False A:PASS B:PASS C:PASS D:OTHER E:PASS
+T02a2  caught=False A:PASS B:PASS C:PASS D:PASS E:PASS F:PASS G:PASS I:PASS
+T02b2  caught=True  L:DETECTED

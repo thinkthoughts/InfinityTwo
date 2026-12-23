@@ -1,0 +1,43 @@
+RP-3SAT-A_envelope             PASS         VERIFIED_PASS
+RP-3SAT-B_reversal             PASS         VERIFIED_PASS
+RP-3SAT-C_solved_state         PASS         VERIFIED_PASS
+RP-3SAT-D_instance1            PASS         VERIFIED_PASS
+RP-3SAT-E_instance2            PASS         VERIFIED_PASS
+RP-3SAT-F_generation           PASS         VERIFIED_PASS
+RP-3SAT-G_comparison           PASS         VERIFIED_PASS
+RP-3SAT-H_mutation_audit       PASS         VERIFIED_PASS
+RP-3SAT-I_production           PASS         VERIFIED_PASS
+RP-3SAT-J_adversarial          PASS         VERIFIED_PASS
+RP-3SAT-L_comparison           PASS         VERIFIED_PASS
+RP-3SAT-M_residence            PASS         VERIFIED_PASS
+RP-3SAT-N_distinguish          PASS         VERIFIED_PASS
+RP-3SAT-O_assertion            PASS         VERIFIED_PASS
+RP-3SAT-P_scaling              PASS         VERIFIED_PASS
+RP-3SAT-Q_benchmark            PASS         VERIFIED_PASS
+RP-3SAT-R_worked               PASS         VERIFIED_PASS
+RP-3SAT-S_lighthouse           PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_A        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_B        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_C        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_D        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_E        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_F        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_G        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_H        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_I        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_J        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_K        FAIL         CONTRADICTORY
+RP-PRIMITIVE-Appendix_L        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_M        PASS         VERIFIED_PASS
+RP-PRIMITIVE-Appendix_N        FAIL         CONTRADICTORY
+RP-PRIMITIVE-Appendix_O        NOT_CHECKED  CLAIMED_PASS
+RP-PRIMITIVE-Appendix_O-input  BLOCKED      BLOCKED
+RP-PVNP-A_precedence           PASS         VERIFIED_PASS
+RP-PVNP-B_address              PASS         VERIFIED_PASS
+RP-PVNP-C_reading              PASS         VERIFIED_PASS
+RP-PVNP-D_boundary             PASS         VERIFIED_PASS
+RP-PVNP-E_surplus              PASS         VERIFIED_PASS
+reconciled 39 requirement(s) across 1 reviewer(s): VERIFIED_PASS 35, CONTRADICTORY 2, CLAIMED_PASS 1, BLOCKED 1
+overall: INCOMPLETE — 35 of 39 mandatory requirements independently established as PASS; open gates G3, G4
+roster binding: BOUND — every registry present was pinned by an independently supplied digest (requirements sha256 e73005cd60a58e94fa45de3d2b581877b53c26fdc994327b10a5691502e5740f, checks sha256 c75cfc0772fd7dd11577559ce3839cb9e83710ccb10c97986c569e410feaf00d)
+wrote reports/reconciliation.json, matrix.tsv, matrix.md

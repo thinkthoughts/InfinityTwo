@@ -1,0 +1,2071 @@
+{
+ "format": "rlt-rl-002/h-matrix/1",
+ "repo_pin": "348d7a258546cbcd83fa00bd0e8013d37cedd1d5",
+ "cap_bytes": 4294967296,
+ "python": "/usr/bin/python3",
+ "baseline": {
+  "A_envelope": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.2,
+   "peak_rss_mib": 49.2,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "B_reversal": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.6,
+   "peak_rss_mib": 15.4,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "C_solved_state": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.1,
+   "peak_rss_mib": 15.6,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "D_instance1": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.0,
+   "peak_rss_mib": 15.0,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "E_instance2": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.1,
+   "peak_rss_mib": 14.4,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "F_generation": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.1,
+   "peak_rss_mib": 15.3,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "G_comparison": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.0,
+   "peak_rss_mib": 15.0,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "I_production": {
+   "cls": "PASS",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 0.2,
+   "peak_rss_mib": 16.4,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": null
+  },
+  "S_lighthouse": {
+   "cls": "DETECTED",
+   "exit": 0,
+   "signal": null,
+   "wall_s": 208.7,
+   "peak_rss_mib": 132.9,
+   "new_fail_lines": [
+    "S.10  THE PROTOCOL CAN FAIL"
+   ],
+   "summary": null,
+   "exception": null
+  }
+ },
+ "matrix": {
+  "no-opposition": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.3,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 1024   [994/1024]",
+     "FAIL  exact set equality with the committed solution set   [got 15, committed 15, symmetric difference 30]",
+     "FAIL  the planted solution TFTTFTFFTF is produced"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 4096   [4076/4096]",
+     "FAIL  exact set equality with the committed solution set   [got 10, committed 10, symmetric difference 20]",
+     "FAIL  the planted solution TTFTFFTFTTFT is produced"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [
+     "FAIL  Instance 1: membership correct on every address   994/1024",
+     "FAIL  Instance 1: the named boundaries are exactly the failing clauses, on every address   0/1024   [0 excluded addresses]",
+     "FAIL  Instance 2: membership correct on every address   4076/4096",
+     "FAIL  Instance 2: the named boundaries are exactly the failing clauses, on every address   0/4096   [0 excluded addresses]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  Instance 1: RL answers in 33 comparisons, verdict False   [enumeration first pays 24,542]",
+     "FAIL  Instance 2: RL answers in 21 comparisons, verdict False   [enumeration first pays 107,136]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.4,
+    "new_fail_lines": [
+     "FAIL  Instance 1: every produced address satisfies every clause   0/15",
+     "FAIL  Instance 1: every satisfying address of the envelope is produced   0/15",
+     "FAIL  Instance 1: produced set == committed solution set   [15 produced, 15 committed; missing ['FFTTFTFFTF', 'FFTTFTFFTT', 'TFFTFFFFFT'], extra ['FFFFFFTTFF', 'FFFFFFTTFT', 'FFFFTFTTFF']]",
+     "FAIL  Instance 1: the first produced address stands",
+     "FAIL  Instance 2: every produced address satisfies every clause   0/10"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "partial-mask": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "AssertionError"
+   },
+   "E_instance2": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "AssertionError"
+   },
+   "F_generation": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "AssertionError"
+   },
+   "G_comparison": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.8,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "AssertionError"
+   },
+   "I_production": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "AssertionError"
+   }
+  },
+  "stands-inverted": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 1024   [0/1024]",
+     "FAIL  every excluded address is named by at least one boundary   [15 excluded]",
+     "FAIL  standing + excluded = 2^n",
+     "FAIL  the produced set equals the surveyed set exactly   [produced 15, surveyed 1009]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.7,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 4096   [0/4096]",
+     "FAIL  every excluded address is named by at least one boundary   [10 excluded]",
+     "FAIL  standing + excluded = 2^n",
+     "FAIL  the produced set equals the surveyed set exactly   [produced 10, surveyed 4086]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [
+     "FAIL  Instance 1: membership correct on every address   0/1024",
+     "FAIL  Instance 2: membership correct on every address   0/4096",
+     "FAIL  production's bound contains no term in the standing count, while storing's grows linearly in it   [storing retains 49140 symbols at 1 standing and 48384 at 64; production holds 2 and 7]",
+     "FAIL  the excess of storing over production widens with the standing count   [49138 symbols at 1 standing, 48377 at 64]",
+     "FAIL  what storing holds is exactly the boundaries plus n per address kept   [addresses retained: [4095, 4094, 4092, 4088, 4080, 4064, 4032]]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.7,
+    "new_fail_lines": [
+     "FAIL  Instance 1: produced set == independent survey of the envelope   [survey found 1009 over all 1024 addresses]",
+     "FAIL  Instance 2: produced set == independent survey of the envelope   [survey found 4086 over all 4096 addresses]"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "stands-first-only": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 1024   [143/1024]",
+     "FAIL  standing + excluded = 2^n",
+     "FAIL  the produced set equals the surveyed set exactly   [produced 15, surveyed 896]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [
+     "FAIL  boundary verdict agrees with clause evaluation on all 4096   [522/4096]",
+     "FAIL  standing + excluded = 2^n",
+     "FAIL  the produced set equals the surveyed set exactly   [produced 10, surveyed 3584]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [
+     "FAIL  Instance 1: membership correct on every address   143/1024",
+     "FAIL  Instance 2: membership correct on every address   522/4096",
+     "FAIL  production's bound contains no term in the standing count, while storing's grows linearly in it   [storing retains 43008 symbols at 1 standing and 43008 at 64; production holds 2 and 7]",
+     "FAIL  the excess of storing over production widens with the standing count   [43006 symbols at 1 standing, 43001 at 64]",
+     "FAIL  what storing holds is exactly the boundaries plus n per address kept   [addresses retained: [3584, 3584, 3584, 3584, 3584, 3584, 3584]]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.7,
+    "new_fail_lines": [
+     "FAIL  Instance 1: produced set == independent survey of the envelope   [survey found 896 over all 1024 addresses]",
+     "FAIL  Instance 2: produced set == independent survey of the envelope   [survey found 3584 over all 4096 addresses]"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "cost-no-mediation": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [
+     "FAIL  acts = 140 = n + 1 + km   [expected 139]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [
+     "FAIL  acts = 166 = n + 1 + km   [expected 165]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: stored symbols = 139 = n + 1 + km",
+     "FAIL  Instance 2: stored symbols = 165 = n + 1 + km"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  Instance 1: 140 acts = 10 + 1 + 3x43   [assertions 139, mediations 1, forced 139 charged 0]",
+     "FAIL  Instance 1: RL stores 139 symbols, enumeration retains 150   [enumeration also wrote 10,240 it did not keep]",
+     "FAIL  Instance 2: 166 acts = 12 + 1 + 3x51   [assertions 165, mediations 1, forced 165 charged 0]",
+     "FAIL  Instance 2: RL stores 165 symbols, enumeration retains 120   [enumeration also wrote 49,152 it did not keep]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "cost-n-per-boundary": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  acts = 140 = n + 1 + km   [expected 441]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [
+     "FAIL  acts = 166 = n + 1 + km   [expected 625]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: stored symbols = 441 = n + 1 + km",
+     "FAIL  Instance 2: stored symbols = 625 = n + 1 + km"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  Instance 1: 140 acts = 10 + 1 + 3x43   [assertions 139, mediations 1, forced 139 charged 0]",
+     "FAIL  Instance 1: RL stores 441 symbols, enumeration retains 150   [enumeration also wrote 10,240 it did not keep]",
+     "FAIL  Instance 2: 166 acts = 12 + 1 + 3x51   [assertions 165, mediations 1, forced 165 charged 0]",
+     "FAIL  Instance 2: RL stores 625 symbols, enumeration retains 120   [enumeration also wrote 49,152 it did not keep]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "sig-reversed": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  exact set equality with the committed solution set   [got 15, committed 15, symmetric difference 28]",
+     "FAIL  the planted solution TFTTFTFFTF is produced"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [
+     "FAIL  exact set equality with the committed solution set   [got 10, committed 10, symmetric difference 20]",
+     "FAIL  the planted solution TTFTFFTFTTFT is produced"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: membership correct on every address   996/1024",
+     "FAIL  Instance 2: membership correct on every address   4076/4096"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: produced set == committed solution set   [15 produced, 15 committed; missing ['FFTTFTFFTF', 'FFTTFTFFTT', 'TFFTFFFFFT'], extra ['FTFFTFFTTT', 'FTFFTFTTFF', 'FTFFTFTTFT']]",
+     "FAIL  Instance 2: produced set == committed solution set   [10 produced, 10 committed; missing ['FFFFFFTFTTFF', 'FFFFFFTFTTFT', 'FFFFFFTTTTFF'], extra ['FFTTFTFFFFFF', 'FFTTTTFFFFFF', 'TFTFFTFFTFTT']]"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "nth-off-by-one": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [
+     "FAIL  Instance 1: the i-th address correct for every i   0/15",
+     "FAIL  Instance 2: the i-th address correct for every i   0/10"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.3,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: the i-th produced address is stable for every i   0/15",
+     "FAIL  Instance 2: the i-th produced address is stable for every i   0/10"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "emit-unclosed": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  nothing formed and discarded: 8   [discarding is the signature of search]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [
+     "FAIL  exact set equality with the committed solution set   [got 14, committed 10, symmetric difference 4]",
+     "FAIL  no produced address is excluded by any boundary",
+     "FAIL  nothing formed and discarded: 10   [discarding is the signature of search]",
+     "FAIL  standing + excluded = 2^n",
+     "FAIL  the produced set equals the surveyed set exactly   [produced 14, surveyed 10]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: the count was produced, not surveyed   [8 discarded over an envelope of 1024]",
+     "FAIL  Instance 2: count = 14 matches the committed solution set",
+     "FAIL  Instance 2: the count was produced, not surveyed   [10 discarded over an envelope of 4096]",
+     "FAIL  Instance 2: the held state does not reference the standing count 10",
+     "FAIL  Instance 2: the production order carries 14 addresses, all distinct"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  Instance 1: addresses discarded is 8, measured from the descent   [a discard is an address formed and then thrown away; the counter rises under Appendix H's `no-eager-forcing` fault]",
+     "FAIL  Instance 1: enumeration forms 2^n and discards 1009, production forms 15 and discards 8   [both sides checked against their own counters]",
+     "FAIL  Instance 2: addresses discarded is 10, measured from the descent   [a discard is an address formed and then thrown away; the counter rises under Appendix H's `no-eager-forcing` fault]",
+     "FAIL  Instance 2: addresses produced 14 equals the committed solution count",
+     "FAIL  Instance 2: enumeration forms 2^n and discards 4086, production forms 14 and discards 10   [both sides checked against their own counters]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 4.6,
+    "peak_rss_mib": 16.4,
+    "new_fail_lines": [
+     "FAIL  Instance 1: addresses formed = addresses standing   [a searching method would form 1024]",
+     "FAIL  Instance 1: discarded = 8   [emitted 15, forced 41 (charged 0), chosen 38, consultations 520]",
+     "FAIL  Instance 2: addresses formed = addresses standing   [a searching method would form 4096]",
+     "FAIL  Instance 2: discarded = 10   [emitted 14, forced 63 (charged 0), chosen 44, consultations 804]",
+     "FAIL  Instance 2: every produced address satisfies every clause   10/14"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "no-eager-forcing": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [
+     "FAIL  nothing formed and discarded: 9   [discarding is the signature of search]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [
+     "FAIL  nothing formed and discarded: 10   [discarding is the signature of search]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [
+     "FAIL  Instance 1: the count was produced, not surveyed   [9 discarded over an envelope of 1024]",
+     "FAIL  Instance 2: the count was produced, not surveyed   [10 discarded over an envelope of 4096]",
+     "FAIL  planted-2^0: 1 stand, 1 produced, 1 discarded"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [
+     "FAIL  Instance 1: addresses discarded is 9, measured from the descent   [a discard is an address formed and then thrown away; the counter rises under Appendix H's `no-eager-forcing` fault]",
+     "FAIL  Instance 1: enumeration forms 2^n and discards 1009, production forms 15 and discards 9   [both sides checked against their own counters]",
+     "FAIL  Instance 2: addresses discarded is 10, measured from the descent   [a discard is an address formed and then thrown away; the counter rises under Appendix H's `no-eager-forcing` fault]",
+     "FAIL  Instance 2: enumeration forms 2^n and discards 4086, production forms 10 and discards 10   [both sides checked against their own counters]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "TIMEOUT",
+    "exit": null,
+    "signal": "SIGKILL",
+    "wall_s": 60.0,
+    "peak_rss_mib": 16.2,
+    "new_fail_lines": [
+     "FAIL  Instance 1: addresses formed = addresses standing   [a searching method would form 1024]",
+     "FAIL  Instance 1: discarded = 9   [emitted 15, forced 0 (charged 0), chosen 128, consultations 1111]",
+     "FAIL  Instance 2: addresses formed = addresses standing   [a searching method would form 4096]",
+     "FAIL  Instance 2: discarded = 10   [emitted 10, forced 0 (charged 0), chosen 184, consultations 1516]",
+     "FAIL  nothing discarded at any solution count"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "survey-all": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.8,
+    "new_fail_lines": [
+     "FAIL  the produced set equals the surveyed set exactly   [produced 15, surveyed 1024]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.6,
+    "new_fail_lines": [
+     "FAIL  the produced set equals the surveyed set exactly   [produced 10, surveyed 4096]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [
+     "FAIL  production's bound contains no term in the standing count, while storing's grows linearly in it   [storing retains 49152 symbols at 1 standing and 49152 at 64; production holds 2 and 7]",
+     "FAIL  the excess of storing over production widens with the standing count   [49150 symbols at 1 standing, 49145 at 64]",
+     "FAIL  what storing holds is exactly the boundaries plus n per address kept   [addresses retained: [4096, 4096, 4096, 4096, 4096, 4096, 4096]]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.7,
+    "new_fail_lines": [
+     "FAIL  Instance 1: produced set == independent survey of the envelope   [survey found 1024 over all 1024 addresses]",
+     "FAIL  Instance 2: produced set == independent survey of the envelope   [survey found 4096 over all 4096 addresses]"
+    ],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "solution-flipped": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "C_solved_state": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 16.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "D_instance1": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.8,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "G_comparison": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.8,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "I_production": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   }
+  },
+  "solution-dropped": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "C_solved_state": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "F_generation": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "G_comparison": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.8,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "I_production": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 16.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   }
+  },
+  "clause-dropped": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "C_solved_state": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 16.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "D_instance1": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 16.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "G_comparison": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.7,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   },
+   "I_production": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 16.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "  the instance data has been altered"
+   }
+  },
+  "lysis-no-transpose": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.7,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [
+     "FAIL  every non-terminal state reduces to S = 0 in mu/2 steps   0/94",
+     "FAIL  step count = mu(S)/2 (Def 10.3 zeroes a pair and its transpose)   22/94"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.3,
+    "peak_rss_mib": 16.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "descent-short": {
+   "A_envelope": {
+    "cls": "CRASH",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 22.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": "IndexError: list index out of range"
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.9,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.3,
+    "peak_rss_mib": 16.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "ledger-wrong-pairs": {
+   "A_envelope": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.4,
+    "new_fail_lines": [
+     "FAIL  n = 10  pairs + unpaired = allocated at every depth",
+     "FAIL  n = 10  pairs = depth at every depth",
+     "FAIL  n = 4   pairs + unpaired = allocated at every depth",
+     "FAIL  n = 4   pairs = depth at every depth"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.9,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.1,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "descent-not-binary": {
+   "A_envelope": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [
+     "FAIL  n = 1   every stratum partitions into exactly two distinct oriented sectors",
+     "FAIL  n = 1   recursion output identical to independent construction",
+     "FAIL  n = 1   set conjugate-closed (Theorem 12.1)",
+     "FAIL  n = 1   |S_N| =      1 = 2^1",
+     "FAIL  n = 10       1 addresses formed by 11 acts   [acts per address = 11/1]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "boundary-word-short": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [
+     "FAIL  Instance 1: boundary names exactly the failing addresses   0/43   [2^(n-k) = 128 per boundary]",
+     "FAIL  Instance 2: boundary names exactly the failing addresses   0/51   [2^(n-k) = 512 per boundary]",
+     "FAIL  boundary carries exactly k fixed symbols   0/94",
+     "FAIL  k = 3: boundary written in 3 symbols",
+     "FAIL  k = 4: boundary written in 4 symbols"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "wrong-centre": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.6,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.6,
+    "new_fail_lines": [
+     "FAIL  exactly two termini per boundary   0/94",
+     "FAIL  k = 3: S = 0 agrees with the pairwise criterion on every state   2/8",
+     "FAIL  k = 3: termini number 8, as predicted (2)   [2 for k odd, 2 + C(k, k/2) for k even]",
+     "FAIL  k = 4: S = 0 agrees with the pairwise criterion on every state   8/16",
+     "FAIL  k = 4: termini number 16, as predicted (8)   [2 for k odd, 2 + C(k, k/2) for k even]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  },
+  "enum-undercharged": {
+   "A_envelope": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 49.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "B_reversal": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.7,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "C_solved_state": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.5,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "D_instance1": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 14.9,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "E_instance2": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 14.2,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "F_generation": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.1,
+    "peak_rss_mib": 15.4,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   },
+   "G_comparison": {
+    "cls": "DETECTED",
+    "exit": 1,
+    "signal": null,
+    "wall_s": 0.0,
+    "peak_rss_mib": 15.0,
+    "new_fail_lines": [
+     "FAIL  Instance 1: enumeration writes 150 >= n*2^n + retained = 10,390   [an address cannot be tested before it is formed]",
+     "FAIL  Instance 1: enumeration writes exactly n*2^n + retained   [150 vs 10,390]",
+     "FAIL  Instance 2: enumeration writes 120 >= n*2^n + retained = 49,272   [an address cannot be tested before it is formed]",
+     "FAIL  Instance 2: enumeration writes exactly n*2^n + retained   [120 vs 49,272]"
+    ],
+    "summary": null,
+    "exception": null
+   },
+   "I_production": {
+    "cls": "PASS",
+    "exit": 0,
+    "signal": null,
+    "wall_s": 0.2,
+    "peak_rss_mib": 16.3,
+    "new_fail_lines": [],
+    "summary": null,
+    "exception": null
+   }
+  }
+ },
+ "composition": {
+  "comp-barred-inverted": {
+   "cls": "OOM",
+   "exit": 1,
+   "signal": null,
+   "wall_s": 171.1,
+   "peak_rss_mib": 2306.2,
+   "new_fail_lines": [
+    "FAIL  Instance 1/arriving: every address read stands",
+    "FAIL  Instance 1/arriving: the family reads out the committed set   [1024 of 15]",
+    "FAIL  Instance 1/arriving: the radius census identity holds   [sum = 1024]",
+    "FAIL  Instance 1/closing: every address read stands",
+    "FAIL  Instance 1/closing: the family reads out the committed set   [1024 of 15]"
+   ],
+   "summary": null,
+   "exception": "MemoryError"
+  },
+  "comp-terminus-literal": {
+   "cls": "DETECTED",
+   "exit": 1,
+   "signal": null,
+   "wall_s": 175.5,
+   "peak_rss_mib": 132.4,
+   "new_fail_lines": [
+    "FAIL  Instance 1/arriving: every address read stands",
+    "FAIL  Instance 1/arriving: the family reads out the committed set   [15 of 15]",
+    "FAIL  Instance 1/closing: every address read stands",
+    "FAIL  Instance 1/closing: the family reads out the committed set   [15 of 15]",
+    "FAIL  Instance 2/arriving: every address read stands"
+   ],
+   "summary": null,
+   "exception": null
+  },
+  "comp-residual-partial": {
+   "cls": "DETECTED",
+   "exit": 1,
+   "signal": null,
+   "wall_s": 123.4,
+   "peak_rss_mib": 68.5,
+   "new_fail_lines": [
+    "FAIL  Instance 1/arriving: the family reads out the committed set   [4 of 15]",
+    "FAIL  Instance 1/arriving: the radius census identity holds   [sum = 4]",
+    "FAIL  Instance 1/closing: the family reads out the committed set   [4 of 15]",
+    "FAIL  Instance 1/closing: the radius census identity holds   [sum = 4]",
+    "FAIL  Instance 2/arriving: the family reads out the committed set   [4 of 10]"
+   ],
+   "summary": null,
+   "exception": null
+  },
+  "comp-enter-unpresented": {
+   "cls": "CRASH",
+   "exit": 1,
+   "signal": null,
+   "wall_s": 0.2,
+   "peak_rss_mib": 18.0,
+   "new_fail_lines": [],
+   "summary": null,
+   "exception": "AssertionError: a full-depth stratum was not all-barred"
+  }
+ }
+}

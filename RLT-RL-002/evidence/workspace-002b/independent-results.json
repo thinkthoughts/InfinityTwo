@@ -1,0 +1,1108 @@
+{
+  "allow_exec": true,
+  "results": {
+    "RP-3SAT-A_envelope": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "e4e79e4c28dd46f48b21348f896a983d8dc749e6435c7658f57aeb8102b717c5",
+            "digest": "ee47186c8d370ab0322c9ea842d0b9c527df472a4c02e27da78edc334955e953",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-A_envelope",
+            "requirement_sha256": "8bc24b1134a01dc5cd27e8e5a29aa5e3b4459343b57180353684c47be703aeed",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of A_envelope from the pinned archive",
+          "log": "independent/logs/RP-3SAT-A_envelope.0.command.log",
+          "log_sha256": "f19cc563e08f5406f51b993dec7c555e60402b9c47f19168404812a1f6a72d99",
+          "provenance": "executed",
+          "record_sha256": "4e8ff2bfccdaea0dadda585ccebd0943fd197a711c83702c7418da9f18b3896c",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-B_reversal": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "ac6b5961727cbeeb6e52c83ed19b5a50fa5f56a264ea7461cbc9a9a536bd82a8",
+            "digest": "6c8deb942fef1a59852c48d50ee7533147e3a33c50743f88f1c7e9590e17ce46",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-B_reversal",
+            "requirement_sha256": "5a2223382f8865e92476b6be8bbac3b1b30a54b3b8e21a9183e91559a7e1881f",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of B_reversal from the pinned archive",
+          "log": "independent/logs/RP-3SAT-B_reversal.0.command.log",
+          "log_sha256": "28831110aecd3eb7aaad40a8ac45fd9f816ee5428b2fde907aebc8f535778659",
+          "provenance": "executed",
+          "record_sha256": "665e7e4930d0dd9c42dc59150a3c96d166624f093a4619ab9fb96872055df631",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-C_solved_state": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "c2fb74c9eb80405c112250d5dd1cfb7b0205b3b867e4c5acf44db4ecb5add56b",
+            "digest": "58199e360c19176b4f0f9b01cadc42fcfe325e9559526abc8cb262ef30f137cf",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-C_solved_state",
+            "requirement_sha256": "434979c97523b9102a609a071a9c43a1e5a7b7e6871d753185bd82524625c993",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of C_solved_state from the pinned archive",
+          "log": "independent/logs/RP-3SAT-C_solved_state.0.command.log",
+          "log_sha256": "797bb91b3c86f4b0dae65ec675239eb811b71e554e2bc24194ac1b469dcbc279",
+          "provenance": "executed",
+          "record_sha256": "5a1327414390549a95dde0acb7d41b2b7f047b59b117efa66bb51a61a0f13b32",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-D_instance1": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "9ec0d0e4cefb67d272018e4ce610768df785ca5907dc40f8cbd78756a67db9d7",
+            "digest": "6dbdaee42c65068724dcb4a17f029de71ee213cae5261c3ac5f9855d65bec5a3",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-D_instance1",
+            "requirement_sha256": "cfbf206e80e693fe31b70d2776135a718aad8de503f76d0189a5498f59e1c81a",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of D_instance1 from the pinned archive",
+          "log": "independent/logs/RP-3SAT-D_instance1.0.command.log",
+          "log_sha256": "80c98cfc3b38ab001fd5cecefb84f2e00796e9922bebaa729bcecc94b14dc79a",
+          "provenance": "executed",
+          "record_sha256": "140ba31aa39cddd4882350631da0f34ca699431a1259f25bbf3be21360757e9e",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-E_instance2": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "5c1885c34dd03dc5b06676dca13c3653d874eab59cc064df3d5b40e185603eec",
+            "digest": "a9de6545dede084d8d7b3bf0eeee78f9cbac8aaf45eb181d6955f4144307f45c",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-E_instance2",
+            "requirement_sha256": "7e203290e4ecf3f50e8fc951f8268746c2c6175a3f76ef6def32d0f3b830721e",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of E_instance2 from the pinned archive",
+          "log": "independent/logs/RP-3SAT-E_instance2.0.command.log",
+          "log_sha256": "8499e206e7faad7b7f777c2d4c2c476da23d3aa73dee74014c58dffaf4d534a3",
+          "provenance": "executed",
+          "record_sha256": "c41a1e623b04aadb2668d744f8c2b250a8bf0e001f829e8186a05d249488d209",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-F_generation": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "f373f1a464d7a9b04b5016ed93feeefc577cbd4ea2f98a05a980b5cfb42fa921",
+            "digest": "f020074f66a7dffb587eb1b25ff394c055d105c0c53cf1398ba210ef42055ead",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-F_generation",
+            "requirement_sha256": "c895e56e74bbc1ed6656d7fea36f61cdb7b2f47ebd32592d097c8f38011cde7c",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of F_generation from the pinned archive",
+          "log": "independent/logs/RP-3SAT-F_generation.0.command.log",
+          "log_sha256": "e296a446d9c46f8b674a4043fc4fbc5326e913b23194cb31553cbbffb8a8405a",
+          "provenance": "executed",
+          "record_sha256": "be4c3776b962004559dc3f96f5c3e75c6a039f07c4390ef1260abd55f8bbc18e",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-G_comparison": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "48587299312f9050592f16b76867283ef84080579e1020b22106348fca22148f",
+            "digest": "cbf3f1c9881240e5c476f05261e916d399ded36933ee63d65571fb1d78da4197",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-G_comparison",
+            "requirement_sha256": "0a34ece5692ccb8d494207bf2cf9548d61e1ff9c11d56780199f369a981e3ed5",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of G_comparison from the pinned archive",
+          "log": "independent/logs/RP-3SAT-G_comparison.0.command.log",
+          "log_sha256": "a318c3ee4993b5a86d8553700ee37a8c26d6c3a516c579d1c2fd5939b6a16820",
+          "provenance": "executed",
+          "record_sha256": "5fd31e63dc64e32f2d685b9cfa9e3f61bb640c4cbc8f2bd6ae7d9e83b10001ed",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-H_mutation_audit": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "df461fb80cdb3a56ac1ae1fcecacdd09fe3e242846d0df74bf2d8aa70614f5fb",
+            "digest": "4e0a79223dc56ea91ec091ad9e169c0f2da6a9e710171dbc6fec18ace6aad1f7",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-H_mutation_audit",
+            "requirement_sha256": "ca51d699b81ea6ee1b5290d9be6ac0fbe9c7f837fb31469955b3e5a0f18a6d39",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of H_mutation_audit from the pinned archive",
+          "log": "independent/logs/RP-3SAT-H_mutation_audit.0.command.log",
+          "log_sha256": "c856e83b09f539ae0c2c712bec82678b62ce5482a10e094d070795d4eca74009",
+          "provenance": "executed",
+          "record_sha256": "4836186f436210803112b8dae064fd3c72b0e3305abe4968a4373affe4833a4a",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-I_production": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "e6091dc62b09b17ccfe171bfd835e5a93660e8f05472e5bf4f119a4062b08a6e",
+            "digest": "550cbf5dbaf0f5acb2234bfa5ce4430ecca50313690461940b18ee34ce9c7e6e",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-I_production",
+            "requirement_sha256": "f80f433ce53b8bb0086df53f7cac0901f5f517646b4f0af6f43642f7a331b8a7",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of I_production from the pinned archive",
+          "log": "independent/logs/RP-3SAT-I_production.0.command.log",
+          "log_sha256": "b4713c30c9dc02c65fa1012be0b21035585f3e9102fe5b51927716cb82f1d83b",
+          "provenance": "executed",
+          "record_sha256": "2677abe4be8e257792609a3890fd479ad1fb249ddeba175a06253e95c510ebb6",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-J_adversarial": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "6564cfe96a50cd8c4d6ba2816259a59f0faba71f76c58804929c181303ba4c60",
+            "digest": "dc577077f4c7f2584a6e67ee23f22c23d854d2f7351f852498adaf44173352ec",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-J_adversarial",
+            "requirement_sha256": "25a0006764255b2cb0dd404a6d67c8b1000ef1e04e70e7ce76d4116e239925c7",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of J_adversarial from the pinned archive",
+          "log": "independent/logs/RP-3SAT-J_adversarial.0.command.log",
+          "log_sha256": "a694519893c379de142bd7860b50567882bcd661626be4e90f0d36f8d1be4e56",
+          "provenance": "executed",
+          "record_sha256": "479fe59319c68ccd41a7d78d15695a1f93fc6d0fe8d073eb59c2eca027769dde",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-L_comparison": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "ef701f93c8438709d3b5c4cf2eb5de4f6a3573c33ab59c0e3ea35bb5c0ab5ea5",
+            "digest": "9ed0d5670c3a3a8ae6117c2db3ed99cc10404630d9cc2322d4232c66d8a84a81",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-L_comparison",
+            "requirement_sha256": "a73bee6ebb647198902b2ab009d3a2289c3738d8a23e9479d510f9690f98c421",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of L_comparison from the pinned archive",
+          "log": "independent/logs/RP-3SAT-L_comparison.0.command.log",
+          "log_sha256": "217a4667c7257b7913e90c4834cc6e89204799c016534ab4910a3301ded133ed",
+          "provenance": "executed",
+          "record_sha256": "08610d34cbb1c74a7173e1c812c043fc11dc4e54b883bbb7c7c7747afe16c97c",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-M_residence": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "55f26e55ed113bfd7e1ff78e10ae730bbe2a0b2fd9d25840453a259eb0abc938",
+            "digest": "fe02267c14e1f96621e227b059dcc31cf61c06ff377e3adfbb6a0c7c04ec4b14",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-M_residence",
+            "requirement_sha256": "cbb1edfa8b7e739cdf6a64fc34209375b0a32bef0fad5eaccd7d1f9b691e9ec8",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of M_residence from the pinned archive",
+          "log": "independent/logs/RP-3SAT-M_residence.0.command.log",
+          "log_sha256": "1a3c427d28f329cd3829be11d1cc62e83c6f59b5812677a56e24e3542200c639",
+          "provenance": "executed",
+          "record_sha256": "8bfa2addb44dd971ebe067b71bd64dbe0aa56a428d2d1e88f885e7faac0b7096",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-N_distinguish": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "0cf8318bc252c9246bfed6763fcd6fcfbbc596bdd27ab20ad7152dd3481f946f",
+            "digest": "83ca8b1eb97fb036af50cd43839f04d3d332f74ef9fee2928791347798941781",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-N_distinguish",
+            "requirement_sha256": "43063732e6a9d09d78f0c56434f0739c778a7de8573014c8e00db29f5f8e930d",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of N_distinguish from the pinned archive",
+          "log": "independent/logs/RP-3SAT-N_distinguish.0.command.log",
+          "log_sha256": "dcd0538fc5a828cc863f8f417cdd76a1f42a724439277599e7d9c09e5b4dd806",
+          "provenance": "executed",
+          "record_sha256": "50989a9c99b4ab3642aff569faf71f02f80b222862d200c68b9f26774d6bf72e",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-O_assertion": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "a9478b1ec30a8d7b1a1e9aee10b66ae48b652451f5b88dd880026a023ea872b3",
+            "digest": "d2ff32beafb46577a86698357b9d741b39b3af0949c01073a0799c3d71961577",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-O_assertion",
+            "requirement_sha256": "37d3a4cad5ef436d612751a1613274ea4fa65576d2e82c1afcd1a687fa71b68c",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of O_assertion from the pinned archive",
+          "log": "independent/logs/RP-3SAT-O_assertion.0.command.log",
+          "log_sha256": "89bb33e1ce5abda0fda1fe9d19d91951c8903ecb6fe1a6709fdd970f644a7929",
+          "provenance": "executed",
+          "record_sha256": "f8b92659679bea3f8a19d1d22291f4575721563cfd39979c09e3a376b87cc33b",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-P_scaling": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "767b45be0e17ca1274185802ad911d3d1d3ffcefd3c3420604e35db34d23c022",
+            "digest": "3f63452af9b3749707f31ee595d6762e756dc590d5b7f083feabae281ba7de75",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-P_scaling",
+            "requirement_sha256": "08953b3584dfbfa437214bf18f77fac370135c08387ebf50ceb13faf3f35a517",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of P_scaling from the pinned archive",
+          "log": "independent/logs/RP-3SAT-P_scaling.0.command.log",
+          "log_sha256": "e839a160b63642f0a803212f9ac42f53b3fe1ae3d03e44ed6d5fc26ee430196c",
+          "provenance": "executed",
+          "record_sha256": "234f348c405b83cd4dee4de8929cb09440bd001522eb6cb882bbeed13f00f379",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-Q_benchmark": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "f7c44f41aaf84883f874c6022ae31f7e133b5c1de87bc35452557826e4fc73b2",
+            "digest": "6f50d7b4b7c88192f9867d3caf178f5deb3fb28ec107aea55e9b71eaa9f6e7dd",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-Q_benchmark",
+            "requirement_sha256": "dd1c57c9e0f4d345b8d85a853addff232b9b195a50d537d4106f376ce4d46e54",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Q_benchmark from the pinned archive",
+          "log": "independent/logs/RP-3SAT-Q_benchmark.0.command.log",
+          "log_sha256": "319bb113c1437422c249df034091b696ff0a8845eec8dd5dc9e4e8e82af9f33d",
+          "provenance": "executed",
+          "record_sha256": "b1b9257bb8e2299f0b959744abeebf1f8f91bf7ceda592af99d6a7eef0d7972d",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-R_worked": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "3aa655ee5913f5b89d465ab3debf85572545ecd43588ab50baa798a745249e21",
+            "digest": "94f8716f8d77a9b54ebb3002a8733f8ca51de85e7f23dafafdd392ab1fd3f763",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-R_worked",
+            "requirement_sha256": "3602d6318936a7adc3577794ed1cbbc6907c8f999209f5fa89f94158a398bff7",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of R_worked from the pinned archive",
+          "log": "independent/logs/RP-3SAT-R_worked.0.command.log",
+          "log_sha256": "7498f2788b832bf4039ec49fee8aae33e6ba7407850aaa406b4947b76655c558",
+          "provenance": "executed",
+          "record_sha256": "bec354938a6f53777210cd76d23b8bd0667f6e90f17fb20033986224cba94ec7",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-3SAT-S_lighthouse": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "a393af5617604ce71a7251e65b7ef0e543082e4ff0d28a449d30dc61bb8d4fc0",
+            "digest": "8ed03585a15bb0c8ddcaeda1de658412ab9ef1a95ed68311838835dc79a3c5d3",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-3SAT-S_lighthouse",
+            "requirement_sha256": "a5a9fafc68ceea403b3d7295643869855b4272306f1e2336e4465dd51c9f3e45",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of S_lighthouse from the pinned archive",
+          "log": "independent/logs/RP-3SAT-S_lighthouse.0.command.log",
+          "log_sha256": "7ebb7cc6b8a49c3346ca47496354933dca773af6fcbb7525c54ef337e45bb4e5",
+          "provenance": "executed",
+          "record_sha256": "067d32ee1997182b890f6878d2d53f4f3d2145950a87780fc6c44bddff51455a",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_A": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "3e375b84747bdae620510347e8701ac3c70636932f8863912e1d83da294feda0",
+            "digest": "19e9a5083e75427e182be914b11e18f367829bbc60f56e7c906ae7a7613c0865",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_A",
+            "requirement_sha256": "5435c05fc8b351b06ca668f7e309cb789edaef704850be93276fac6de1278765",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix A from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_A.0.command.log",
+          "log_sha256": "414fcc593d3e6d8afc57c7e2deedd4a2f77ff7b2e8e96323bfcd8335ea9fed06",
+          "provenance": "executed",
+          "record_sha256": "f32f579faf583b58329f893d89ed907468e51511e366ea091c247a7215912473",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_B": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "2d705ffb8a2592e615acaaafd3f8238518924bcdf543c03b09cc5173c5be3934",
+            "digest": "3d43328469fe80e1d37bc131d9c82cedc8263778db986940fca8ac7a3509210f",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_B",
+            "requirement_sha256": "51a2c670e5878f66ab4c2be4a1ea81b9bf1aadbb5c6aad5102eb662031216230",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix B from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_B.0.command.log",
+          "log_sha256": "49d9c35acd4860177996b98cdad8931c27f04796c3200e64a8f7cc47dc8e1009",
+          "provenance": "executed",
+          "record_sha256": "d6a03ee569371b5ca1569b7ac624332181b4a6bf25c5d2906063bccc5c31ba59",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_C": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "1c32f42258f6b773ccf240cb60a9b083c65543bc50fe10249263cc67969b17db",
+            "digest": "591ed4be6f7d47a2f54681313e7426c4d239f731cc843646407000c24685b7b9",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_C",
+            "requirement_sha256": "44f60c6c067dc53547253a30ede11c3b6d92af79901052870a7f2bd8c110067f",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix C from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_C.0.command.log",
+          "log_sha256": "394814fdc6c767f2cdf3cb39278941b020636ac9d7ae73880a27253c59a90575",
+          "provenance": "executed",
+          "record_sha256": "0ab7d5826f00157f171dd83eadbec3cb610b2f3a5c9a63b2581f35ddf3c1838d",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_D": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "b484f72f551ba897b6f0974343608ee303bd33521d8080fae72a08498ede5a91",
+            "digest": "5e36dd80fe6508ec547a302fd764a6a077575bb2a4db7ce232b1f781ba844310",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_D",
+            "requirement_sha256": "348e3e1938803f3a95af7d1313b6a7da2799fbb622f44f7a7266f7f879a0fcb1",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix D from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_D.0.command.log",
+          "log_sha256": "d61d06e146745b3900b0eec7bc9b6a855f3d270d147ef4ebbf29ae3f88ca7fe2",
+          "provenance": "executed",
+          "record_sha256": "4ed3981b8d61002f5dd32c50c2da15fe0a0bf0f662e687ac1384126923702e02",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_E": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "397bb480722363c8bfa668e577fd952e24acad406bca9068113071e89484c6ae",
+            "digest": "6818563d8bc2fbae3730ca61ca44089885a3503d9332d4ef4eb7f8ef988e7734",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_E",
+            "requirement_sha256": "f82903a93001da8a0f93e157de1721f11f076a9f28ebbec33bfeefef2f434384",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix E from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_E.0.command.log",
+          "log_sha256": "56cdc47f21b3da6eebdb380832e7f29f21d64c36bebbab48bb5720704fbbafd0",
+          "provenance": "executed",
+          "record_sha256": "3fc339ffddca7390d8e05de4f688ec86596fb79f3bbb4d340aee1c6c63271dc9",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_F": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "8e79c37b0e20a3718ab892b8284b3dac7119027df08885495ce69011a4fbe87c",
+            "digest": "14029f53ed9334f8d741fe1d82b40052d571a08eebe0368e213f06e37a461a42",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_F",
+            "requirement_sha256": "e26c3f3415527729948030cd6fecd3124b2e6788d7df1093267c6869f6e4f9b3",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix F from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_F.0.command.log",
+          "log_sha256": "681054d52bff4989dd0efe55c57e10539cbd54af9675b8ac1fe6cdaf87a77870",
+          "provenance": "executed",
+          "record_sha256": "b1456c888d800dd9435303beae2b70af94fb885d9fc4e331d496f94662340594",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_G": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "ce80ef60ddb25a88be9fc7f414b66143dc2e242b80e9d3a69d24b888bfc34a8d",
+            "digest": "53a6dceb84cb358c7f4840cf7bac8e8e7bb572a3a945af8226390f505966de10",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_G",
+            "requirement_sha256": "fb53bb3cb34be0005562c9bd52c21d502660535778fb70103e2f412533c40bc0",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix G from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_G.0.command.log",
+          "log_sha256": "f9a0d99ac16ec37bef068a6b95fc7ab6dd89d82ebd0a871c31e93c200e211b3b",
+          "provenance": "executed",
+          "record_sha256": "87b5219879673d66537bf1932179885bdf6ca1d31505a34f67179599b2ca6159",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_H": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "b45d2a5896fe07561de74c0b0036f8666e639cbc6f6a1edccccb8f627508f132",
+            "digest": "4d7e307f0726a37372ec902daea7a723799af9222f34834ab3f870db97d7313c",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_H",
+            "requirement_sha256": "18d720ffbe5f2057fdf79d65bd92331b7e6d1ef52a9531d2c25d5a934450df37",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix H from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_H.0.command.log",
+          "log_sha256": "25e919f8d2292269bb8a254e0808599c986dd117195f40803fd9964561077440",
+          "provenance": "executed",
+          "record_sha256": "e8573cf3fcd20d75e0d85938e44cd3ea44d6b5c86f1824edd0f73b60533036ce",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_I": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "0cb62199c0d489df507f96c821b81f32b24082b00ccecd45a2313a05f9fa601d",
+            "digest": "e3d0384c83c1e6c6de4d651797a8d8594dc78bb52b0196818b191dba58c36891",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_I",
+            "requirement_sha256": "fe39c4d4b87b6f0ea5a3ca455a975c71a4c8b0c1b924072244c940cc947f100f",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix I from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_I.0.command.log",
+          "log_sha256": "f27e1ccca6b90aa2e35ee547b043a99a1d7b0d611c8c1277e7c15eec968d9d97",
+          "provenance": "executed",
+          "record_sha256": "1c2ef24e7deef1a45fc6bd9030a28a9965e438134779b2d3df21662478ca7d82",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_J": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "a896d5623b54e55ded64f41e5a2d1de515a0eb5d39ca24a2c53fa1be96fcadbc",
+            "digest": "5cc61051b45c8113caf31ca7003736ba6d507b61102818571abeca27e2d78d9b",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_J",
+            "requirement_sha256": "91cf03e272951f9cc612b61f46047589a00b0947ba5f378243eed78ff99ca360",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix J from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_J.0.command.log",
+          "log_sha256": "2fe79e8d2decec545207ba940cd96c83ad385d5cb96d8a8f43612d69c5cd83be",
+          "provenance": "executed",
+          "record_sha256": "53cb87a12b76cd4b9b3959a1f33323cc969a8b276ef97743d23e2d1c65c79571",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_K": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "fbf25bc65f2dd9cfa2578714b3b8781e853a00faf5556c392f4ac30d940a8f93",
+            "digest": "20960a3ea4f85eb7802d96ce67a71a517b90dd2dd90ea93aef8e49f1386621e6",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_K",
+            "requirement_sha256": "8134780d8abacf8eb973e7eec0d04c3dbd49d12d474de5183a879ec69bc0b2a0",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 1 (expected 0)",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix K from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_K.0.command.log",
+          "log_sha256": "d400074ae6be626c884c35ac4b223206ee367c1127cc289da60279d3aebbdc4b",
+          "provenance": "executed",
+          "record_sha256": "52a574af83323bb62ec1a2b12f8b3f0286da240c62f07f3279d3787b12b352fd",
+          "status": "FAIL"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_L": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "5de8b175bd1d923bb978c605f6e0f87312d736a80dfbad2cbd687389ad448b40",
+            "digest": "a998e578642f76939559494e9cd994d29b2e42fb131fe3b5ca14fc6b7edc244f",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_L",
+            "requirement_sha256": "874acdf3a373f759ea714799b30ec44482198a0565e6719c545eeddd1dc87e05",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix L from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_L.0.command.log",
+          "log_sha256": "7df288a97259afc2a46b471fdc05cd7f9e9fbf2816b6322c97f40192fe3ead68",
+          "provenance": "executed",
+          "record_sha256": "f7db9e3df271516e26e4e40b302b3dcf4113deff524c68fe889ad4bd374ca3ca",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_M": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "4f919ca53bc6bc9c7f9fd90cdab5061f28d891903f32c33546d2b92266dfc7f6",
+            "digest": "15591f37434abc375c01144fe3326f3cb981d872926f9d439a8f7e6f65b7ecc9",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_M",
+            "requirement_sha256": "92011670994e089188e64c4cf0184b61c8cd4ac3010843dd709774315aacc09b",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix M from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_M.0.command.log",
+          "log_sha256": "0c4f3281ec726f2f6abbaed050720de3fe1118ffd9e75f6bedfe52d9a5b56354",
+          "provenance": "executed",
+          "record_sha256": "0b2a875d827d29deae9abc10264e456bde6aff7a0ad09f561ba807f3ccd9d5cf",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_N": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "da4102d25e173605de9257557a224b1bd1276af8c40a60a38a024b5c7e2ae803",
+            "digest": "87ecf7960dffa4d8a12c61feb6ce92056298dc0e979da85593d1bb25322faa71",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PRIMITIVE-Appendix_N",
+            "requirement_sha256": "bcb57306af9a5c062d6abd6288e7b2b3d609b104a1fd6bad156057ff96f7c30c",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 1 (expected 0)",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of Appendix N from the pinned archive",
+          "log": "independent/logs/RP-PRIMITIVE-Appendix_N.0.command.log",
+          "log_sha256": "f761c727272bb0f95d0b1c57053b4ebf0b7a3d7b0a13a713de27567984bb94cd",
+          "provenance": "executed",
+          "record_sha256": "d6eacf78046eef60c3f7ce0e5de0d181cb1406e52b271700a714e57539555604",
+          "status": "FAIL"
+        }
+      ]
+    },
+    "RP-PRIMITIVE-Appendix_O-input": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "3fd26bcac2a1ce8ab4f53166d8e5d96bc8aec78ba62fd03ceafd98e3d7a5b59c",
+            "digest": "cbb896c10c1f5b0e782905ac229eebd304e2dee0e8f65f3a1cdbea607c9cc3a4",
+            "engine": "sha256",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {
+              "inputs/D-2/draft.pdf": null
+            },
+            "kind": "integrity",
+            "requirement": "RP-PRIMITIVE-Appendix_O-input",
+            "requirement_sha256": "133473f93748c08a599a33e46078c385cfbb7c57d8ebd760383fbed7e1f7bb8b",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "inputs/D-2/draft.pdf not found",
+          "engine": "sha256",
+          "index": 0,
+          "kind": "integrity",
+          "label": "placeholder digest: draft D-2 is not attached; the digest is registered when it is",
+          "provenance": "executed",
+          "record_sha256": "ebc885ed37eca1002833aef0ec0d26e5dc0e9726a800075877ac7fcfbedeaf26",
+          "status": "BLOCKED"
+        }
+      ]
+    },
+    "RP-PVNP-A_precedence": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "7b7044ee39bd6ad15695bff88c88c8507eba3c1d0f1747b6c81e29f76e1c683b",
+            "digest": "f0497e219a40c1b5e5420642c0ea10c0f9be9c3e367ee66b868eac40b2a3e9bd",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PVNP-A_precedence",
+            "requirement_sha256": "fc10b0450c92218f4cac5a89afd2eff5397146b4a363257d5905ddd3a8ebc1e6",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of A_precedence from the pinned archive",
+          "log": "independent/logs/RP-PVNP-A_precedence.0.command.log",
+          "log_sha256": "406614cddb2c4fb7024df7e7258748e0f3d02db2de9da3c6eb9ea24ef4feb65a",
+          "provenance": "executed",
+          "record_sha256": "4b470158f7811edbb67af92777fe79d6ad0f752b0ea43f5fb2f7aaa974f7376b",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PVNP-B_address": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "edc0ac60141ee1c8b0a6073417731123ae45c8f0e6f71dbfa8e7ad28b6d51a66",
+            "digest": "7b3fe5839d0c6896071e20e776a81ca5332a53b06ca9aa83f21de20de4132593",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PVNP-B_address",
+            "requirement_sha256": "df81f650dfe1762f64f0b4d8190e47adfe15bfdeb06d6ee215b716fe257b35a3",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of B_address from the pinned archive",
+          "log": "independent/logs/RP-PVNP-B_address.0.command.log",
+          "log_sha256": "f5308f0b6f428ac9f7c2d75ff2293867996ef31a62bb06c2fdcf96aa8eb05422",
+          "provenance": "executed",
+          "record_sha256": "1365fb4bf751d869eb1b77f931e223fdc23fc1c40047ef4471a9d2c37c9f28bc",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PVNP-C_reading": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "cc68f59ec0fa5c5699f0cce7e650ffd27f337ed1119cdcca559206d7cb169d07",
+            "digest": "4ea71c67f030486f6389a6e8bac39e33b46b75a1c42b1b831973d47fb6923ae3",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PVNP-C_reading",
+            "requirement_sha256": "ff06b2077c07cedeaabe73a1a081f06ea14faa799df043ba170762ca57e1ebf4",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of C_reading from the pinned archive",
+          "log": "independent/logs/RP-PVNP-C_reading.0.command.log",
+          "log_sha256": "7ba373991f08c3295d83bbee9cbc0b652fb94afc3b155b2fc678a298eb4e22e2",
+          "provenance": "executed",
+          "record_sha256": "91d5a15b2efd8d46e344b88ff2e0fc9f8d9b4a245d933e329b9ab51b718cdac1",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PVNP-D_boundary": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "c265b2f0bf24b2d9c194e1ca817733e2fab528707c2696aac30d7cd414ccafa1",
+            "digest": "6ce2fb77f239e9fc573fc78b04fa76e009a88cf2bac3e18dd2d09b4cc09e0dfd",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PVNP-D_boundary",
+            "requirement_sha256": "ae5589558fb47c753d24c4e61c632b09663600c11fceb72895456305d91e47e3",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of D_boundary from the pinned archive",
+          "log": "independent/logs/RP-PVNP-D_boundary.0.command.log",
+          "log_sha256": "d79458f58afd605ebf3bf5311d4224dfb2775536aa3853fc504e216530282d9a",
+          "provenance": "executed",
+          "record_sha256": "fa1023e4d6b0108c4c27c26471ef61889ee6f9cb0ddfff5031300446623eb102",
+          "status": "PASS"
+        }
+      ]
+    },
+    "RP-PVNP-E_surplus": {
+      "runs": [
+        {
+          "binding": {
+            "assets_sha256": "117028214fabb7b56134ed7dbcad417adc52f81ac0a1d0d61b58621d0bcca2fa",
+            "check_sha256": "9a775f1288d5c9a152ec50f718cfbf1a5311440fdec354ba1127662744ac92c4",
+            "digest": "5a9c5eb6ed68de3766eaeb72e262e4a3484cd9eef7b5c5bc82d3ef9af1b55fe0",
+            "engine": "command",
+            "engine_version": "1",
+            "environment": {},
+            "inputs": {},
+            "kind": "semantic",
+            "requirement": "RP-PVNP-E_surplus",
+            "requirement_sha256": "e984809aa933133de60c9efb83716ba6897eda8b08ae217d365d28cd6e748767",
+            "rlt_rv_version": "0.4.0"
+          },
+          "detail": "exit 0; stdout matched /^RESULT (IDENTICAL|EQUIVALENT)/",
+          "engine": "command",
+          "index": 0,
+          "kind": "semantic",
+          "label": "replay of E_surplus from the pinned archive",
+          "log": "independent/logs/RP-PVNP-E_surplus.0.command.log",
+          "log_sha256": "0dc37d7a0484c7ec134d338a1066ac564d6be2c06f568051466849783b607105",
+          "provenance": "executed",
+          "record_sha256": "7b1f6a996eebc8d4414b5769568c8d07b43da11dfcbc0308066baeb7d815a541",
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "schema": "rlt-rv/independent/v2"
+}
