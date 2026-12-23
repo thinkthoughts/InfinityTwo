@@ -8,11 +8,13 @@ P3=348d7a258546cbcd83fa00bd0e8013d37cedd1d5; PV=1c6810de094eb55497c94e315417175d
 cmp2() { python3 -I "$A/compare2.py" "$@" || ok=1; }
 need() { for v in "$@"; do eval "x=\${$v:-}"; [ -n "$x" ] || { echo "RESULT BLOCKED $v unset"; exit 0; }; done; }
 fin() { [ $ok -eq 0 ] && echo "RESULT SAME" || echo "RESULT DIFFERENT"; exit 0; }
-rltclone() {  # a scratch RLT at 6514e29 for this stage
-  need RL_RLT_SRC RL_RLT_EXE; rm -rf "$W/rlt"; git clone -q "$RL_RLT_SRC" "$W/rlt" && git -C "$W/rlt" -c advice.detachedHead=false checkout -q 6514e29a59e2805b7feded176763318afe05b1d5 || { echo "RESULT BLOCKED rlt clone"; exit 0; }; }
-leanproj() {  # the 001A Lean project with Mathlib, shared by the Lean stages
+rltclone() {  # a scratch RLT at 6514e29 for this stage, with the generated certificates its library cites, as in 001BD's acceptance
+  need RL_RLT_SRC RL_RLT_EXE; rm -rf "$W/rlt"; git clone -q "$RL_RLT_SRC" "$W/rlt" && git -C "$W/rlt" -c advice.detachedHead=false checkout -q 6514e29a59e2805b7feded176763318afe05b1d5 || { echo "RESULT BLOCKED rlt clone"; exit 0; }
+  (cd "$W/rlt" && for g in rlt006 rlt007s1 rlt007s2a rlt007s3 rlt007s4; do python3 -I scripts/gen-$g.py "$RL_RLT_EXE" > /dev/null || exit 1; done) || { echo "RESULT BLOCKED rlt generators"; exit 0; }
+  [ -z "$(git -C "$W/rlt" status --porcelain --untracked-files=no)" ] || { echo "RESULT BLOCKED the generators changed tracked files"; exit 0; }; }
+leanproj() {  # the 001A Lean project with Mathlib's packages linked in; this project's own libraries are built fresh in OUT
   need RL_LEAN_BIN RL_HEAT_LAKE; L="$OUT/lean"
-  if [ ! -d "$L" ]; then cp -r "$R/RLT-RL-001A/lean" "$L" && ln -s "$RL_HEAT_LAKE" "$L/heat/.lake"
+  if [ ! -d "$L" ]; then cp -r "$R/RLT-RL-001A/lean" "$L" && mkdir -p "$L/heat/.lake" && ln -s "$RL_HEAT_LAKE/packages" "$L/heat/.lake/packages"
     cp "$E/lean/FinSat.lean" "$E/lean/FinSatControl.lean" "$F/lean/Compose.lean" "$L/heat/"
     printf '\n[[lean_lib]]\nname = "FinSat"\n\n[[lean_lib]]\nname = "Compose"\n' >> "$L/heat/lakefile.toml"; fi; }
 archives() {  # pinned clones of the three archives and the primitive's Python
@@ -27,7 +29,7 @@ replay() {  # export NAME LIBRARY DECLS... then replay with the three engines an
   python3 "$E/tools/lean_replay.py" "$RL_RLT_RV" "$1" "$RLT_SDK_OXILEAN_VERIFY" "$RLT_SDK_NANODA_PINNED" "$RLT_SDK_NANODA_PATCHED" "$2" "$3" "$4" > "$W/replay.log" 2>&1; }
 case "$N" in
 seal)
-  for d in RLT-RL-001E RLT-RL-002; do (cd "$R/$d" && sha256sum -c --quiet SHA256SUMS) > "$W/$d.sums.txt" 2>&1 && echo "$d sums ok" || { echo "$d sums FAILED"; ok=1; }; done
+  for d in RLT-RL-001E RLT-RL-002 RLT-RL-ACCEPT-002; do (cd "$R/$d" && sha256sum -c --quiet SHA256SUMS) > "$W/$d.sums.txt" 2>&1 && echo "$d sums ok" || { echo "$d sums FAILED"; ok=1; }; done
   git -C "$R" merge-base --is-ancestor e6cea62a198a6f485364864ce99bd822a8c86321 HEAD || { echo "not based on e6cea62"; ok=1; }
   git -C "$R" diff --quiet e6cea62a198a6f485364864ce99bd822a8c86321 HEAD -- . ':!RLT-RL-001E' ':!RLT-RL-002' ':!RLT-RL-ACCEPT-002' && echo "001A-D2 unchanged" || { echo "earlier stages CHANGED"; ok=1; }
   python3 -I "$R/RLT-RL-001BD-ACCEPTANCE/tools/quotation.py" "$R" e6cea62a198a6f485364864ce99bd822a8c86321 || ok=1
