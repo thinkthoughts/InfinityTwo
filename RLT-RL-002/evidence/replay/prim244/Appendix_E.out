@@ -1,0 +1,25 @@
+==============================================================================
+APPENDIX E — SPECTRAL SUBSTRATE AND COMBINATORIAL CONSTANTS : PROTOCOL SUITE
+==============================================================================
+  [E.1] PASS  Kernel dimension is one (connected constitution)
+  [E.1] PASS  Parity split even = P+1, odd = P, total 2P+1
+  [E.1] PASS  First moment 2E = 10N+6 for N=5..8 [56, 66, 76, 86]
+  [E.1] PASS  Second moment matches census [310, 370, 430, 490] vs [310,370,430,490]
+  [E.2] PASS  Derangement one-step recurrence A_k = k·A_{k-1}+(-1)^k (k≤59)
+  [E.2] PASS  Alternating count identity A_k = Σ(-1)^j k!/j! (k=0..8)
+  [E.2] PASS  Factorial-gap law |cross| = k! for k=3..19 (bracket gap exact)
+  [E.2] PASS  Bracket differences strictly alternate in sign
+  [E.2] PASS  Same-side brackets strictly monotone (two-sided enclosure)
+  [E.3] PASS  No ratio squares to two (search q≤3000)
+  [E.3] PASS  Pell defect d²−2s² = ±1, alternating (k≤21)
+  [E.3] PASS  Bracket gap has unit numerator |d_k s_{k+1} − d_{k+1} s_k| = 1
+  [E.3] PASS  Every pair-step term is reduced (gcd = 1)
+  [E.3] PASS  Pair-step terms match (1,1),(3,2),(7,5),(17,12),(41,29)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix E): 14/14 structural checks passed.
+Key quantitative confirmations against the proof's own assertions:
+  • Kernel dimension one; parity split even P+1 / odd P; total 2P+1 (Thm 39.1–39.2).
+  • First moment 2E = 10N+6 (56,66,76,86); second moments 310,370,430,490 (Thm 39.3).
+  • Derangement recurrences and alternating identity exact; factorial-gap brackets (Thm 41.2–41.4).
+  • No ratio squares to two; Pell defect ±1 alternating; unit-numerator gaps; reduced (Thm 42.1–42.2).
+==============================================================================

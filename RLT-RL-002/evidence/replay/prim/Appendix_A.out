@@ -1,0 +1,22 @@
+==============================================================================
+APPENDIX A — FOUNDATIONS AND LOGIC : PROTOCOL SUITE
+==============================================================================
+  [A.1] PASS  Unmediated x=¬x collapses to nullity (no baseline reachable)
+  [A.1] PASS  Mediation by ⊗ yields a bounded representative
+  [A.2] PASS  Constituent count equals 2N+1 for N in {1,2,3,4,5,8}
+  [A.2] PASS  Descent halts autonomously when capacity is exhausted
+  [A.3] PASS  Partition is exhaustive (|C_rep|+|C_non| = |C|)
+  [A.3] PASS  Partition is disjoint (C_rep ∩ C_non = ∅)
+  [A.3] PASS  Occupancy matches structural expectation (2 and 2)
+  [A.4] PASS  2 + 3 renders to 5 by traversal
+  [A.4] PASS  2 * 3 renders to 6 by traversal
+  [A.4] PASS  4 * 2 exceeds genesis capacity and halts natively
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix A): 10/10 structural checks passed.
+Key quantitative confirmations against the proof's own assertions:
+  • Constituent count of the solved state = 2N+1 (Corollary 5.11), not 2^(N+2)-1.
+  • Unmediated x=¬x admits no baseline representative (Axiom 2.1) by cycle detection,
+    independent of any host recursion limit.
+  • Representability bipartition C = C_rep ⊔ C_non is exhaustive and disjoint (Thm 9.1).
+  • Bounded arithmetic: 2+3=5, 2*3=6 by traversal; 4*2 halts at capacity (Thm 10.2).
+==============================================================================

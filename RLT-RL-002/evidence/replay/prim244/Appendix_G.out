@@ -1,0 +1,27 @@
+==============================================================================
+APPENDIX G — RENDERED SPECTRUM AND PAIR-SYMMETRIC DYNAMICS : PROTOCOL SUITE
+==============================================================================
+  [G.1] PASS  Gauge sector diagonal: 2s+2 (term), 4s+2 (interior), 3s+2 (penult.)
+  [G.1] PASS  Metric sector = s × undressed tridiagonal (every entry)
+  [G.1] PASS  Closure coupling is exactly −√2·s at the one-against-pair boundary
+  [G.1] PASS  Dressed dispersion λ = s(4 − 4a) on the direction family
+  [G.1] PASS  Cross-sector blocks vanish identically (double-containment cancellation)
+  [G.2] PASS  Pairing:containment = 1:s equals φ at s=ρ
+  [G.2] PASS  Interior gauge mode 4ρ+2 = 2√5 exactly
+  [G.2] PASS  Metric bandwidth 8ρ = 4√5 − 4 exactly
+  [G.2] PASS  Forced sector ratios are O(1) (no small coupling): gauge:bandwidth ≈ 0.9045
+  [G.3] PASS  Temporal chord² = 2 − 2a_ω = τ²λ exactly
+  [G.3] PASS  Oscillation band condition τ²λ ≤ 4
+  [G.3] PASS  Metric branch: substrate speed = √(2s) per stage
+  [G.3] PASS  Substrate speed at ρ = √(√5−1) ≈ 1.1118
+  [G.3] PASS  Mass gap: least gauge turning 2s+2 = √5+1 at ρ (strictly positive)
+  [G.4] PASS  Leapfrog invariant conserved to 14 digits over 2000 stages (rel dev 5.18e-30)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix G): 15/15 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Dressed anatomy exact in s: gauge diag 2s+2,4s+2,3s+2; metric = s×tridiagonal;
+    closure coupling −√2 s; dispersion λ = s(4−4a) (Thm 46.1).
+  • Dimensionless ratios O(1): pairing:containment = φ; gauge 2√5; bandwidth 8ρ (Thm 46.2–46.3).
+  • Branches: a_ω = 1−τ²λ/2; substrate speed √(2s); mass gap √5+1 at ρ (Thm 47.1–47.2).
+  • Leapfrog invariant conserved to 14 digits over 2000 stages (Thm 47.3).
+==============================================================================

@@ -1,0 +1,172 @@
+{
+ "format": "rlt-rl-002/replay/1",
+ "archive": "primitive",
+ "pin": "cded662d138f7c1e62d37df9da932cbfbdb7a03a",
+ "archive_tar_sha256": "24866336a04146401864644bd797d421afb8ae867f7dc5b7450c665a0faebcdb",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "env": {
+  "PATH": "/usr/bin:/bin:/usr/local/bin",
+  "LC_ALL": "C.UTF-8",
+  "LANG": "C.UTF-8",
+  "TZ": "UTC",
+  "PYTHONHASHSEED": "0",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "HOME": "/tmp"
+ },
+ "upstream_unchanged": true,
+ "programs": {
+  "Appendix A": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "462df5948ea5cb74322249eabc4738b54ae4f9df5bc435c094421cecf1c1ad7a",
+   "expected_sha256": "462df5948ea5cb74322249eabc4738b54ae4f9df5bc435c094421cecf1c1ad7a",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix B": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "e2afc09119dcfec5b8c5763b1ac5ea737c459f5479869ae502ef24f886f2e3fe",
+   "expected_sha256": "e2afc09119dcfec5b8c5763b1ac5ea737c459f5479869ae502ef24f886f2e3fe",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix C": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.1,
+   "out_sha256": "90bf19bb6459bc7bcbd46ce42336c694687d6a2a503c612cb89d71f75983714c",
+   "expected_sha256": "90bf19bb6459bc7bcbd46ce42336c694687d6a2a503c612cb89d71f75983714c",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix D": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "7913d945e35d4c6389c7cbffc6a0e031f1d5d17d06e7f10c7b0047437853bbc9",
+   "expected_sha256": "7913d945e35d4c6389c7cbffc6a0e031f1d5d17d06e7f10c7b0047437853bbc9",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix E": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.4,
+   "out_sha256": "dd0e011dff17045c4dcbc0c96ec3c3e5c4ef97541a7bbc7fde6b32bd3acc4494",
+   "expected_sha256": "dd0e011dff17045c4dcbc0c96ec3c3e5c4ef97541a7bbc7fde6b32bd3acc4494",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix F": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 1.7,
+   "out_sha256": "1887de3518830b86c960ab6a7739f14956f5fa2db68672313f9cec07e2cd8fb2",
+   "expected_sha256": "1887de3518830b86c960ab6a7739f14956f5fa2db68672313f9cec07e2cd8fb2",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix G": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.8,
+   "out_sha256": "6444b67d71e88ff3e2f2d664f3b131403deb8fa2c77856a9fed51f7f3db78325",
+   "expected_sha256": "6444b67d71e88ff3e2f2d664f3b131403deb8fa2c77856a9fed51f7f3db78325",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix H": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 2.2,
+   "out_sha256": "6ee2f37db6b4b0a3731668d5ccea79cbee653584c74420ca0a50a659ee62d997",
+   "expected_sha256": "6ee2f37db6b4b0a3731668d5ccea79cbee653584c74420ca0a50a659ee62d997",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix I": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.4,
+   "out_sha256": "c972f7d7d4ccd56ea615e69ba1d083956a4ebaea2c15b6a690f3df3fe433b751",
+   "expected_sha256": "c972f7d7d4ccd56ea615e69ba1d083956a4ebaea2c15b6a690f3df3fe433b751",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix J": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.4,
+   "out_sha256": "3bf2708352b374a55e1fdcb4695c58736a0e467609e9ab8dc082063365d11fd4",
+   "expected_sha256": "3bf2708352b374a55e1fdcb4695c58736a0e467609e9ab8dc082063365d11fd4",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix K": {
+   "verdict": "DIFFERENT",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.9,
+   "out_sha256": "c910d49faf359e690d53b2bd773b16577532d058af6f63b70a9e4bc5b1933dc3",
+   "expected_sha256": "bed74077e9a695f6a09c60f2ca945a23433e997d7ed56fe3d8032fbaab185f70",
+   "first_difference": {
+    "line": 18,
+    "published": "  [K.4] PASS  Exchange walk closes: density obeys exact diffusion (resid 1.3e-15)",
+    "replay": "  [K.4] PASS  Exchange walk closes: density obeys exact diffusion (resid 1.2e-15)",
+    "published_lines": 29,
+    "replay_lines": 29
+   },
+   "stderr_tail": ""
+  },
+  "Appendix L": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.7,
+   "out_sha256": "1c60f0970889976e9376df6db4faa94499af370c36c90c06714e393c422b14b9",
+   "expected_sha256": "1c60f0970889976e9376df6db4faa94499af370c36c90c06714e393c422b14b9",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix M": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.5,
+   "out_sha256": "f2e5b5fa69aa6e4e51056f3a0eb98563c02b05a8752b022e6097ececadcc6315",
+   "expected_sha256": "f2e5b5fa69aa6e4e51056f3a0eb98563c02b05a8752b022e6097ececadcc6315",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Appendix N": {
+   "verdict": "DIFFERENT",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 1.0,
+   "out_sha256": "c97ee839c99bfa482c2f5e3cabe185d6a519cb77436ad233629cfd434cd80e61",
+   "expected_sha256": "6074303a9e72e7221a7331b56d134a5fc56b73794cf80ef9efddb0fe5583411b",
+   "first_difference": {
+    "line": 13,
+    "published": "  [N.3] PASS  Closed affine law residual at numerical precision (8e-16)",
+    "replay": "  [N.3] FAIL  Closed affine law residual at numerical precision (3e-03)",
+    "published_lines": 26,
+    "replay_lines": 26
+   },
+   "stderr_tail": ""
+  }
+ }
+}

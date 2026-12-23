@@ -1,0 +1,29 @@
+==============================================================================
+APPENDIX K — THE STATISTICAL SUBSTRATE AND TRANSPORT : PROTOCOL SUITE
+==============================================================================
+  [K.1] PASS  Filling law r(M)=(B−M):(M+1) strictly decreasing
+  [K.1] PASS  Census ratio equals unity at the balanced middle (B=11, M=5)
+  [K.1] PASS  Terminal ratio is 1:B (last quantum vs B vacancy-ways)
+  [K.1] PASS  Past saturation the ratio is zero (cold core)
+  [K.1] PASS  Zeroth law: joint census maximal at ratio (fraction) equalization
+  [K.1] PASS  Temperature 1/T=log r(M): positive below, negative above balance
+  [K.2] PASS  Detailed balance: forward+reversed returns to initial data (<1e-13)
+  [K.2] PASS  Time-reversal is the pair conjugation (velocity flip)
+  [K.3] PASS  Transport walk connected iff 2 ≤ M ≤ S−2
+  [K.3] PASS  Frozen strata: M=1 and M=S−1 admit no beat move (isolated)
+  [K.3] PASS  Uniform weighting is the unique stationary one (kernel dim 1)
+  [K.3] PASS  Thermal envelope hypergeometric: P(pair)=C(S−2,M−2)/C(S,M)=1/7
+  [K.3] PASS  Line census weights 50:25:25:5 (sum 105) reproduced by counts
+  [K.4] PASS  Exclusion cancellation r[n_i(1-n_j)-n_j(1-n_i)] = r(n_i-n_j)
+  [K.4] PASS  Exchange walk closes: density obeys exact diffusion (resid 1.2e-15)
+  [K.4] PASS  Raw beat walk does NOT close: best-linear residual ~0.28 (mean 0.26)
+  [K.4] PASS  Exchange closes while beat does not: pair transport carries correlation content
+  [K.4] PASS  Substrate viscosity runs as 2 rho^2 / M (inherits the running law)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix K): 18/18 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Filling law r(M)=(B−M):(M+1); zeroth law = ratio equalization; cold core (Thm 55.1–55.3).
+  • Detailed balance: forward+reversed returns to initial data < 1e-13 (Thm 55.4).
+  • Distribution theorem: connected iff 2≤M≤S−2; kernel dim 1; envelope 50:25:25:5 (Thm 62.2–62.5).
+  • Exchange walk closes (exact diffusion); RAW BEAT walk does NOT (residual ≈0.28); ν~2ρ²/M (Thm 63.1–63.3).
+==============================================================================

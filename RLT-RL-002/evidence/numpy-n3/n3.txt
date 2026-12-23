@@ -1,0 +1,5 @@
+numpy 2.5.5: archive's pinv residual 2.06e-03; explicit SVD pseudo-inverse 1.40e-15; rank 21; smallest nonzero singular value 1.73; largest zero-class singular value 2.6e-14
+exact: rank [D;P] = 21, rank [[D;P]; [D;P]G] = 21  (equal ranks = exact closure)
+numpy 2.4.4: archive's pinv residual 7.01e-16; explicit SVD pseudo-inverse 6.83e-16; rank 21; smallest nonzero singular value 1.73; largest zero-class singular value 5.2e-15
+numpy 2.1.3: archive's pinv residual 7.01e-16; explicit SVD pseudo-inverse 6.83e-16; rank 21; smallest nonzero singular value 1.73; largest zero-class singular value 5.2e-15
+numpy 2.3.5: archive's pinv residual 7.01e-16; explicit SVD pseudo-inverse 6.83e-16; rank 21; smallest nonzero singular value 1.73; largest zero-class singular value 5.2e-15

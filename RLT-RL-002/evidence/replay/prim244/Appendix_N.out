@@ -1,0 +1,26 @@
+==============================================================================
+APPENDIX N — THE FLUID SUBSTRATE AND EXACT CLOSURE : PROTOCOL SUITE
+==============================================================================
+  [N.1] PASS  Continuity: every beat conserves total occupancy (mass ledger)
+  [N.1] PASS  Density bounded by construction: occupancy per site ≤ 1
+  [N.1] PASS  Momentum in flux form: operator force = current divergence (symbolic)
+  [N.2] PASS  Bound (i) density: occupancy per pair-site ≤ 1 (exclusion count)
+  [N.2] PASS  Bound (ii) transport speed: group velocity sup = √(2s) ≈ 1.1118
+  [N.2] PASS  Bound (iii) vorticity: per-triangle holonomy ≤ half-turn (compact direction)
+  [N.2] PASS  All three bounds constitutional: hold before dynamics, cannot be breached
+  [N.3] PASS  Densities + pair correlations close exactly (invariant span)
+  [N.3] PASS  Order-two sector strictly exceeds order one: pairs add real content
+  [N.3] PASS  Closed affine law residual at numerical precision (1e-15)
+  [N.4] PASS  Full spectrum matches rate_j across 13 strata (1072 eigenvalues)
+  [N.4] PASS  Four holdout strata (9,4),(10,5),(8,2),(7,4) match without exception
+  [N.4] PASS  Density rate r_d = S(M−1)(S−M−1)/2 (matches rate_1)
+  [N.4] PASS  Pair rate r_p = (S−1)(2M(S−M)−3S+4)/2 (matches rate_2)
+  [N.4] PASS  Equilibrium correlations hypergeometric: density M/S, pair M(M−1)/(S(S−1))
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix N): 15/15 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Continuity + momentum flux form; density bounded by construction (Thm 61.1–61.2).
+  • Three a priori bounds: density ≤ 1, group velocity sup √(2s), vorticity ≤ half-turn (Thm 61.3).
+  • Exact second-order closure: densities+pairs close (~1e-14); density alone does not (Thm 64.1).
+  • Exact spectrum rate_j across 13 strata incl 4 holdouts; r_d, r_p closed forms (Thm 64.3).
+==============================================================================

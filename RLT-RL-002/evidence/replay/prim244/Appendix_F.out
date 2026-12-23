@@ -1,0 +1,26 @@
+==============================================================================
+APPENDIX F — RENDERING, ISOTROPY, AND THE CLOSURE MEASURE : PROTOCOL SUITE
+==============================================================================
+  [F.1] PASS  Sum of closing enclosures is a closing enclosure (width→0)
+  [F.1] PASS  Positive product of closing enclosures is a closing enclosure
+  [F.1] PASS  On constant enclosures the arithmetic restricts to ratios
+  [F.2] PASS  Interior unit displacement is a midpoint of two locus points (not extreme)
+  [F.2] PASS  Pure-direction displacement has no midpoint on the nonnegative locus (extreme)
+  [F.2] PASS  Four extreme points ⇒ linear symmetry group order at most eight
+  [F.3] PASS  T_{a,b} preserves s²+p² exactly (symbolic)
+  [F.3] PASS  Group law preserves the unit constraint (norm multiplicative)
+  [F.3] PASS  Group law is associative (symbolic)
+  [F.3] PASS  Family is transitive: T_{a,b}(1,0) = (a,b)
+  [F.3] PASS  Quarter-turn (0,1) has order four: (0,1)²=(−1,0), (0,1)⁴=(1,0)
+  [F.4] PASS  Chord-square sequence matches 2, 0.5858, 0.1522, 0.0384
+  [F.4] PASS  Quarter-lengths q_n strictly increase (inscribed growth)
+  [F.4] PASS  q_n converges to π/2 to 15 digits (q_39 − π/2 < 1e-15)
+  [F.4] PASS  Closure measure Θ = 4 quarters = 2π to 15 digits
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix F): 15/15 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Enclosure arithmetic closes under sum and positive product; restricts to ratios (Thm 43.1).
+  • Additive rule anisotropic: four extreme points, ≤ 8 symmetries (Thm 43.2).
+  • Quadratic rule isotropic: T preserves s²+p²; group law associative, transitive (Thm 43.3).
+  • Chord recursion seeded by √2; q_n → π/2 to 15 digits; Θ = 2π (Thm 44.3–44.5).
+==============================================================================

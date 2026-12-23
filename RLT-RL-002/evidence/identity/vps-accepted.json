@@ -1,0 +1,30 @@
+{
+ "archive_sha256": "2ee3949d00f14f65e38654d124bcb68e76c99b6da834b420fc3bc1c78a656a55",
+ "manifest_sha256": "4080e2b804ed99fcf59cc392f9acc2155d8ad2329cb103781e17b8fb99bfb13a",
+ "identities": {
+  "nanoda": {
+   "executable_sha256": "ddd38910c8291cd495b416665e4abfb320fe56761473ebe3c8309250be1ecd1c",
+   "harness_sha256": "9f24b29f8e3ca22fc3ef57d029559f211f5670b30c8e6ffe387299a22dbc66b9",
+   "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+   "nanoda_tree": "cf94c44954e71bc4085c49337491d23f49513b08",
+   "patch_sha256": null,
+   "toolchain": "1.97.0",
+   "variant": "pinned"
+  },
+  "nanoda-patched-candidate": {
+   "executable_sha256": "73161a30ff6177f45d79160519a14c1e8e1b929f3c4c3c3aae760814d2b3823c",
+   "harness_sha256": "9f24b29f8e3ca22fc3ef57d029559f211f5670b30c8e6ffe387299a22dbc66b9",
+   "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+   "nanoda_tree": "7fa75d0c7ee002e5c472e831088308d71f6d14aa",
+   "patch_sha256": "33ab0aa5eccbb83850f1c5ca2ec5ad9f24cd08169ca0064cead37010d9249f21",
+   "toolchain": "1.97.0",
+   "variant": "patched-candidate"
+  },
+  "oxilean": {
+   "executable_sha256": "47b474c3382e9366913acceb156f98a445f1d21a8a84948ebb689001b4757575",
+   "rust_toolchain": "1.97.0",
+   "source_commit": "906967a92fe89636fbf6c03b4baba748c0d30345",
+   "version": "0.1.7"
+  }
+ }
+}

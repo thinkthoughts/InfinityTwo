@@ -1,0 +1,70 @@
+{
+ "format": "rlt-rl-002/replay/1",
+ "archive": "pvnp",
+ "pin": "1c6810de094eb55497c94e315417175d88ae46fa",
+ "archive_tar_sha256": "c757881f077eb41064678398971b96d5b825cb6e1d9e960f57aba1d9a8b18f94",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "env": {
+  "PATH": "/usr/bin:/bin:/usr/local/bin",
+  "LC_ALL": "C.UTF-8",
+  "LANG": "C.UTF-8",
+  "TZ": "UTC",
+  "PYTHONHASHSEED": "0",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "HOME": "/tmp"
+ },
+ "upstream_unchanged": true,
+ "programs": {
+  "A_precedence": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "63ce4d90ebcf28ff0d41e8bbc4acaf99f88520948fa1e1fc2c90531ccc595253",
+   "expected_sha256": "63ce4d90ebcf28ff0d41e8bbc4acaf99f88520948fa1e1fc2c90531ccc595253",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "B_address": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.6,
+   "out_sha256": "2a457e1f378a2002641f461dcfb4d35e1f120b2ddfa13c7ff752cec1f22d1eaf",
+   "expected_sha256": "2a457e1f378a2002641f461dcfb4d35e1f120b2ddfa13c7ff752cec1f22d1eaf",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "C_reading": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 5.9,
+   "out_sha256": "cf824928506b607acc70921283b7f315529869e299b9ba16a9d73ad6d0491b47",
+   "expected_sha256": "cf824928506b607acc70921283b7f315529869e299b9ba16a9d73ad6d0491b47",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "D_boundary": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 2.0,
+   "out_sha256": "fc7e417f1fff207f812e0adba0c8b68c0bb99c5b42cb0734391d9c4053dc69aa",
+   "expected_sha256": "fc7e417f1fff207f812e0adba0c8b68c0bb99c5b42cb0734391d9c4053dc69aa",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "E_surplus": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.1,
+   "out_sha256": "52f19aecf17998073ea4f0febba09dee10d31fade2294f7a351670d792334c55",
+   "expected_sha256": "52f19aecf17998073ea4f0febba09dee10d31fade2294f7a351670d792334c55",
+   "first_difference": null,
+   "stderr_tail": ""
+  }
+ }
+}

@@ -1,0 +1,23 @@
+==============================================================================
+APPENDIX M — CLASSICAL AND HAMILTONIAN STRUCTURE : PROTOCOL SUITE
+==============================================================================
+  [M.1] PASS  Inertia: arithmetic progression solves u_next+u_prior=2u (kernel)
+  [M.1] PASS  Vanishing second difference forces linearity (quadratic gives 2≠0)
+  [M.1] PASS  Unit inertial coefficient: second-difference coefficient is 1
+  [M.1] PASS  Least action: dS/du_t·(−τ²) = u_next+u_prior−(2u−τ²Lu)
+  [M.1] PASS  Noether: interior operator rows sum to zero (kernel momentum conserved)
+  [M.1] PASS  Boost invariance: linear-in-stage shift annihilated by second difference
+  [M.2] PASS  Hamilton's form: u'=∂H/∂v=v, v'=−∂H/∂u=−λu
+  [M.2] PASS  Exact symplecticity: leapfrog Jacobian det = 1 for arbitrary force
+  [M.2] PASS  Half-kick and drift are shears (unit-determinant), so composite is unit
+  [M.2] PASS  Phase plane = pair-plane: bridge 2nd component = (−τv+(1−a_ω)u)/b_ω
+  [M.2] PASS  z∘w̄ = (ac+bd, bc−ad): symmetric pairing + antisymmetric area form
+  [M.2] PASS  Area form alternates: bracket of a mode with itself is zero
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix M): 12/12 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Inertia = kernel arithmetic progression; unit inertial coefficient (Thm 59.1–59.2).
+  • Least action = pair-symmetry; Noether row-sums; boost invariance (Thm 59.3–59.5).
+  • Hamilton's form; leapfrog Jacobian det=1 for arbitrary force (Thm 60.1–60.2).
+  • Phase plane = pair-plane; Poisson bracket = antisymmetric area form (Thm 60.3–60.4).
+==============================================================================
