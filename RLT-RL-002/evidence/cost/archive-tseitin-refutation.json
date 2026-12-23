@@ -1,0 +1,164 @@
+[
+ {
+  "nv": 6,
+  "n": 9,
+  "clauses": 24,
+  "refuted": true,
+  "steps": 79,
+  "peak": 24,
+  "checked": true
+ },
+ {
+  "nv": 8,
+  "n": 12,
+  "clauses": 32,
+  "refuted": true,
+  "steps": 159,
+  "peak": 44,
+  "checked": true
+ },
+ {
+  "nv": 10,
+  "n": 15,
+  "clauses": 40,
+  "refuted": true,
+  "steps": 239,
+  "peak": 52,
+  "checked": true
+ },
+ {
+  "nv": 12,
+  "n": 18,
+  "clauses": 48,
+  "refuted": true,
+  "steps": 319,
+  "peak": 60,
+  "checked": true
+ },
+ {
+  "nv": 14,
+  "n": 21,
+  "clauses": 56,
+  "refuted": true,
+  "steps": 399,
+  "peak": 68,
+  "checked": true
+ },
+ {
+  "nv": 16,
+  "n": 24,
+  "clauses": 64,
+  "refuted": true,
+  "steps": 479,
+  "peak": 76,
+  "checked": true
+ },
+ {
+  "nv": 18,
+  "n": 27,
+  "clauses": 72,
+  "refuted": true,
+  "steps": 559,
+  "peak": 84,
+  "checked": true
+ },
+ {
+  "nv": 20,
+  "n": 30,
+  "clauses": 80,
+  "refuted": true,
+  "steps": 639,
+  "peak": 92,
+  "checked": true
+ },
+ {
+  "nv": 22,
+  "n": 33,
+  "clauses": 88,
+  "refuted": true,
+  "steps": 719,
+  "peak": 100,
+  "checked": true
+ },
+ {
+  "nv": 24,
+  "n": 36,
+  "clauses": 96,
+  "refuted": true,
+  "steps": 799,
+  "peak": 108,
+  "checked": true
+ },
+ {
+  "nv": 26,
+  "n": 39,
+  "clauses": 104,
+  "refuted": true,
+  "steps": 879,
+  "peak": 116,
+  "checked": true
+ },
+ {
+  "nv": 28,
+  "n": 42,
+  "clauses": 112,
+  "refuted": true,
+  "steps": 959,
+  "peak": 124,
+  "checked": true
+ },
+ {
+  "nv": 30,
+  "n": 45,
+  "clauses": 120,
+  "refuted": true,
+  "steps": 1039,
+  "peak": 132,
+  "checked": true
+ },
+ {
+  "nv": 32,
+  "n": 48,
+  "clauses": 128,
+  "refuted": true,
+  "steps": 1119,
+  "peak": 140,
+  "checked": true
+ },
+ {
+  "nv": 34,
+  "n": 51,
+  "clauses": 136,
+  "refuted": true,
+  "steps": 1199,
+  "peak": 148,
+  "checked": true
+ },
+ {
+  "nv": 36,
+  "n": 54,
+  "clauses": 144,
+  "refuted": true,
+  "steps": 1279,
+  "peak": 156,
+  "checked": true
+ },
+ {
+  "nv": 38,
+  "n": 57,
+  "clauses": 152,
+  "refuted": true,
+  "steps": 1359,
+  "peak": 164,
+  "checked": true
+ },
+ {
+  "nv": 40,
+  "n": 60,
+  "clauses": 160,
+  "refuted": true,
+  "steps": 1439,
+  "peak": 172,
+  "checked": true
+ }
+]

@@ -1,0 +1,4 @@
+mpmath==1.3.0
+numpy==2.5.5
+sympy==1.14.0
+rlt-rv rlt-rv 0.4.0 at 59a69fb58921a924491b4fefa4c448f4a4f4c8ed; python Python 3.13.18

@@ -1,0 +1,27 @@
+==============================================================================
+APPENDIX L — THE COLLAPSE ARC : PROTOCOL SUITE
+==============================================================================
+  [L.1] PASS  Distant site energy grows through the shared channel (x6e+04)
+  [L.1] PASS  Onset is exponential: log-energy linear, positive slope (R2=0.999)
+  [L.1] PASS  Single mode alone (no beat drive) does not grow: transport is pair-borne
+  [L.2] PASS  Net channel sign = sign(2M−B) across all fillings
+  [L.2] PASS  Emission and absorption channels equal at half filling
+  [L.2] PASS  At saturation absorption census C(0,2)=0; emission C(B,2)>0
+  [L.2] PASS  Net flux drives toward the balanced middle (census maximum)
+  [L.2] PASS  Saturated boundary has no absorption channel under any arrow
+  [L.3] PASS  Static imprint linear-and-positive: doubles exactly per octave (4 octaves)
+  [L.3] PASS  Absorption rate monotone increasing in local content (clumping)
+  [L.3] PASS  Monotonicity chain exact: accumulation begets accumulation
+  [L.3] PASS  Terminus bounded: packing halt (census 1), density cap 6, core receives
+  [L.4] PASS  Packing bound halts collapse: saturation census 1, no over-occupancy
+  [L.4] PASS  Density theorem caps curvature at bending density six
+  [L.4] PASS  Zero-entropy core receives the collapse: Ω(S,S)=1 for all S
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix L): 15/15 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Beat transport pair-borne with exponential parametric onset; single mode alone inert (Thm 58.1).
+  • Channel-count law: emission C(M,2), absorption C(B−M,2); sign(2M−B); zero absorption at
+    saturation under any arrow (Thm 58.2).
+  • Concentration feedback: imprint linear/doubling; absorption monotone in content;
+    bounded by packing, density cap six, and the zero-entropy core (Thm 58.3).
+==============================================================================

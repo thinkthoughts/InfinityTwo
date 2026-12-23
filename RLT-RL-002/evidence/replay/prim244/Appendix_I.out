@@ -1,0 +1,29 @@
+==============================================================================
+APPENDIX I — THE PAIR-PLANE CORRESPONDENCE : PROTOCOL SUITE
+==============================================================================
+  [I.1] PASS  Product is associative (symbolic)
+  [I.1] PASS  Product is commutative (symbolic)
+  [I.1] PASS  Product distributes over addition (symbolic)
+  [I.1] PASS  Magnitude-squared is multiplicative: |z∘w|² = |z|²|w|²
+  [I.1] PASS  Every nonzero pair has inverse (a,−b)/(a²+b²)
+  [I.1] PASS  Quarter-turn squares to (−1,0): the imaginary unit
+  [I.1] PASS  Conjugation distributes; z∘z̄ = (|z|², 0)
+  [I.2] PASS  Bridge: z_{t+1} = (a_ω,b_ω)∘z_t ⇔ pair-symmetric recurrence
+  [I.2] PASS  Real coordinate of the rotation reproduces u_{t+1}
+  [I.2] PASS  Rotation is unitary inside the band (a_ω²+b_ω²=1)
+  [I.3] PASS  b_ω²·|z_t|² = u_t² + u_{t−1}² − 2a_ω u_t u_{t−1} (on the band)
+  [I.3] PASS  Two-stage quadratic = τ²×(per-mode leapfrog invariant) under a_ω=1−τ²λ/2
+  [I.3] PASS  |z_t|² is conserved by the rotation (symbolic)
+  [I.4] PASS  |z1+z2|² = |z1|²+|z2|²+2(ac+bd) (interference = twice aligned pairing)
+  [I.4] PASS  Quadrature components: interference term vanishes
+  [I.4] PASS  Aligned components: interference doubles (2|z1|²)
+  [I.4] PASS  Opposed components: amplitude cancels to zero
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix I): 17/17 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Pair-plane is a field: associative, commutative, distributive; |z∘w|²=|z|²|w|²;
+    inverse (a,−b)/(a²+b²); i²=−1; z∘z̄=(|z|²,0) (Thm 50.1).
+  • Bridge: z_{t+1}=(a_ω,b_ω)∘z_t ⇔ the pair-symmetric recurrence (Thm 50.2).
+  • Conserved square = τ²×(per-mode invariant); |z_t|² conserved by rotation (Thm 50.3).
+  • Interference = twice aligned pairing; quadrature 0, aligned ×2, opposed cancels (Thm 50.4).
+==============================================================================

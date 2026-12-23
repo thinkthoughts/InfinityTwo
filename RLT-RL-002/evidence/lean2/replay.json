@@ -1,0 +1,55 @@
+{
+ "export_sha256": "d9e0bf9bf6ae56b6b8910c84a0bfa48c306e06f48a8d65efc749236e1b82c183",
+ "records": 2848,
+ "target": "Compose.ce3",
+ "swapped_in": "Compose.l3_size",
+ "export": {
+  "oxilean": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  },
+  "nanoda": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  },
+  "nanoda-patched-candidate": {
+   "status": "completed",
+   "all_pass": true,
+   "nonpass": []
+  }
+ },
+ "control": {
+  "oxilean": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "Compose.ce3",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  },
+  "nanoda": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "Compose.ce3",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  },
+  "nanoda-patched-candidate": {
+   "status": "completed",
+   "nonpass": [
+    [
+     "Compose.ce3",
+     "FAIL"
+    ]
+   ],
+   "rejected_exactly_target": true
+  }
+ }
+}

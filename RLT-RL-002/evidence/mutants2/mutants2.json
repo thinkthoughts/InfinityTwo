@@ -1,0 +1,1742 @@
+{
+ "format": "rlt-rl-002/mutants/2",
+ "cap_bytes": 4294967296,
+ "results": {
+  "T01": {
+   "predict": "H's unmodified run_protocol returns 124 and H.2 scores it caught; outputs are otherwise unchanged",
+   "runs": {
+    "D_instance1": {
+     "cls": "TIMEOUT",
+     "exit": null,
+     "signal": "SIGKILL",
+     "wall_s": 60.0,
+     "peak_rss_mib": 14.5,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "TIMEOUT"
+   ]
+  },
+  "T02a": {
+   "outcome": "ANCHOR",
+   "count": 2,
+   "caught": false
+  },
+  "T02b": {
+   "outcome": "ANCHOR",
+   "count": 2,
+   "caught": false
+  },
+  "T03": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 307.5,
+     "peak_rss_mib": 132.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T04": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 314.5,
+     "peak_rss_mib": 128.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T05": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 324.0,
+     "peak_rss_mib": 132.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T06": {
+   "predict": "not caught",
+   "runs": {
+    "L_comparison": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 15.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T07": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 18.1,
+     "new_fail_lines": [
+      "FAIL  where neither holds, the support is not yet wholly oriented   38098/42000   [exhaustive]"
+     ],
+     "summary": null,
+     "exception": "AssertionError: a full-depth stratum was not all-barred",
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "CRASH"
+   ]
+  },
+  "T08": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.3,
+     "peak_rss_mib": 18.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": "AssertionError: a full-depth stratum was not all-barred",
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "CRASH"
+   ]
+  },
+  "T09": {
+   "predict": "caught by D, E, P and others",
+   "runs": {
+    "A_envelope": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.3,
+     "peak_rss_mib": 49.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_reversal": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 1.3,
+     "peak_rss_mib": 15.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_solved_state": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 15.5,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_instance1": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.2,
+     "new_fail_lines": [
+      "FAIL  acts = 140 = n + 1 + km   [expected 139]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_instance2": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.3,
+     "new_fail_lines": [
+      "FAIL  acts = 166 = n + 1 + km   [expected 165]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "F_generation": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.4,
+     "peak_rss_mib": 15.2,
+     "new_fail_lines": [
+      "FAIL  Instance 1: stored symbols = 139 = n + 1 + km",
+      "FAIL  Instance 2: stored symbols = 165 = n + 1 + km"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "G_comparison": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.9,
+     "new_fail_lines": [
+      "FAIL  Instance 1: 140 acts = 10 + 1 + 3x43   [assertions 139, mediations 1, forced 139 charged 0]",
+      "FAIL  Instance 1: RL stores 139 symbols, enumeration retains 150   [enumeration also wrote 10,240 it did not keep]",
+      "FAIL  Instance 2: 166 acts = 12 + 1 + 3x51   [assertions 165, mediations 1, forced 165 charged 0]",
+      "FAIL  Instance 2: RL stores 165 symbols, enumeration retains 120   [enumeration also wrote 49,152 it did not keep]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "I_production": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.5,
+     "peak_rss_mib": 16.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "J_adversarial": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 10.6,
+     "peak_rss_mib": 16.1,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "L_comparison": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [
+      "FAIL  Instance 1: the assertion is n + 1 + km acts",
+      "FAIL  Instance 2: the assertion is n + 1 + km acts"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "M_residence": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 2.0,
+     "peak_rss_mib": 15.0,
+     "new_fail_lines": [
+      "FAIL  Instance 1: what is stored is the boundaries, 139 symbols, and no address",
+      "FAIL  Instance 2: what is stored is the boundaries, 165 symbols, and no address"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "N_distinguish": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 10.3,
+     "peak_rss_mib": 15.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "O_assertion": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 15.3,
+     "new_fail_lines": [
+      "FAIL  Instance 1: the symbols do not grow with the envelope   [139 symbols against 1,024 addresses]",
+      "FAIL  Instance 2: the symbols do not grow with the envelope   [165 symbols against 4,096 addresses]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "P_scaling": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 1.7,
+     "peak_rss_mib": 15.1,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "Q_benchmark": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 154.5,
+     "peak_rss_mib": 218.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "R_worked": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 16.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "S_lighthouse": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 314.6,
+     "peak_rss_mib": 128.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [
+    "D_instance1",
+    "E_instance2",
+    "F_generation",
+    "G_comparison",
+    "L_comparison",
+    "M_residence",
+    "O_assertion"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "T10": {
+   "predict": "not caught by exit code; the J log replay differs",
+   "runs": {
+    "J_adversarial": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 4.6,
+     "peak_rss_mib": 16.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED",
+     "log_identical": false
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T11": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 224.8,
+     "peak_rss_mib": 132.8,
+     "new_fail_lines": [
+      "FAIL  Instance 1/arriving: the radius census identity holds   [sum = 30]",
+      "FAIL  Instance 1/closing: the radius census identity holds   [sum = 30]",
+      "FAIL  Instance 2/arriving: the radius census identity holds   [sum = 20]",
+      "FAIL  Instance 2/closing: the radius census identity holds   [sum = 20]",
+      "FAIL  Worked Example/arriving: the radius census identity holds   [sum = 6]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [
+    "S_lighthouse"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "T12": {
+   "predict": "caught by G",
+   "runs": {
+    "A_envelope": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.3,
+     "peak_rss_mib": 49.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_reversal": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 1.0,
+     "peak_rss_mib": 15.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_solved_state": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 15.5,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_instance1": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 14.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_instance2": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "F_generation": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 15.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "G_comparison": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "I_production": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.3,
+     "peak_rss_mib": 16.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "J_adversarial": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 5.2,
+     "peak_rss_mib": 16.1,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "L_comparison": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 15.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "M_residence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.9,
+     "peak_rss_mib": 15.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "N_distinguish": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 4.3,
+     "peak_rss_mib": 15.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "O_assertion": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 15.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "P_scaling": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 1.0,
+     "peak_rss_mib": 15.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "Q_benchmark": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 137.1,
+     "peak_rss_mib": 218.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "R_worked": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 16.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    },
+    "S_lighthouse": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 212.8,
+     "peak_rss_mib": 132.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "P01": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.8,
+     "peak_rss_mib": 23.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 7.3,
+     "peak_rss_mib": 20.3,
+     "new_fail_lines": [
+      "[FAIL]  and, measured, the whole resolution costs at most the table on every one of the 440 assertions, the negative-allowance ones (all at n = 6) included",
+      "[FAIL]  on the adversarial family (no zero, no coincident cell, |P| = |N| = n/2, n = 12..24) the certificate is returned on all 40 at no more than the table's cost; the ceiling fires on 28 of 40; the table costs between 0.26x and 2.0x the resolution",
+      "[FAIL]  the table's mean operations grow with the magnitudes: 911 to 911 from scale 1 to scale 16",
+      "[FAIL]  the table, run in the order of the assertion, costs at least the reach reading plus n(t - m) - (m + 1) on every assertion: the reads the floor saves",
+      "[FAIL]  where the allowance n(t - m) - (m + 1) - B(X) - (5k + 6n + 9) is non-negative (419 of 440) the whole resolution costs at most the table, and where it is negative at most B(X) + rho(X) + 5k + 6n + 9"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 17.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "C_reading"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "P02": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.8,
+     "peak_rss_mib": 23.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 6.3,
+     "peak_rss_mib": 20.9,
+     "new_fail_lines": [
+      "[FAIL]  the selected reading's decision agrees with the exhaustive reference (n <= 16) or the table's decision (n > 16) on all 400 assertions of the suite and 40 adversarial assertions, and every address returned is certified to exhaust"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 18.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.6,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "C_reading"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "P03": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.9,
+     "peak_rss_mib": 23.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 7.6,
+     "peak_rss_mib": 20.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.0,
+     "peak_rss_mib": 17.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "P04": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.5,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 6.3,
+     "peak_rss_mib": 21.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 17.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "P05": {
+   "predict": "not caught",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.5,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 6.5,
+     "peak_rss_mib": 21.1,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.4,
+     "peak_rss_mib": 18.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "P06": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 6.4,
+     "peak_rss_mib": 21.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 13.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": "StopIteration",
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "CRASH",
+    "PASS"
+   ]
+  },
+  "P07": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 6.6,
+     "peak_rss_mib": 21.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 2.3,
+     "peak_rss_mib": 17.9,
+     "new_fail_lines": [
+      "[FAIL]  a sector with a common stratifier is eliminated through: {+6,+9,-4,-10} keeps of its 14-depth envelope only {6, 12}, the depths stratified by 3 and by 2",
+      "[FAIL]  and the boundary returns the envelope unchanged there",
+      "[FAIL]  no true address excluded in 438 of 473 assertions",
+      "[FAIL]  worked assertion: neither sector has a common stratifier, so the relation does not bear (Cor. 4.1, final clause)"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "D_boundary"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "P08": {
+   "predict": "caught by C or D",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.9,
+     "peak_rss_mib": 23.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 15.6,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": "KeyError: 11",
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 18.0,
+     "new_fail_lines": [
+      "[FAIL]  no true address excluded in 152 of 473 assertions",
+      "[FAIL]  wherever a modulus 2..n bears on both sectors (122 cases: the suite at n <= 16 and 80 assertions built with a common remainder in each sector), every cell carrying an address survives the remainder-class relation: the relation is sound against the exhaustive reference"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.8,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "D_boundary"
+   ],
+   "caught": true,
+   "classes": [
+    "CRASH",
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "P09": {
+   "predict": "caught by C or E",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 6.3,
+     "peak_rss_mib": 20.9,
+     "new_fail_lines": [
+      "[FAIL]  beneath it stands {5, -3, -2}, certified to exhaust by pairing",
+      "[FAIL]  beneath them stand {-3, 2, 1} and {10, 1, -8, -3}, both certified",
+      "[FAIL]  every address returned is certified to exhaust by pairing",
+      "[FAIL]  the selected reading's decision agrees with the exhaustive reference (n <= 16) or the table's decision (n > 16) on all 400 assertions of the suite and 40 adversarial assertions, and every address returned is certified to exhaust"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 17.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.7,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "C_reading"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "P10": {
+   "outcome": "ANCHOR",
+   "count": 2,
+   "caught": false
+  },
+  "R01": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.8,
+     "new_fail_lines": [
+      "[D.1] FAIL  Valence profile: bare 3, interior 5, penultimate 4, terminal 2 (N=4..7)",
+      "[D.2] FAIL  Triangle census = 4N+1 for N=4..9 [15, 19, 23, 27, 31, 35]",
+      "[D.3] FAIL  Circulation rank = 3N+1 for N=4..9 [12, 15, 18, 21, 24, 27]"
+     ],
+     "summary": [
+      "5",
+      "8"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix D"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R02": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.6,
+     "new_fail_lines": [
+      "[D.1] FAIL  Valence profile: bare 3, interior 5, penultimate 4, terminal 2 (N=4..7)",
+      "[D.2] FAIL  Triangle census = 4N+1 for N=4..9 [2, 2, 2, 2, 2, 2]",
+      "[D.3] FAIL  Circulation rank = 3N+1 for N=4..9 [9, 11, 13, 15, 17, 19]",
+      "[D.3] FAIL  Independent triangle count equals circulation rank (generation)",
+      "[D.4] FAIL  Bending density is exactly six per interior content"
+     ],
+     "summary": [
+      "2",
+      "8"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix D"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R03": {
+   "predict": "caught",
+   "runs": {
+    "Appendix C": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 13.5,
+     "new_fail_lines": [
+      "[C.2] FAIL  Kernel is one-dimensional (aligned totality = invariant direction)"
+     ],
+     "summary": [
+      "9",
+      "10"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix C"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R04": {
+   "predict": "caught",
+   "runs": {
+    "Appendix C": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 13.4,
+     "new_fail_lines": [
+      "[C.2] FAIL  Kernel is one-dimensional (aligned totality = invariant direction)",
+      "[C.2] FAIL  Off-diagonal weights uniform at radius one (single Between act)"
+     ],
+     "summary": [
+      "8",
+      "10"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix C"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R05": {
+   "predict": "caught",
+   "runs": {
+    "Appendix E": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.4,
+     "peak_rss_mib": 13.6,
+     "new_fail_lines": [
+      "[E.2] FAIL  Alternating count identity A_k = \u03a3(-1)^j k!/j! (k=0..8)",
+      "[E.2] FAIL  Bracket differences strictly alternate in sign",
+      "[E.2] FAIL  Derangement one-step recurrence A_k = k\u00b7A_{k-1}+(-1)^k (k\u226459)",
+      "[E.2] FAIL  Factorial-gap law |cross| = k! for k=3..19 (bracket gap exact)"
+     ],
+     "summary": [
+      "10",
+      "14"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix E"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R06": {
+   "predict": "caught",
+   "runs": {
+    "Appendix J": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.4,
+     "peak_rss_mib": 53.4,
+     "new_fail_lines": [
+      "[J.1] FAIL  Boundary law |B(r)|\u2212|B(P+2)| = (r\u2212(P+2))(4P+8) for P=4,6,8"
+     ],
+     "summary": [
+      "21",
+      "22"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix J"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R07": {
+   "predict": "caught",
+   "runs": {
+    "Appendix A": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 13.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": "OverflowError: capacity: cannot traverse beyond the envelope S_0",
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "CRASH"
+   ]
+  },
+  "R08": {
+   "predict": "caught",
+   "runs": {
+    "Appendix H": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 2.0,
+     "peak_rss_mib": 67.5,
+     "new_fail_lines": [
+      "[H.3] FAIL  Effective strength \u2248 0.276, 0.0874, 0.0276 at M = 10, 100, 1000",
+      "[H.3] FAIL  Running law log-log slope \u2248 \u22121/2 (measured -0.600)",
+      "[H.3] FAIL  g_eff\u00b7\u221aM \u2192 \u03c1\u221a2 = 0.8740 (measured 0.7441)"
+     ],
+     "summary": [
+      "13",
+      "16"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix H"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R09": {
+   "predict": "caught",
+   "runs": {
+    "Appendix N": {
+     "cls": "DETECTED",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.5,
+     "peak_rss_mib": 68.7,
+     "new_fail_lines": [
+      "[N.1] FAIL  Continuity: every beat conserves total occupancy (mass ledger)"
+     ],
+     "summary": [
+      "14",
+      "15"
+     ],
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "Appendix N"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  },
+  "R10": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "cls": "CRASH",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 14.2,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": "KeyError: ('C1', 'nx')",
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "CRASH"
+   ]
+  },
+  "P10b": {
+   "predict": "not caught",
+   "runs": {
+    "A_precedence": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 12.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_address": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 23.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_reading": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 6.4,
+     "peak_rss_mib": 21.1,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_boundary": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 2.1,
+     "peak_rss_mib": 17.9,
+     "new_fail_lines": [
+      "[FAIL]  a sector with a common stratifier is eliminated through: {+6,+9,-4,-10} keeps of its 14-depth envelope only {6, 12}, the depths stratified by 3 and by 2"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_surplus": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.6,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [
+    "D_boundary"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED",
+    "PASS"
+   ]
+  },
+  "T02a2": {
+   "predict": "not caught",
+   "runs": {
+    "A_envelope": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 49.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "B_reversal": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.7,
+     "peak_rss_mib": 15.4,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "C_solved_state": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 15.6,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "D_instance1": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 14.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "E_instance2": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 14.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "F_generation": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 15.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "G_comparison": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.0,
+     "peak_rss_mib": 14.9,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    },
+    "I_production": {
+     "cls": "PASS",
+     "exit": 0,
+     "signal": null,
+     "wall_s": 0.2,
+     "peak_rss_mib": 16.3,
+     "new_fail_lines": [],
+     "summary": null,
+     "exception": null,
+     "baseline": "PASS"
+    }
+   },
+   "detected_by": [],
+   "caught": false,
+   "classes": [
+    "PASS"
+   ]
+  },
+  "T02b2": {
+   "predict": "caught by L",
+   "runs": {
+    "L_comparison": {
+     "cls": "DETECTED",
+     "exit": 1,
+     "signal": null,
+     "wall_s": 0.1,
+     "peak_rss_mib": 16.1,
+     "new_fail_lines": [
+      "FAIL  Instance 1: DPLL 1962, Jeroslow-Wang returns the committed set   [8 models, 8 distinct]",
+      "FAIL  Instance 1: Davis-Putnam 1960 returns the committed set   [0 models, 0 distinct]",
+      "FAIL  Instance 2: DPLL 1962, Jeroslow-Wang returns the committed set   [0 models, 0 distinct]",
+      "FAIL  Instance 2: Davis-Putnam 1960 returns the committed set   [0 models, 0 distinct]"
+     ],
+     "summary": null,
+     "exception": null,
+     "baseline": "DETECTED"
+    }
+   },
+   "detected_by": [
+    "L_comparison"
+   ],
+   "caught": true,
+   "classes": [
+    "DETECTED"
+   ]
+  }
+ }
+}

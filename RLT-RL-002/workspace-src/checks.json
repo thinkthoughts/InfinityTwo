@@ -1,0 +1,677 @@
+{
+ "assets": {
+  "archives/3sat.tar": "482640dd3ccd1b8f2cc4694ff3a0708ce969394984871abbf58f6a0b5500f426",
+  "archives/primitive.tar": "24866336a04146401864644bd797d421afb8ae867f7dc5b7450c665a0faebcdb",
+  "archives/pvnp.tar": "c757881f077eb41064678398971b96d5b825cb6e1d9e960f57aba1d9a8b18f94",
+  "checks/replay_lib.py": "4198ceffd6b06542a0fe81a34977260a737b86a8fb7593ea4138f8caf21adf14",
+  "checks/replay_one.py": "1983ba108e81aa2c209babeaf054935c59d299c2614fbb056823c39593aabe8d"
+ },
+ "checks": {
+  "RP-3SAT-A_envelope": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "A_envelope"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of A_envelope from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-B_reversal": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "B_reversal"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of B_reversal from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-C_solved_state": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "C_solved_state"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of C_solved_state from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-D_instance1": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "D_instance1"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of D_instance1 from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-E_instance2": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "E_instance2"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of E_instance2 from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-F_generation": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "F_generation"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of F_generation from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-G_comparison": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "G_comparison"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of G_comparison from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-H_mutation_audit": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "H_mutation_audit"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of H_mutation_audit from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-I_production": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "I_production"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of I_production from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-J_adversarial": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "J_adversarial"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of J_adversarial from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-L_comparison": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "L_comparison"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of L_comparison from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-M_residence": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "M_residence"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of M_residence from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-N_distinguish": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "N_distinguish"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of N_distinguish from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-O_assertion": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "O_assertion"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of O_assertion from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-P_scaling": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "P_scaling"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of P_scaling from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-Q_benchmark": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "Q_benchmark"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Q_benchmark from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-R_worked": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "R_worked"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of R_worked from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-3SAT-S_lighthouse": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/3sat.tar",
+     "3sat",
+     "S_lighthouse"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of S_lighthouse from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PVNP-A_precedence": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/pvnp.tar",
+     "pvnp",
+     "A_precedence"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of A_precedence from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PVNP-B_address": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/pvnp.tar",
+     "pvnp",
+     "B_address"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of B_address from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PVNP-C_reading": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/pvnp.tar",
+     "pvnp",
+     "C_reading"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of C_reading from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PVNP-D_boundary": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/pvnp.tar",
+     "pvnp",
+     "D_boundary"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of D_boundary from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PVNP-E_surplus": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/pvnp.tar",
+     "pvnp",
+     "E_surplus"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of E_surplus from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_A": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix A"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix A from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_B": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix B"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix B from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_C": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix C"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix C from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_D": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix D"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix D from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_E": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix E"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix E from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_F": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix F"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix F from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_G": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix G"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix G from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_H": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix H"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix H from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_I": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix I"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix I from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_J": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix J"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix J from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_K": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix K"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix K from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_L": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix L"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix L from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_M": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix M"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix M from the pinned archive",
+    "timeout": 7200
+   }
+  ],
+  "RP-PRIMITIVE-Appendix_N": [
+   {
+    "engine": "command",
+    "argv": [
+     "{python}",
+     "-I",
+     "{assets}/checks/replay_one.py",
+     "{assets}/archives/primitive.tar",
+     "primitive",
+     "Appendix N"
+    ],
+    "expect_exit": 0,
+    "expect_stdout": "^RESULT (IDENTICAL|EQUIVALENT)",
+    "kind": "semantic",
+    "label": "replay of Appendix N from the pinned archive",
+    "timeout": 7200
+   }
+  ]
+ }
+}

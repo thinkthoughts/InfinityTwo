@@ -1,0 +1,206 @@
+{
+ "format": "rlt-rl-002/replay/1",
+ "archive": "3sat",
+ "pin": "348d7a258546cbcd83fa00bd0e8013d37cedd1d5",
+ "archive_tar_sha256": "482640dd3ccd1b8f2cc4694ff3a0708ce969394984871abbf58f6a0b5500f426",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v5705-x86_64-with-glibc2.39",
+ "env": {
+  "PATH": "/usr/bin:/bin:/usr/local/bin",
+  "LC_ALL": "C.UTF-8",
+  "LANG": "C.UTF-8",
+  "TZ": "UTC",
+  "PYTHONHASHSEED": "0",
+  "PYTHONDONTWRITEBYTECODE": "1",
+  "HOME": "/tmp"
+ },
+ "upstream_unchanged": true,
+ "programs": {
+  "A_envelope": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.2,
+   "out_sha256": "dbd96100060fc85ad3d654541e279dfb71c2f4ab4d70cee30986b11ccca619c4",
+   "expected_sha256": "dbd96100060fc85ad3d654541e279dfb71c2f4ab4d70cee30986b11ccca619c4",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "B_reversal": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.5,
+   "out_sha256": "70fa8ed198540794a9a3111ca9484ff862f04da446c4e767d81c9c5979946551",
+   "expected_sha256": "70fa8ed198540794a9a3111ca9484ff862f04da446c4e767d81c9c5979946551",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "C_solved_state": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.1,
+   "out_sha256": "5596754f01220158ddfa427afa267009732ce80093da57faec61d15faa853dde",
+   "expected_sha256": "5596754f01220158ddfa427afa267009732ce80093da57faec61d15faa853dde",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "D_instance1": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "ea9121865b9a2887d8328b241cf95dbfe47fd728e397c8741ed75496e6b05961",
+   "expected_sha256": "ea9121865b9a2887d8328b241cf95dbfe47fd728e397c8741ed75496e6b05961",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "E_instance2": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "47cf54fa23aa82729c0f2eb33e6d7e2271501b4fda17df95aeefa258d5269159",
+   "expected_sha256": "47cf54fa23aa82729c0f2eb33e6d7e2271501b4fda17df95aeefa258d5269159",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "F_generation": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.1,
+   "out_sha256": "ab96552e2a5812b61ae18e122c0742716a7b8c1990b76f77f0a30b7a87440bbf",
+   "expected_sha256": "ab96552e2a5812b61ae18e122c0742716a7b8c1990b76f77f0a30b7a87440bbf",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "G_comparison": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "02efbc0c09aef90579581c1d21b3f3909d7dc82b5a16a5b96c311f0673db20d0",
+   "expected_sha256": "02efbc0c09aef90579581c1d21b3f3909d7dc82b5a16a5b96c311f0673db20d0",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "I_production": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.2,
+   "out_sha256": "24d109a2fe05086c8320cb2fb6dfee08511ec3969af38d14023d15bee3aee9ca",
+   "expected_sha256": "24d109a2fe05086c8320cb2fb6dfee08511ec3969af38d14023d15bee3aee9ca",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "J_adversarial": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 3.9,
+   "out_sha256": "7b1563db5d9d210c24b23ab8b93d0de754d4b8fec3d239786410790105f00ead",
+   "expected_sha256": "7b1563db5d9d210c24b23ab8b93d0de754d4b8fec3d239786410790105f00ead",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "L_comparison": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "035a8d9efe9de4a44db674b75ffdb34485f931b1c72b80bf975f0435ee65cfae",
+   "expected_sha256": "035a8d9efe9de4a44db674b75ffdb34485f931b1c72b80bf975f0435ee65cfae",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "M_residence": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.7,
+   "out_sha256": "33595b369695f040582943d0ca4c5412695f764622dc8ec2b63704e6ef5c4cb5",
+   "expected_sha256": "33595b369695f040582943d0ca4c5412695f764622dc8ec2b63704e6ef5c4cb5",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "N_distinguish": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 4.0,
+   "out_sha256": "86021022d4454eb5f88752c311d78f887226843fd9d2c5499c613468b146a796",
+   "expected_sha256": "86021022d4454eb5f88752c311d78f887226843fd9d2c5499c613468b146a796",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "O_assertion": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "52b5820024727404d35c449412c36f9d2fd900105d97a021f13b200937b45ff3",
+   "expected_sha256": "52b5820024727404d35c449412c36f9d2fd900105d97a021f13b200937b45ff3",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "P_scaling": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.6,
+   "out_sha256": "54f035d4e0ae485e2c1afeb5e0dc9b041d8cd69b063abc6b285b7a25df17c3e8",
+   "expected_sha256": "54f035d4e0ae485e2c1afeb5e0dc9b041d8cd69b063abc6b285b7a25df17c3e8",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "Q_benchmark": {
+   "verdict": "EQUIVALENT",
+   "rule": "timings (13 lines)",
+   "exit": 0,
+   "wall_s": 82.3,
+   "out_sha256": "12e75fb572293fb2d016d89f7fb7f80c4f06d829f51d99b624216dd799c861dc",
+   "expected_sha256": "825a4abc8963bbf324fe996ef3d88bbfc799c5d538cc99539911f3159fd82588",
+   "first_difference": {
+    "line": 28,
+    "published": "       10   42      12       137     137          40,724       7,749      8,587       8,217   0.004",
+    "replay": "       10   42      12       137     137          40,724       7,749      8,587       8,217   0.002",
+    "published_lines": 209,
+    "replay_lines": 209
+   },
+   "stderr_tail": ""
+  },
+  "R_worked": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 0.0,
+   "out_sha256": "45f3fbe829daba632fc550bb832a4edd709598707e30626ca889c785a2b199bb",
+   "expected_sha256": "45f3fbe829daba632fc550bb832a4edd709598707e30626ca889c785a2b199bb",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "S_lighthouse": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 208.5,
+   "out_sha256": "e15984c2640adaec59e4b592794c0b1edea7dee2f18a10aca29b62427bb0bdca",
+   "expected_sha256": "e15984c2640adaec59e4b592794c0b1edea7dee2f18a10aca29b62427bb0bdca",
+   "first_difference": null,
+   "stderr_tail": ""
+  },
+  "H_mutation_audit": {
+   "verdict": "IDENTICAL",
+   "rule": null,
+   "exit": 0,
+   "wall_s": 1384.0,
+   "out_sha256": "6b0294bb1ad917abda29e80fd31eab23ae341a0ee1a7fecff0f9e8d67d536e58",
+   "expected_sha256": "6b0294bb1ad917abda29e80fd31eab23ae341a0ee1a7fecff0f9e8d67d536e58",
+   "first_difference": null,
+   "stderr_tail": ""
+  }
+ }
+}

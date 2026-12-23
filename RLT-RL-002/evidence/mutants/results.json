@@ -1,0 +1,1190 @@
+{
+ "registry_sha256": "2a6f2099f4a0e681459a5bccc7555323de5550439e602e472e22740d9a768a57",
+ "results": {
+  "P01": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.9,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 1,
+     "wall_s": 7.5,
+     "caught": true
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.0,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "C_reading"
+   ],
+   "outcome": "caught by C"
+  },
+  "P02": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 1,
+     "wall_s": 6.3,
+     "caught": true
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.2,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "C_reading"
+   ],
+   "outcome": "caught by C"
+  },
+  "P03": {
+   "predict": "caught by C",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.9,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 6.4,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.1,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "P04": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 6.5,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.3,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "P05": {
+   "predict": "not caught",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 1.0,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 8.4,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.9,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "P06": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 6.3,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "D_boundary"
+   ],
+   "outcome": "caught by D"
+  },
+  "P07": {
+   "predict": "caught by D",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 6.1,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 1,
+     "wall_s": 2.2,
+     "caught": true
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "D_boundary"
+   ],
+   "outcome": "caught by D"
+  },
+  "P08": {
+   "predict": "caught by C or D",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 1,
+     "wall_s": 0.0,
+     "caught": true
+    },
+    "D_boundary": {
+     "exit": 1,
+     "wall_s": 2.1,
+     "caught": true
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "C_reading",
+    "D_boundary"
+   ],
+   "outcome": "caught by C,D"
+  },
+  "P09": {
+   "predict": "caught by C or E",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.8,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 1,
+     "wall_s": 7.3,
+     "caught": true
+    },
+    "D_boundary": {
+     "exit": 0,
+     "wall_s": 2.1,
+     "caught": false
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "C_reading"
+   ],
+   "outcome": "caught by C"
+  },
+  "P10": {
+   "outcome": "ANCHOR",
+   "count": 2
+  },
+  "R01": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "new_fail_lines": [
+      "[D.1] FAIL  Valence profile: bare 3, interior 5, penultimate 4, terminal 2 (N=4..7)",
+      "[D.2] FAIL  Triangle census = 4N+1 for N=4..9 [15, 19, 23, 27, 31, 35]",
+      "[D.3] FAIL  Circulation rank = 3N+1 for N=4..9 [12, 15, 18, 21, 24, 27]"
+     ],
+     "summary": [
+      "5",
+      "8"
+     ],
+     "baseline_summary": [
+      "8",
+      "8"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix D"
+   ],
+   "outcome": "caught by D"
+  },
+  "R02": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "new_fail_lines": [
+      "[D.1] FAIL  Valence profile: bare 3, interior 5, penultimate 4, terminal 2 (N=4..7)",
+      "[D.2] FAIL  Triangle census = 4N+1 for N=4..9 [2, 2, 2, 2, 2, 2]",
+      "[D.3] FAIL  Circulation rank = 3N+1 for N=4..9 [9, 11, 13, 15, 17, 19]",
+      "[D.3] FAIL  Independent triangle count equals circulation rank (generation)",
+      "[D.4] FAIL  Bending density is exactly six per interior content"
+     ],
+     "summary": [
+      "2",
+      "8"
+     ],
+     "baseline_summary": [
+      "8",
+      "8"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix D"
+   ],
+   "outcome": "caught by D"
+  },
+  "R03": {
+   "predict": "caught",
+   "runs": {
+    "Appendix C": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "new_fail_lines": [
+      "[C.2] FAIL  Kernel is one-dimensional (aligned totality = invariant direction)"
+     ],
+     "summary": [
+      "9",
+      "10"
+     ],
+     "baseline_summary": [
+      "10",
+      "10"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix C"
+   ],
+   "outcome": "caught by C"
+  },
+  "R04": {
+   "predict": "caught",
+   "runs": {
+    "Appendix C": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "new_fail_lines": [
+      "[C.2] FAIL  Kernel is one-dimensional (aligned totality = invariant direction)",
+      "[C.2] FAIL  Off-diagonal weights uniform at radius one (single Between act)"
+     ],
+     "summary": [
+      "8",
+      "10"
+     ],
+     "baseline_summary": [
+      "10",
+      "10"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix C"
+   ],
+   "outcome": "caught by C"
+  },
+  "R05": {
+   "predict": "caught",
+   "runs": {
+    "Appendix E": {
+     "exit": 0,
+     "wall_s": 0.4,
+     "new_fail_lines": [
+      "[E.2] FAIL  Alternating count identity A_k = \u03a3(-1)^j k!/j! (k=0..8)",
+      "[E.2] FAIL  Bracket differences strictly alternate in sign",
+      "[E.2] FAIL  Derangement one-step recurrence A_k = k\u00b7A_{k-1}+(-1)^k (k\u226459)",
+      "[E.2] FAIL  Factorial-gap law |cross| = k! for k=3..19 (bracket gap exact)"
+     ],
+     "summary": [
+      "10",
+      "14"
+     ],
+     "baseline_summary": [
+      "14",
+      "14"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix E"
+   ],
+   "outcome": "caught by E"
+  },
+  "R06": {
+   "predict": "caught",
+   "runs": {
+    "Appendix J": {
+     "exit": 0,
+     "wall_s": 0.4,
+     "new_fail_lines": [
+      "[J.1] FAIL  Boundary law |B(r)|\u2212|B(P+2)| = (r\u2212(P+2))(4P+8) for P=4,6,8"
+     ],
+     "summary": [
+      "21",
+      "22"
+     ],
+     "baseline_summary": [
+      "22",
+      "22"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix J"
+   ],
+   "outcome": "caught by J"
+  },
+  "R07": {
+   "predict": "caught",
+   "runs": {
+    "Appendix A": {
+     "exit": 1,
+     "wall_s": 0.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "baseline_summary": [
+      "10",
+      "10"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix A"
+   ],
+   "outcome": "caught by A"
+  },
+  "R08": {
+   "predict": "caught",
+   "runs": {
+    "Appendix H": {
+     "exit": 0,
+     "wall_s": 2.3,
+     "new_fail_lines": [
+      "[H.3] FAIL  Effective strength \u2248 0.276, 0.0874, 0.0276 at M = 10, 100, 1000",
+      "[H.3] FAIL  Running law log-log slope \u2248 \u22121/2 (measured -0.600)",
+      "[H.3] FAIL  g_eff\u00b7\u221aM \u2192 \u03c1\u221a2 = 0.8740 (measured 0.7441)"
+     ],
+     "summary": [
+      "13",
+      "16"
+     ],
+     "baseline_summary": [
+      "16",
+      "16"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix H"
+   ],
+   "outcome": "caught by H"
+  },
+  "R09": {
+   "predict": "caught",
+   "runs": {
+    "Appendix N": {
+     "exit": 0,
+     "wall_s": 4.0,
+     "new_fail_lines": [
+      "[N.1] FAIL  Continuity: every beat conserves total occupancy (mass ledger)"
+     ],
+     "summary": [
+      "14",
+      "15"
+     ],
+     "baseline_summary": [
+      "15",
+      "15"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix N"
+   ],
+   "outcome": "caught by N"
+  },
+  "R10": {
+   "predict": "caught",
+   "runs": {
+    "Appendix D": {
+     "exit": 1,
+     "wall_s": 0.0,
+     "new_fail_lines": [],
+     "summary": null,
+     "baseline_summary": [
+      "8",
+      "8"
+     ],
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "Appendix D"
+   ],
+   "outcome": "caught by D"
+  },
+  "P10b": {
+   "predict": "not caught",
+   "runs": {
+    "A_precedence": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "B_address": {
+     "exit": 0,
+     "wall_s": 0.7,
+     "caught": false
+    },
+    "C_reading": {
+     "exit": 0,
+     "wall_s": 7.4,
+     "caught": false
+    },
+    "D_boundary": {
+     "exit": 1,
+     "wall_s": 2.0,
+     "caught": true
+    },
+    "E_surplus": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "D_boundary"
+   ],
+   "outcome": "caught by D"
+  },
+  "T01": {
+   "predict": "H's unmodified run_protocol returns 124 and H.2 scores it caught; outputs are otherwise unchanged",
+   "runs": {
+    "D_instance1": {
+     "h_run_protocol_exit": 124,
+     "wall_s": 60.1,
+     "h_scores_caught": true
+    }
+   },
+   "outcome": "caught (by timeout)",
+   "h_function_sha": "4094dbefc2ce702467c7bfaded069ff97e05f6d07c1167558c56f89f0b1bc1aa"
+  },
+  "T02a": {
+   "outcome": "ANCHOR",
+   "count": 2
+  },
+  "T02b": {
+   "outcome": "ANCHOR",
+   "count": 2
+  },
+  "T03": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 0,
+     "wall_s": 353.9,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T04": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 0,
+     "wall_s": 367.6,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T05": {
+   "predict": "not caught",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 0,
+     "wall_s": 339.7,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T06": {
+   "predict": "not caught",
+   "runs": {
+    "L_comparison": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T07": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "S_lighthouse"
+   ],
+   "outcome": "caught by S"
+  },
+  "T08": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 1,
+     "wall_s": 0.2,
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "S_lighthouse"
+   ],
+   "outcome": "caught by S"
+  },
+  "T09": {
+   "predict": "caught by D, E, P and others",
+   "runs": {
+    "A_envelope": {
+     "exit": 0,
+     "wall_s": 0.3,
+     "caught": false
+    },
+    "B_reversal": {
+     "exit": 0,
+     "wall_s": 0.8,
+     "caught": false
+    },
+    "C_solved_state": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "caught": false
+    },
+    "D_instance1": {
+     "exit": 1,
+     "wall_s": 0.0,
+     "caught": true
+    },
+    "E_instance2": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    },
+    "F_generation": {
+     "exit": 1,
+     "wall_s": 0.2,
+     "caught": true
+    },
+    "G_comparison": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    },
+    "I_production": {
+     "exit": 0,
+     "wall_s": 0.3,
+     "caught": false
+    },
+    "J_adversarial": {
+     "exit": 0,
+     "wall_s": 6.1,
+     "caught": false
+    },
+    "L_comparison": {
+     "exit": 1,
+     "wall_s": 0.0,
+     "caught": true
+    },
+    "M_residence": {
+     "exit": 1,
+     "wall_s": 0.9,
+     "caught": true
+    },
+    "N_distinguish": {
+     "exit": 0,
+     "wall_s": 5.9,
+     "caught": false
+    },
+    "O_assertion": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    },
+    "P_scaling": {
+     "exit": 0,
+     "wall_s": 0.8,
+     "caught": false
+    },
+    "Q_benchmark": {
+     "exit": 0,
+     "wall_s": 111.7,
+     "caught": false
+    },
+    "R_worked": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    },
+    "S_lighthouse": {
+     "exit": 0,
+     "wall_s": 250.2,
+     "caught": false
+    }
+   },
+   "caught_by": [
+    "D_instance1",
+    "E_instance2",
+    "F_generation",
+    "G_comparison",
+    "L_comparison",
+    "M_residence",
+    "O_assertion"
+   ],
+   "outcome": "caught by D,E,F,G,L,M,O"
+  },
+  "T10": {
+   "predict": "not caught by exit code; the J log replay differs",
+   "runs": {
+    "J_adversarial": {
+     "exit": 0,
+     "wall_s": 5.1,
+     "log_identical": false,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught; log differs"
+  },
+  "T11": {
+   "predict": "caught by S",
+   "runs": {
+    "S_lighthouse": {
+     "exit": 1,
+     "wall_s": 243.7,
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "S_lighthouse"
+   ],
+   "outcome": "caught by S"
+  },
+  "T12": {
+   "predict": "caught by G",
+   "runs": {
+    "A_envelope": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "caught": false
+    },
+    "B_reversal": {
+     "exit": 0,
+     "wall_s": 0.9,
+     "caught": false
+    },
+    "C_solved_state": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    },
+    "D_instance1": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "E_instance2": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "F_generation": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "caught": false
+    },
+    "G_comparison": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "I_production": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "caught": false
+    },
+    "J_adversarial": {
+     "exit": 0,
+     "wall_s": 5.0,
+     "caught": false
+    },
+    "L_comparison": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "M_residence": {
+     "exit": 0,
+     "wall_s": 0.8,
+     "caught": false
+    },
+    "N_distinguish": {
+     "exit": 0,
+     "wall_s": 4.1,
+     "caught": false
+    },
+    "O_assertion": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "P_scaling": {
+     "exit": 0,
+     "wall_s": 0.8,
+     "caught": false
+    },
+    "Q_benchmark": {
+     "exit": 0,
+     "wall_s": 128.1,
+     "caught": false
+    },
+    "R_worked": {
+     "exit": 0,
+     "wall_s": 0.0,
+     "caught": false
+    },
+    "S_lighthouse": {
+     "exit": 0,
+     "wall_s": 249.7,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T02a2": {
+   "predict": "not caught",
+   "runs": {
+    "A_envelope": {
+     "exit": 0,
+     "wall_s": 0.4,
+     "caught": false
+    },
+    "B_reversal": {
+     "exit": 0,
+     "wall_s": 1.5,
+     "caught": false
+    },
+    "C_solved_state": {
+     "exit": 0,
+     "wall_s": 0.3,
+     "caught": false
+    },
+    "D_instance1": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    },
+    "E_instance2": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    },
+    "F_generation": {
+     "exit": 0,
+     "wall_s": 0.2,
+     "caught": false
+    },
+    "G_comparison": {
+     "exit": 0,
+     "wall_s": 0.1,
+     "caught": false
+    },
+    "I_production": {
+     "exit": 0,
+     "wall_s": 0.4,
+     "caught": false
+    }
+   },
+   "caught_by": [],
+   "outcome": "not caught"
+  },
+  "T02b2": {
+   "predict": "caught by L",
+   "runs": {
+    "L_comparison": {
+     "exit": 1,
+     "wall_s": 0.1,
+     "caught": true
+    }
+   },
+   "caught_by": [
+    "L_comparison"
+   ],
+   "outcome": "caught by L"
+  }
+ },
+ "summary": [
+  {
+   "id": "T01",
+   "predicted": "H's unmodified run_protocol returns 124 and H.2 scores it caught; outputs are otherwise unchanged",
+   "observed": "caught (by timeout)",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T02a",
+   "predicted": "not caught",
+   "observed": "ANCHOR",
+   "assessment": "not run (anchor not unique)"
+  },
+  {
+   "id": "T02b",
+   "predicted": "caught by L",
+   "observed": "ANCHOR",
+   "assessment": "not run (anchor not unique)"
+  },
+  {
+   "id": "T03",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T04",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T05",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T06",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T07",
+   "predicted": "caught by S",
+   "observed": "caught by S",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T08",
+   "predicted": "caught by S",
+   "observed": "caught by S",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T09",
+   "predicted": "caught by D, E, P and others",
+   "observed": "caught by D,E,F,G,L,M,O",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T10",
+   "predicted": "not caught by exit code; the J log replay differs",
+   "observed": "not caught; log differs",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T11",
+   "predicted": "caught by S",
+   "observed": "caught by S",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T12",
+   "predicted": "caught by G",
+   "observed": "not caught",
+   "assessment": "MISSED"
+  },
+  {
+   "id": "P01",
+   "predicted": "caught by C",
+   "observed": "caught by C",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P02",
+   "predicted": "caught by C",
+   "observed": "caught by C",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P03",
+   "predicted": "caught by C",
+   "observed": "not caught",
+   "assessment": "MISSED"
+  },
+  {
+   "id": "P04",
+   "predicted": "caught by D",
+   "observed": "not caught",
+   "assessment": "MISSED"
+  },
+  {
+   "id": "P05",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P06",
+   "predicted": "caught by D",
+   "observed": "caught by D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P07",
+   "predicted": "caught by D",
+   "observed": "caught by D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P08",
+   "predicted": "caught by C or D",
+   "observed": "caught by C,D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P09",
+   "predicted": "caught by C or E",
+   "observed": "caught by C",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P10",
+   "predicted": "not caught",
+   "observed": "ANCHOR",
+   "assessment": "not run (anchor not unique)"
+  },
+  {
+   "id": "R01",
+   "predicted": "caught",
+   "observed": "caught by D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R02",
+   "predicted": "caught",
+   "observed": "caught by D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R03",
+   "predicted": "caught",
+   "observed": "caught by C",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R04",
+   "predicted": "caught",
+   "observed": "caught by C",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R05",
+   "predicted": "caught",
+   "observed": "caught by E",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R06",
+   "predicted": "caught",
+   "observed": "caught by J",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R07",
+   "predicted": "caught",
+   "observed": "caught by A",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R08",
+   "predicted": "caught",
+   "observed": "caught by H",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R09",
+   "predicted": "caught",
+   "observed": "caught by N",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "R10",
+   "predicted": "caught",
+   "observed": "caught by D",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "P10b",
+   "predicted": "not caught",
+   "observed": "caught by D",
+   "assessment": "MISSED"
+  },
+  {
+   "id": "T02a2",
+   "predicted": "not caught",
+   "observed": "not caught",
+   "assessment": "as predicted"
+  },
+  {
+   "id": "T02b2",
+   "predicted": "caught by L",
+   "observed": "caught by L",
+   "assessment": "as predicted"
+  }
+ ]
+}

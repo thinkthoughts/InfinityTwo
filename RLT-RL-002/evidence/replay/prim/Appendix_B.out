@@ -1,0 +1,24 @@
+==============================================================================
+APPENDIX B — STRUCTURAL FLOW AND RELATIONAL ARITHMETIC : PROTOCOL SUITE
+==============================================================================
+  [B.1] PASS  rev(rev(m)) restores structure of m (involution)
+  [B.1] PASS  rev(m) differs from m (fixed-point-free)
+  [B.1] PASS  Lysis conserves all units (none deleted)
+  [B.1] PASS  Exactly one aligned pair and one residual for this stream
+  [B.2] PASS  State mutation is structurally forbidden (immutability)
+  [B.2] PASS  Composition preserves the exact resident sectors
+  [B.3] PASS  Sum law r(a⊕b) = r(a)+r(b)+1 holds (2,1 -> 4)
+  [B.3] PASS  Subtraction conserves units (6 = 2 residual + 2 pairs)
+  [B.4] PASS  Division classifies 12 as 3 blocks of 4, remainder 0
+  [B.4] PASS  Ratio 2:3 equals 4:6 by bounded cross-accumulation
+  [B.4] PASS  Ratio comparison beyond capacity is undefined (rejected)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix B): 11/11 structural checks passed.
+Key quantitative confirmations against the proof's own assertions:
+  • Reversal is a fixed-point-free involution: rev(rev(m)) restores m (Thm 11.1).
+  • Lysis and subtraction conserve every unit; none is deleted (Thms 13.1, 18.5).
+  • Immutability is structural: sectors cannot be reassigned (Prop 14.1).
+  • Signed sum law r(a⊕b) = r(a)+r(b)+1 verified by intercession count (Thm 18.3).
+  • Division is classification (12 = 3×4, rem 0); ratio uses bounded cross-accumulation,
+    rejecting comparisons beyond capacity (Thm 20.3, Def 21.2).
+==============================================================================

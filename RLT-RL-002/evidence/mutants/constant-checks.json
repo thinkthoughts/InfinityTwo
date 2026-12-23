@@ -1,0 +1,96 @@
+{
+ "Appendix A": {
+  "checks": 10,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix B": {
+  "checks": 11,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix C": {
+  "checks": 10,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix D": {
+  "checks": 9,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix E": {
+  "checks": 14,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix F": {
+  "checks": 15,
+  "constant_true": 1,
+  "descriptions": [
+   "'Four extreme points \u21d2 linear symmetry group order at most eight'"
+  ]
+ },
+ "Appendix G": {
+  "checks": 15,
+  "constant_true": 1,
+  "descriptions": [
+   "'Cross-sector blocks vanish identically (double-containment cancellation)'"
+  ]
+ },
+ "Appendix H": {
+  "checks": 17,
+  "constant_true": 2,
+  "descriptions": [
+   "'Vertex strength carries the containment factor \u03ba = s'",
+   "'Bare vertex is order unity: \u03ba/s = 1 (no universal small coupling)'"
+  ]
+ },
+ "Appendix I": {
+  "checks": 17,
+  "constant_true": 1,
+  "descriptions": [
+   "'Rotation is unitary inside the band (a_\u03c9\u00b2+b_\u03c9\u00b2=1)'"
+  ]
+ },
+ "Appendix J": {
+  "checks": 22,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix K": {
+  "checks": 18,
+  "constant_true": 1,
+  "descriptions": [
+   "'Time-reversal is the pair conjugation (velocity flip)'"
+  ]
+ },
+ "Appendix L": {
+  "checks": 15,
+  "constant_true": 1,
+  "descriptions": [
+   "'Density theorem caps curvature at bending density six'"
+  ]
+ },
+ "Appendix M": {
+  "checks": 12,
+  "constant_true": 0,
+  "descriptions": []
+ },
+ "Appendix N": {
+  "checks": 15,
+  "constant_true": 3,
+  "descriptions": [
+   "'Bound (i) density: occupancy per pair-site \u2264 1 (exclusion count)'",
+   "'Bound (iii) vorticity: per-triangle holonomy \u2264 half-turn (compact direction)'",
+   "'All three bounds constitutional: hold before dynamics, cannot be breached'"
+  ]
+ },
+ "Appendix O": {
+  "checks": 11,
+  "constant_true": 1,
+  "descriptions": [
+   "'Every dependency chain terminates (acyclic finite DAG, no infinite descent)'"
+  ]
+ }
+}

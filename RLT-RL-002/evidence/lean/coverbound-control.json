@@ -1,0 +1,51 @@
+{
+ "export_sha256": "4a94b1a7c0d3553f061d6cecab2b9f86249c5ba3d876edaa5d20e1edade069e3",
+ "records": 5040,
+ "engines": {
+  "oxilean": {
+   "status": "completed",
+   "counts": {
+    "PASS": 5039,
+    "FAIL": 1
+   },
+   "wall": 2.67,
+   "nonpass": [
+    [
+     "CoverBound.cover_bound",
+     "FAIL",
+     "TypeMismatch { expected: Pi(Implicit, Name(Str(Name(Anonymous), \"m\")), Const(Name(Str(Name(Anonymous), \"Nat\")), []), Pi(Default, Name(Str(Name(Anonymo"
+    ]
+   ]
+  },
+  "nanoda": {
+   "status": "completed",
+   "counts": {
+    "PASS": 5039,
+    "FAIL": 1
+   },
+   "wall": 1.051,
+   "nonpass": [
+    [
+     "CoverBound.cover_bound",
+     "FAIL",
+     "CoverBound.cover_bound: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1006]"
+    ]
+   ]
+  },
+  "nanoda-patched-candidate": {
+   "status": "completed",
+   "counts": {
+    "PASS": 5039,
+    "FAIL": 1
+   },
+   "wall": 1.097,
+   "nonpass": [
+    [
+     "CoverBound.cover_bound",
+     "FAIL",
+     "CoverBound.cover_bound: assertion failed: self.def_eq(u, v) [nanoda_lib/src/tc.rs:1022]"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,20 @@
+==============================================================================
+APPENDIX D — RELATIONAL GEOMETRY : PROTOCOL SUITE
+==============================================================================
+  [D.1] PASS  Valence profile: bare 3, interior 5, penultimate 4, terminal 2 (N=4..7)
+  [D.2] PASS  Triangle census = 4N+1 for N=4..9 [17, 21, 25, 29, 33, 37]
+  [D.3] PASS  Circulation rank = 3N+1 for N=4..9 [13, 16, 19, 22, 25, 28]
+  [D.3] PASS  Independent triangle count equals circulation rank (generation)
+  [D.4] PASS  Interior balls |B(r)| = 4r+2 at r=1..6 [6, 10, 14, 18, 22, 26]
+  [D.4] PASS  Bending density is exactly six per interior content
+  [D.5] PASS  Sequential shell law |Sh(r)| = 4r-2 within the window (P=4 gives [6, 10, 14, 18, 22])
+  [D.5] PASS  Sequential shells plateau at 4P+8 beyond the window (P=4,6,8)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix D): 8/8 structural checks passed.
+Key quantitative confirmations against the proof's own assertions:
+  • Valence profile: interior 5, terminal 2 (Thm 26.4).
+  • Triangle census = 4N+1 at N=4..9 (Thm 28.3).
+  • Circulation rank = 3N+1 (13,16,19,22,25,28); triangles generate all (Thm 29.2, 29.4).
+  • Metric balls |B(r)| = 4r+2 (6,10,14,18,22,26); bending density six (Thm 30.2, 34.1).
+  • Sequential shells plateau at 4P+8 beyond the window (Thm 36.2).
+==============================================================================

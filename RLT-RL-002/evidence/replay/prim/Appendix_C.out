@@ -1,0 +1,21 @@
+==============================================================================
+APPENDIX C — SOLVED STATE, OPERATOR, AND BINDING CONSTANT : PROTOCOL SUITE
+==============================================================================
+  [C.1] PASS  Exactly n pairings completed at each depth n (all N tested)
+  [C.1] PASS  Exactly one residual (the frontier) at every depth
+  [C.1] PASS  Closed structure carries exactly one residual singleton u_N
+  [C.2] PASS  Operator is symmetric (self-adjoint rendering of pair-symmetry)
+  [C.2] PASS  Off-diagonal weights uniform at radius one (single Between act)
+  [C.2] PASS  Kernel is one-dimensional (aligned totality = invariant direction)
+  [C.3] PASS  s = (√5−1)/2 satisfies s²+s−1 = 0 exactly (both parts vanish)
+  [C.3] PASS  No rational p:q solves the sector equation (search q≤2000)
+  [C.4] PASS  Fibonacci defect F_k²+F_k F_{k+1}−F_{k+1}² = ±1 for k=1..25
+  [C.4] PASS  Bracket sign alternates (enclosure from both sides)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix C): 10/10 structural checks passed.
+Key quantitative confirmations against the proof's own assertions:
+  • Pacing: exactly n pairings and one residual singleton at each depth (Thm 22.2–22.3).
+  • Emergence: the operator is symmetric, uniform, radius-one, with 1-D kernel (Thm 24.4).
+  • Sector equation s²+s=1 holds for s=(√5−1)/2; no rational root exists (Thm 25.1–25.2).
+  • Fibonacci brackets enclose the datum with defect exactly ±1, alternating (Thm 25.3).
+==============================================================================

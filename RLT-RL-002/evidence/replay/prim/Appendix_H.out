@@ -1,0 +1,27 @@
+==============================================================================
+APPENDIX H — INTERACTION AND GAUGE STRUCTURE : PROTOCOL SUITE
+==============================================================================
+  [H.1] PASS  [L,C] = 0 on single descents (N=4,5,6)
+  [H.1] PASS  [L,C] = 0 on the dressed junction composite of two depth-5 descents
+  [H.1] PASS  Linear exchange between sectors is therefore forbidden
+  [H.2] PASS  Joint invariant conserved < 4e-6 over 50000 stages (rel 1.9e-6)
+  [H.2] PASS  Metric-sector energy genuinely varies (exchange is real)
+  [H.2] PASS  Vertex is even × odd² (linear in even, quadratic in odd)
+  [H.2] PASS  Vertex strength carries the containment factor κ = s
+  [H.3] PASS  Running law log-log slope ≈ −1/2 (measured -0.500)
+  [H.3] PASS  g_eff·√M → ρ√2 = 0.8740 (measured 0.8740)
+  [H.3] PASS  Effective strength ≈ 0.276, 0.0874, 0.0276 at M = 10, 100, 1000
+  [H.3] PASS  Bare vertex is order unity: κ/s = 1 (no universal small coupling)
+  [H.4] PASS  Direction family is abelian (symbolic)
+  [H.4] PASS  Charge conjugation = half-turn (−1,0), order two
+  [H.4] PASS  Triangle Smith invariant factors all one; rank 3N+1 [13, 19, 25]
+  [H.4] PASS  Circuit holonomy invariant under gauge transformation (telescoping)
+  [H.4] PASS  Flatness is pure gauge: pure-gauge config has trivial holonomy
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix H): 16/16 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Sector protection: [L,C]=0 on descents and the junction composite (Thm 48.1).
+  • Forced vertex even×odd², κ=s; joint invariant conserved, metric energy varies (Thm 48.2).
+  • Running law g_eff = s√2/√M: slope −1/2, prefactor ρ√2 = 0.8740 (Thm 48.3–48.4).
+  • Triangle field: abelian; Smith factors all one; flatness = pure gauge (Thm 49.1–49.3).
+==============================================================================

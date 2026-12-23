@@ -1,0 +1,34 @@
+==============================================================================
+APPENDIX J — CAPACITY, ENTROPY, AND EMISSION : PROTOCOL SUITE
+==============================================================================
+  [J.1] PASS  Boundary law |B(r)|−|B(P+2)| = (r−(P+2))(4P+8) for P=4,6,8
+  [J.1] PASS  d=1 site census sites(r) = 2r+1 (r=1..19)
+  [J.1] PASS  d=2 site census sites(r) = (r−1)² on odd squares [9, 25, 49, 81, 121, 169]
+  [J.1] PASS  Root law r_min = ⌈(M−1)/2⌉ (d=1), 1+⌈√M⌉ (d=2): closed forms
+  [J.1] PASS  r_min ∝ M^(1/d): d=1 scales ~4×, d=2 scales ~2× for 4× content
+  [J.2] PASS  Pascal recurrence Ω(S,M)=Ω(S−1,M−1)+Ω(S−1,M) (S≤29)
+  [J.2] PASS  Product identity Ω(S,M)·M!·(S−M)! = S! (S≤19)
+  [J.2] PASS  Complement symmetry Ω(S,M)=Ω(S,S−M) (S≤24)
+  [J.2] PASS  Ratio law (M+1)Ω(S,M+1)=(S−M)Ω(S,M) (S≤39)
+  [J.3] PASS  Even S: unique maximum at half-filling
+  [J.3] PASS  Odd S: twin equal maxima at the two middle fillings (parity)
+  [J.3] PASS  Census strictly rises to the middle and falls after (unimodal)
+  [J.3] PASS  Zero-entropy core Ω(S,S)=1; no over-occupancy Ω(S,S+1)=0
+  [J.3] PASS  Holographic factorization: total = 1 × Ω(boundary) (all freedom on edge)
+  [J.4] PASS  No absorption: Ω(S,S+1)=0 (saturated region cannot register arrival)
+  [J.4] PASS  Gauge frequencies √(2s+2),√(3s+2),√(4s+2) ≈ 1.799,1.963,2.115
+  [J.4] PASS  Metric band top √(8s) = 2.224 ≈ 2.224
+  [J.4] PASS  All sum/doubled lines (3.598..4.230) above band top: evanescent
+  [J.4] PASS  Difference lines ≈ 0.152,0.164,0.316 within band: propagating
+  [J.4] PASS  Half-angle identity a_t² = (1+a_2t)/2 (static imprint)
+  [J.4] PASS  Double-angle law (a,b)² = (a²−b², 2ab) (sum lines)
+  [J.4] PASS  Product-to-sum identity (difference beat = radiation)
+------------------------------------------------------------------------------
+TERMINAL SUMMARY (Appendix J): 22/22 structural checks passed.
+Key confirmations against the proof's own assertions:
+  • Boundary law and site censuses 2r+1, (r−1)²; root law r_min ∝ M^(1/d) (Thm 51.1,52.2,52.3).
+  • Census laws Pascal/product/symmetry/ratio; parity-split unimodality; Ω(S,S)=1 (Thm 53.1–53.3).
+  • No absorption Ω(S,S+1)=0; holographic factorization; entropy is a boundary census.
+  • Emission: sum lines above band (evanescent); difference lines 0.152,0.164,0.316 within band
+    (propagating beat); half-angle, double-angle, product-to-sum identities (Thm 54.1–54.3).
+==============================================================================

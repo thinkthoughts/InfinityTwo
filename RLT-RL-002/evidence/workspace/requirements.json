@@ -1,0 +1,523 @@
+{
+  "requirements": [
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program A_envelope reproduces its published log"
+      },
+      "id": "RP-3SAT-A_envelope",
+      "mandatory": true,
+      "source": "requirements.tsv:2",
+      "title": "3sat program A_envelope reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program B_reversal reproduces its published log"
+      },
+      "id": "RP-3SAT-B_reversal",
+      "mandatory": true,
+      "source": "requirements.tsv:3",
+      "title": "3sat program B_reversal reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program C_solved_state reproduces its published log"
+      },
+      "id": "RP-3SAT-C_solved_state",
+      "mandatory": true,
+      "source": "requirements.tsv:4",
+      "title": "3sat program C_solved_state reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program D_instance1 reproduces its published log"
+      },
+      "id": "RP-3SAT-D_instance1",
+      "mandatory": true,
+      "source": "requirements.tsv:5",
+      "title": "3sat program D_instance1 reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program E_instance2 reproduces its published log"
+      },
+      "id": "RP-3SAT-E_instance2",
+      "mandatory": true,
+      "source": "requirements.tsv:6",
+      "title": "3sat program E_instance2 reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program F_generation reproduces its published log"
+      },
+      "id": "RP-3SAT-F_generation",
+      "mandatory": true,
+      "source": "requirements.tsv:7",
+      "title": "3sat program F_generation reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program G_comparison reproduces its published log"
+      },
+      "id": "RP-3SAT-G_comparison",
+      "mandatory": true,
+      "source": "requirements.tsv:8",
+      "title": "3sat program G_comparison reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program H_mutation_audit reproduces its published log"
+      },
+      "id": "RP-3SAT-H_mutation_audit",
+      "mandatory": true,
+      "source": "requirements.tsv:9",
+      "title": "3sat program H_mutation_audit reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program I_production reproduces its published log"
+      },
+      "id": "RP-3SAT-I_production",
+      "mandatory": true,
+      "source": "requirements.tsv:10",
+      "title": "3sat program I_production reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program J_adversarial reproduces its published log"
+      },
+      "id": "RP-3SAT-J_adversarial",
+      "mandatory": true,
+      "source": "requirements.tsv:11",
+      "title": "3sat program J_adversarial reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program L_comparison reproduces its published log"
+      },
+      "id": "RP-3SAT-L_comparison",
+      "mandatory": true,
+      "source": "requirements.tsv:12",
+      "title": "3sat program L_comparison reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program M_residence reproduces its published log"
+      },
+      "id": "RP-3SAT-M_residence",
+      "mandatory": true,
+      "source": "requirements.tsv:13",
+      "title": "3sat program M_residence reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program N_distinguish reproduces its published log"
+      },
+      "id": "RP-3SAT-N_distinguish",
+      "mandatory": true,
+      "source": "requirements.tsv:14",
+      "title": "3sat program N_distinguish reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program O_assertion reproduces its published log"
+      },
+      "id": "RP-3SAT-O_assertion",
+      "mandatory": true,
+      "source": "requirements.tsv:15",
+      "title": "3sat program O_assertion reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program P_scaling reproduces its published log"
+      },
+      "id": "RP-3SAT-P_scaling",
+      "mandatory": true,
+      "source": "requirements.tsv:16",
+      "title": "3sat program P_scaling reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program Q_benchmark reproduces its published log"
+      },
+      "id": "RP-3SAT-Q_benchmark",
+      "mandatory": true,
+      "source": "requirements.tsv:17",
+      "title": "3sat program Q_benchmark reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program R_worked reproduces its published log"
+      },
+      "id": "RP-3SAT-R_worked",
+      "mandatory": true,
+      "source": "requirements.tsv:18",
+      "title": "3sat program R_worked reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "3sat",
+        "Requirement": "3sat program S_lighthouse reproduces its published log"
+      },
+      "id": "RP-3SAT-S_lighthouse",
+      "mandatory": true,
+      "source": "requirements.tsv:19",
+      "title": "3sat program S_lighthouse reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix A reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_A",
+      "mandatory": true,
+      "source": "requirements.tsv:25",
+      "title": "primitive program Appendix A reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix B reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_B",
+      "mandatory": true,
+      "source": "requirements.tsv:26",
+      "title": "primitive program Appendix B reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix C reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_C",
+      "mandatory": true,
+      "source": "requirements.tsv:27",
+      "title": "primitive program Appendix C reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix D reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_D",
+      "mandatory": true,
+      "source": "requirements.tsv:28",
+      "title": "primitive program Appendix D reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix E reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_E",
+      "mandatory": true,
+      "source": "requirements.tsv:29",
+      "title": "primitive program Appendix E reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix F reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_F",
+      "mandatory": true,
+      "source": "requirements.tsv:30",
+      "title": "primitive program Appendix F reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix G reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_G",
+      "mandatory": true,
+      "source": "requirements.tsv:31",
+      "title": "primitive program Appendix G reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix H reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_H",
+      "mandatory": true,
+      "source": "requirements.tsv:32",
+      "title": "primitive program Appendix H reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix I reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_I",
+      "mandatory": true,
+      "source": "requirements.tsv:33",
+      "title": "primitive program Appendix I reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix J reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_J",
+      "mandatory": true,
+      "source": "requirements.tsv:34",
+      "title": "primitive program Appendix J reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix K reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_K",
+      "mandatory": true,
+      "source": "requirements.tsv:35",
+      "title": "primitive program Appendix K reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix L reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_L",
+      "mandatory": true,
+      "source": "requirements.tsv:36",
+      "title": "primitive program Appendix L reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix M reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_M",
+      "mandatory": true,
+      "source": "requirements.tsv:37",
+      "title": "primitive program Appendix M reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "primitive",
+        "Requirement": "primitive program Appendix N reproduces its published log"
+      },
+      "id": "RP-PRIMITIVE-Appendix_N",
+      "mandatory": true,
+      "source": "requirements.tsv:38",
+      "title": "primitive program Appendix N reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "pvnp",
+        "Requirement": "pvnp program A_precedence reproduces its published log"
+      },
+      "id": "RP-PVNP-A_precedence",
+      "mandatory": true,
+      "source": "requirements.tsv:20",
+      "title": "pvnp program A_precedence reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "pvnp",
+        "Requirement": "pvnp program B_address reproduces its published log"
+      },
+      "id": "RP-PVNP-B_address",
+      "mandatory": true,
+      "source": "requirements.tsv:21",
+      "title": "pvnp program B_address reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "pvnp",
+        "Requirement": "pvnp program C_reading reproduces its published log"
+      },
+      "id": "RP-PVNP-C_reading",
+      "mandatory": true,
+      "source": "requirements.tsv:22",
+      "title": "pvnp program C_reading reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "pvnp",
+        "Requirement": "pvnp program D_boundary reproduces its published log"
+      },
+      "id": "RP-PVNP-D_boundary",
+      "mandatory": true,
+      "source": "requirements.tsv:23",
+      "title": "pvnp program D_boundary reproduces its published log",
+      "verification": "semantic"
+    },
+    {
+      "acceptance": "byte-identical, or different only by a registered rule (timings)",
+      "fields": {
+        "Acceptance": "byte-identical, or different only by a registered rule (timings)",
+        "Level": "MUST",
+        "Part": "pvnp",
+        "Requirement": "pvnp program E_surplus reproduces its published log"
+      },
+      "id": "RP-PVNP-E_surplus",
+      "mandatory": true,
+      "source": "requirements.tsv:24",
+      "title": "pvnp program E_surplus reproduces its published log",
+      "verification": "semantic"
+    }
+  ],
+  "schema": "rlt-rv/requirements/v1"
+}
