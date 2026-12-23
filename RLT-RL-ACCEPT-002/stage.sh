@@ -53,7 +53,21 @@ e-et7)
   rltclone; (cd "$W/rlt" && python3 "$E/tools/et7.py" . "$RL_RLT_EXE" "$R/RLT-RL-001C/evidence/rlt-library.json" tests/rl001e-et7) > "$W/et7.json" 2> "$W/et7.log"
   cmp2 et7 "$E/evidence/et7/et7.json" "$W/et7.json"; fin;;
 r-reproduce)
-  RL_SKIP_H=1 sh "$F/reproduce.sh" "$W/out" > "$W/repro.txt" 2>&1; grep -q "^REPRODUCE=SAME" "$W/repro.txt" || ok=1; tail -20 "$W/repro.txt"; fin;;
+  # RL_SKIP_H=1 leaves 3SAT Appendix H out of the replay (r-ws replays it). reproduce.sh then reports H as its only replay
+  # difference; that one difference is accepted when the fresh replay indeed lacks H and every other comparison is same.
+  RL_SKIP_H=1 sh "$F/reproduce.sh" "$W/out" > "$W/repro.txt" 2>&1; tail -20 "$W/repro.txt"
+  python3 -I - "$W/repro.txt" "$W/out/rp-3sat/replay.json" <<'PY' || ok=1
+import json, sys
+rows = [json.loads(l) for l in open(sys.argv[1]) if l.startswith('{"kind"')]
+skipped = "H_mutation_audit" not in json.load(open(sys.argv[2]))["programs"]
+bad = [r for r in rows if not r["same"] and not (r["kind"] == "replay" and r["differences"] == ["H_mutation_audit"] and skipped)]
+l2 = any(l.startswith("L-2 export digest same") for l in open(sys.argv[1]))
+rp = [json.loads(l) for l in open(sys.argv[1]) if l.startswith('{"export_sha256"')]
+l2 = l2 and len(rp) == 1 and all(v["all_pass"] for v in rp[0]["export"].values()) and all(v["rejected_exactly_target"] for v in rp[0]["control"].values())
+print(f"comparisons {len(rows)}, H left to r-ws: {skipped}, other differences {len(bad)}, L-2 digest and replay same: {l2}")
+sys.exit(bool(bad) or len(rows) != 9 or not l2)
+PY
+  fin;;
 r-mutants2)
   archives; python3 -I "$F/tools/mutate2.py" "$F/mutants/mutants.json" "$W/mutants2.json" "$S/archives.json" > "$W/mutants2.log" 2>&1
   cmp2 mutants2 "$F/evidence/mutants2/mutants2.json" "$W/mutants2.json"; fin;;
