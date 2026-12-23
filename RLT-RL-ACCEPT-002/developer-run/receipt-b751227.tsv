@@ -1,0 +1,15 @@
+stage	result	bound	wall_s	peak_process_rss_anon_mib
+seal	SAME	EXIT_0	73.5	109.8
+e-reproduce	NOT_RUN	-	-	-
+e-lean	NOT_RUN	-	-	-
+e-reporter	NOT_RUN	-	-	-
+e-et7	NOT_RUN	-	-	-
+r-reproduce	SAME	EXIT_0	3403.2	1366.7
+r-mutants2	NOT_RUN	-	-	-
+r-hmatrix	NOT_RUN	-	-	-
+r-lean	NOT_RUN	-	-	-
+r-diff	NOT_RUN	-	-	-
+r-a8	NOT_RUN	-	-	-
+r-ws	NOT_RUN	-	-	-
+disk_used	260M
+candidate	b751227c967d13c83be0dd2bb23e0a1274b931d0

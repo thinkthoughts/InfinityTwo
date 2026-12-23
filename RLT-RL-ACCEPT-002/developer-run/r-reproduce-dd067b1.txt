@@ -1,0 +1,13 @@
+{"kind": "replay", "differences": ["H_mutation_audit"], "same": false}
+{"kind": "replay", "differences": [], "same": true}
+{"kind": "replay", "differences": [], "same": true}
+{"kind": "replay", "differences": [], "same": true}
+{"kind": "mutants", "differences": [], "same": true}
+{"kind": "cost", "differences": [], "same": true}
+{"kind": "explore", "differences": [], "same": true}
+{"kind": "tseitin", "differences": [], "same": true}
+{"kind": "lean", "differences": [], "same": true}
+L-2 export digest same
+{"export_sha256": "f4bc6cdb36a246229f249d3d73b67b65208faf9af5f3e0312662684b813ae5bb", "records": 5040, "export": {"oxilean": {"status": "completed", "all_pass": true}, "nanoda": {"status": "completed", "all_pass": true}, "nanoda-patched-candidate": {"status": "completed", "all_pass": true}}, "control": {"oxilean": {"status": "completed", "rejected_exactly_target": true}, "nanoda": {"status": "completed", "rejected_exactly_target": true}, "nanoda-patched-candidate": {"status": "completed", "rejected_exactly_target": true}}}
+work directory: /home/claude/work/dev/out/r-reproduce/out
+REPRODUCE=DIFFERENT

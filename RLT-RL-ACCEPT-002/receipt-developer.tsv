@@ -1,0 +1,20 @@
+# Developer acceptance receipt, 2026-12-23. Stages 1-12 ran on dd067b1; seal and r-reproduce were rerun on b751227, whose only
+# change is the r-reproduce decision (git diff dd067b1 b751227 touches only that case block of stage.sh and SHA256SUMS).
+# Run from fresh clones of the git bundle; toolchains and engines supplied by path; four groups, at most three at a time.
+candidate	stage	result	bound	wall_s	peak_process_rss_anon_mib
+dd067b1	seal	SAME	EXIT_0	20.1	110.5
+dd067b1	e-reproduce	SAME	EXIT_0	4.5	107.0
+dd067b1	e-lean	SAME	EXIT_0	91.4	632.3
+dd067b1	e-reporter	SAME	EXIT_0	300.5	895.8
+dd067b1	e-et7	SAME	EXIT_0	2142.6	895.8
+dd067b1	r-mutants2	SAME	EXIT_0	2860.8	201.0
+dd067b1	r-hmatrix	SAME	EXIT_0	1192.3	2296.7
+dd067b1	r-lean	SAME	EXIT_0	133.6	654.8
+dd067b1	r-diff	SAME	EXIT_0	163.0	612.2
+dd067b1	r-a8	SAME	EXIT_0	30.2	26.3
+dd067b1	r-ws	SAME	EXIT_0	1389.6	2276.9
+dd067b1	r-reproduce	DIFFERENT	EXIT_0	3157.3	1366.8 (superseded)
+b751227	seal	SAME	EXIT_0	73.5	109.8
+b751227	r-reproduce	SAME	EXIT_0	3403.2	1366.7
+disk_used	934M + 260M
+result	every stage SAME on the candidate that holds it

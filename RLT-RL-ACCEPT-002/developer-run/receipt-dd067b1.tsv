@@ -1,0 +1,15 @@
+stage	result	bound	wall_s	peak_process_rss_anon_mib
+seal	SAME	EXIT_0	20.1	110.5
+e-reproduce	SAME	EXIT_0	4.5	107.0
+e-lean	SAME	EXIT_0	91.4	632.3
+e-reporter	SAME	EXIT_0	300.5	895.8
+e-et7	SAME	EXIT_0	2142.6	895.8
+r-reproduce	DIFFERENT	EXIT_0	3157.3	1366.8
+r-mutants2	SAME	EXIT_0	2860.8	201.0
+r-hmatrix	SAME	EXIT_0	1192.3	2296.7
+r-lean	SAME	EXIT_0	133.6	654.8
+r-diff	SAME	EXIT_0	163.0	612.2
+r-a8	SAME	EXIT_0	30.2	26.3
+r-ws	SAME	EXIT_0	1389.6	2276.9
+disk_used	934M
+candidate	dd067b12bc99e9230f85a2a30ad32bd7456d71ed
