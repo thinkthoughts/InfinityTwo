@@ -185,7 +185,7 @@ static u64 L_consult, L_chosen, L_forced, L_branches, L_closures, L_emitted, L_d
 static int **sidx; static int *sidxn;
 typedef struct { M fixed, value; u64 *live; signed char *want; int nwant; } Frame;
 static size_t frame_bytes(void) { return LW * 8 + n; }
-static u64 peak_elems, cur_elems;   /* summed container elements held in all frames, H-7 */
+static u64 peak_elems, cur_elems;   /* summed container elements held in all frames, H-7: exact recount over the stack and the current frame at each step (cur_elems unused since correction C-1) */
 static int livecount(u64 *l) { int c = 0; for (int i = 0; i < LW; i++) c += __builtin_popcountll(l[i]); return c; }
 enum { DISCH, MATCHED, FORCING, OPEN };
 static int classify(int i, M fixed, M value) {
@@ -224,16 +224,17 @@ static int run_dpll(void) {
   hsum = hxor = hcount = 0; enum_symbols = 0; char wit[260]; int sat = 0;
   if (!opened) { L_closures++; goto done; }
   stack[sp].fixed = z; stack[sp].value = z; stack[sp].live = live0; stack[sp].want = want0; stack[sp].nwant = nw0; sp++;
-  cur_elems = livecount(live0) + nw0; peak_elems = cur_elems;
+  cur_elems = livecount(live0) + nw0; peak_elems = cur_elems; /* initial frame */
   while (sp) {
     if ((u64)sp > L_maxdepth) L_maxdepth = sp;
+    { u64 tot = 0; for (int k = 0; k < sp; k++) tot += livecount(stack[k].live) + stack[k].nwant; if (tot > peak_elems) peak_elems = tot; }
     Frame fr = stack[--sp];
     cur_elems -= livecount(fr.live) + fr.nwant;
     /* live = set(live); forcing = dict(forcing): copies */
     u64 *live = xalloc(LW * 8); memcpy(live, fr.live, LW * 8); CHE(livecount(fr.live));
     signed char *want = xalloc(n); memcpy(want, fr.want, n); int nwant = fr.nwant; CHE(nwant);
     xfree(fr.live, LW * 8); xfree(fr.want, n);
-    cur_elems += livecount(live) + nwant; if (cur_elems > peak_elems) peak_elems = cur_elems;
+    cur_elems += livecount(live) + nwant;
     M fixed = fr.fixed, value = fr.value; int closed = 0;
     while (nwant) {
       int q = -1; for (int v = 0; v < n; v++) { CHE(1); if (want[v] >= 0) { q = v; break; } } /* min over keys */
@@ -243,6 +244,7 @@ static int run_dpll(void) {
       L_forced++;
       if (!reclassify(q, live, want, &nwant, fixed, value)) { closed = 1; break; } }
     cur_elems -= 0;
+    { u64 tot = livecount(live) + nwant; for (int k = 0; k < sp; k++) tot += livecount(stack[k].live) + stack[k].nwant; if (tot > peak_elems) peak_elems = tot; }
     if (closed) { L_closures++; if (meq(fixed, full)) L_discarded++; cur_elems -= livecount(live) + nwant; xfree(live, LW * 8); xfree(want, n); continue; }
     if (meq(fixed, full)) {
       L_emitted++; hadd(value); enum_symbols += n; CHE(n);
@@ -253,12 +255,13 @@ static int run_dpll(void) {
       continue; }
     int q = -1; for (int v = 0; v < n; v++) { CHE(1); if (!mtest(fixed, v)) { q = v; break; } }
     L_branches++; L_chosen++;
+    { u64 tot = livecount(live) + nwant; for (int k = 0; k < sp; k++) tot += livecount(stack[k].live) + stack[k].nwant; if (tot > peak_elems) peak_elems = tot; }
     for (int o = 0; o < 2; o++) {
       M cf = mor(fixed, mbit(q)); M cv = o == 0 ? mor(value, mbit(q)) : value;
       u64 *cl = xalloc(LW * 8); memcpy(cl, live, LW * 8); CHE(livecount(live));
       signed char *cw = xalloc(n); memset(cw, -1, n); int cn = 0;
       if (reclassify(q, cl, cw, &cn, cf, cv)) { stack[sp].fixed = cf; stack[sp].value = cv; stack[sp].live = cl; stack[sp].want = cw; stack[sp].nwant = cn; sp++;
-        cur_elems += livecount(cl) + cn; if (cur_elems > peak_elems) peak_elems = cur_elems; }
+        cur_elems += livecount(cl) + cn; }
       else { L_closures++; if (meq(cf, full)) L_discarded++; xfree(cl, LW * 8); xfree(cw, n); } }
     cur_elems -= livecount(live) + nwant; xfree(live, LW * 8); xfree(want, n); }
 done:;
@@ -272,7 +275,7 @@ done:;
   printf("}\n"); return 0; }
 
 /* ============================================================ C-E1 */
-static u64 e_nodes; static u64 e_cubes; static B e_cnt;
+static u64 e_nodes; static u64 e_cubes; static B e_cnt; static Ch e_cnt_charge; static Cube e_first; static int e_have_first;
 static int lit_true(int l, M f, M v) { int x = abs(l) - 1; return mtest(f, x) && (mtest(v, x) == (l > 0)); }
 static int lit_false(int l, M f, M v) { int x = abs(l) - 1; return mtest(f, x) && (mtest(v, x) != (l > 0)); }
 static int do_enum_ce1;
@@ -280,14 +283,21 @@ static void ce1go(M f, M v) {
   e_nodes++; ch.unit++;
   for (int i = 0; i < m; i++) { int all = 1; for (int j = 0; j < clen[i]; j++) { CHE(1); if (!lit_false(lit[i][j], f, v)) { all = 0; break; } } if (all) return; }
   int first = -1; for (int i = 0; i < m; i++) { int s = 0; for (int j = 0; j < clen[i]; j++) { CHE(1); if (lit_true(lit[i][j], f, v)) { s = 1; break; } } if (!s) { first = i; break; } }
-  if (first < 0) { e_cubes++; Cube c = {f, v}; e_cnt = badd(e_cnt, bpow2(cube_free(c))); if (do_enum_ce1) read_region(c, 1); return; }
+  if (first < 0) { e_cubes++; if (!e_have_first) { e_first.f = f; e_first.v = v; e_have_first = 1; } if (do_enum_ce1) { /* correction C-2: store the cube; count and enumeration are separate phases */
+      if (ncubes == capcubes) { u64 nc = capcubes ? 2 * capcubes : 1024; Cube *p = realloc(cubes, nc * sizeof(Cube)); if (!p) { printf("{\"error\":\"OOM\"}\n"); exit(3); } cur_bytes += (nc - capcubes) * sizeof(Cube); cum_bytes += nc * sizeof(Cube); if (cur_bytes > peak_bytes) peak_bytes = cur_bytes; cubes = p; capcubes = nc; }
+      cubes[ncubes].f = f; cubes[ncubes].v = v; ncubes++; CHE(1); }
+    else { Cube c = {f, v}; Ch save = ch; e_cnt = badd(e_cnt, bpow2(cube_free(c))); e_cnt_charge.unit += ch.unit - save.unit; e_cnt_charge.logc += ch.logc - save.logc; e_cnt_charge.word += ch.word - save.word; ch = save; }
+    return; }
   int x = -1; for (int j = 0; j < clen[first]; j++) { CHE(1); int y = abs(lit[first][j]) - 1; if (!mtest(f, y)) { x = y; break; } }
   M b = mbit(x); ce1go(mor(f, b), mor(v, b)); ce1go(mor(f, b), v); }
 static int run_ce1(void) { M z; memset(&z, 0, sizeof z); e_cnt = bz(); do_enum_ce1 = getenv("MC_ENUM") != 0; hsum = hxor = hcount = 0; enum_symbols = 0;
-  ce1go(z, z); Ch c = ch_take();
+  ce1go(z, z); Ch c = ch_take(); Ch ck = e_cnt_charge, ce = {0, 0, 0};
+  if (do_enum_ce1) { for (u64 i = 0; i < ncubes; i++) e_cnt = badd(e_cnt, bpow2(cube_free(cubes[i]))); ck = ch_take();
+    for (u64 i = 0; i < ncubes; i++) read_region(cubes[i], 1); ce = ch_take(); }
+  char wit[260] = ""; if (e_have_first) word_of(e_first.v, wit);
   printf("{\"mode\":\"ce1\",\"n\":%d,\"m\":%d,\"nodes\":%llu,\"cubes\":%llu,\"rep_bits\":%llu,\"count\":\"", n, m, e_nodes, e_cubes, e_cubes * 2ULL * W * 64); bprint(stdout, e_cnt);
-  printf("\",\"sat\":%d,", e_cubes > 0); ch_print("charge_construct_and_count", c);
-  if (do_enum_ce1) printf(",\"enum_count\":%llu,\"enum_hsum\":\"%llx\",\"enum_hxor\":\"%llx\",\"enum_symbols\":%llu", hcount, hsum, hxor, enum_symbols);
+  printf("\",\"sat\":%d,", e_cubes > 0); if (e_cubes) printf("\"witness\":\"%s\",", wit); ch_print("charge_construct", c); printf(","); ch_print("charge_count", ck);
+  if (do_enum_ce1) { printf(",\"enum_count\":%llu,\"enum_hsum\":\"%llx\",\"enum_hxor\":\"%llx\",\"enum_symbols\":%llu,", hcount, hsum, hxor, enum_symbols); ch_print("charge_enum", ce); }
   printf("}\n"); return 0; }
 
 /* ============================================================ BDD */

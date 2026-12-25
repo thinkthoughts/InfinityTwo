@@ -1,0 +1,17 @@
+{"control":"K-2","pass":true,"detail":{"unit":10,"word":10,"expected":10}}
+{"control":"K-4-word","pass":true,"observed":[1,100,10000],"expected":[1,100,10000]}
+{"control":"K-4-log-mc","pass":true,"observed":65,"expected":65}
+{"control":"K-5","pass":true,"observed":37,"expected":37}
+{"control":"K-4-log-cint","pass":true,"observed":[128,12800,1280000],"expected":[128,12800,1280000]}
+{"control":"K-6","pass":true,"repo":"3SAT","head":"348d7a258546cbcd83fa00bd0e8013d37cedd1d5","pin":"348d7a258546cbcd83fa00bd0e8013d37cedd1d5","changes":""}
+{"control":"K-6","pass":true,"repo":"pvnp","head":"1c6810de094eb55497c94e315417175d88ae46fa","pin":"1c6810de094eb55497c94e315417175d88ae46fa","changes":""}
+{"control":"K-6","pass":true,"repo":"relational-lysis-primitive","head":"cded662d138f7c1e62d37df9da932cbfbdb7a03a","pin":"cded662d138f7c1e62d37df9da932cbfbdb7a03a","changes":""}
+{"control":"K-10","pass":true,"nonmodel":"REJECT 1 clauses falsified","model":"ACCEPT"}
+{"control":"K-11","pass":true,"good":["s VERIFIED"],"corrupted":["s NOT VERIFIED"],"kept_lemmas":7,"of":22}
+{"control":"K-12","pass":true,"observed":[["rejected"],["rejected"],["accepted",[[[1,1],[2,-1],[3,1]]]]]}
+{"control":"K-9","pass":true,"observed":1000000,"expected":1000000,"raw":{"0":{"cum_alloc_bytes":472,"alloc_calls":11},"100000":{"cum_alloc_bytes":1000472,"alloc_calls":11}}}
+{"control":"SHIM-BASELINE","pass":true,"baseline":{"cum_alloc_bytes":2622692,"alloc_calls":2678}}
+{"control":"K-1-baseline","pass":true,"line_events":117180,"construct_cpu_s":0.252784,"cubes":1029}
+{"control":"K-1","pass":true,"mutant":"T03","why":"A-4: enumeration of 2^n addresses written as 2 ** n","line_events":121279,"extra_line_events":4099,"threshold":4096,"construct_cpu_s":0.254887,"cubes":1029,"mc_half":"withdrawn as ill-posed (Amendment 002 Sec. 5)"}
+{"control":"K-1","pass":true,"mutant":"T04","why":"A-4: written as 1 << len(order)","line_events":121278,"extra_line_events":4098,"threshold":4096,"construct_cpu_s":0.220614,"cubes":1029,"mc_half":"withdrawn as ill-posed (Amendment 002 Sec. 5)"}
+{"control":"K-1","pass":true,"mutant":"T05","why":"A-4: the banned reader reached through globals()","line_events":256461,"extra_line_events":139281,"threshold":4096,"construct_cpu_s":0.267145,"cubes":1029,"mc_half":"withdrawn as ill-posed (Amendment 002 Sec. 5)"}

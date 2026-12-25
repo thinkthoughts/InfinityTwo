@@ -29,6 +29,12 @@ C_ENUM_MAX_MODELS = 50_000_000
 TRACE_PLAIN_MAX_S = 60
 
 I = [json.loads(l) for l in open(INSTF)]
+DONE = {}
+for _n in ("c", "py"):
+    _p = OUT / f"{_n}.jsonl"
+    if _p.exists():
+        for _l in open(_p):
+            _r = json.loads(_l); DONE[(_n, _r["id"], _r["method"], _r.get("mode", "c"))] = _r
 BYID = {d["id"]: d for d in I}
 
 
@@ -63,6 +69,10 @@ def run(cmd, env=None, tag="r"):
 
 
 def log(name, rec):
+    k = (name, rec["id"], rec["method"], rec.get("mode", "c"))
+    if k in DONE:
+        return
+    DONE[k] = rec
     with open(OUT / f"{name}.jsonl", "a") as f:
         f.write(json.dumps(rec, separators=(",", ":")) + "\n")
 
@@ -183,6 +193,13 @@ def st_c():
             # O-CNT first: gives the count that gates enumeration
             def go(method, args, env=None, key=None):
                 key = key or method
+                prior = DONE.get(("c", d["id"], method, "c"))
+                if prior is not None:
+                    if prior.get("measured", {}).get("class") in ("TIMEOUT", "OOM"):
+                        stopped[key] = d["id"]
+                    elif prior.get("class") == "BOUNDED" and "series stopped" in prior.get("reason", ""):
+                        stopped[key] = prior["reason"]
+                    return prior.get("result")
                 if stopped.get(key):
                     log("c", {"id": d["id"], "method": method, "class": "BOUNDED", "reason": f"series stopped at {stopped[key]}"}); return None
                 meas, res, err = run(args, env, tag="c")
@@ -228,7 +245,7 @@ def st_py(trace=False):
     jobs = {}
     for d in I:
         jobs.setdefault(series_key(d), []).append(d)
-    modes = ["profile", "lines", "tracemalloc", "shim"] if trace else ["plain"]
+    modes = (os.environ.get("TRACE_MODES", "profile,lines,tracemalloc,shim").split(",")) if trace else ["plain"]
     plain = {}
     if trace:
         for r in load("py"):
@@ -244,6 +261,13 @@ def st_py(trace=False):
             count = int(cn["count"]) if cn else None
             def go(method, args, env, mode):
                 key = method
+                prior = DONE.get(("py", d["id"], method, mode))
+                if prior is not None:
+                    if prior.get("measured", {}).get("class") in ("TIMEOUT", "OOM"):
+                        stopped[key] = d["id"]
+                    elif prior.get("class") == "BOUNDED" and "series stopped" in prior.get("reason", ""):
+                        stopped[key] = prior["reason"]
+                    return
                 if stopped.get(key):
                     log("py", {"id": d["id"], "method": method, "mode": mode, "class": "BOUNDED", "reason": f"series stopped at {stopped[key]}"}); return
                 if trace:
@@ -253,8 +277,11 @@ def st_py(trace=False):
                 e = dict(env)
                 if mode == "shim":
                     so = TMP / f"shim-{d['id']}-{method.replace(':', '_').replace('@', '_')}.json"
-                    e.update({"LD_PRELOAD": str(SHIM), "PYTHONMALLOC": "malloc", "SHIM_OUT": str(so)})
-                meas, res, err = run(args + [] , e, tag="py")
+                    e["SHIM_OUT"] = str(so)
+                # correction C-3: the shim is preloaded into the measured process only (through env, which execs it),
+                # never into the runner, whose own exit would otherwise overwrite SHIM_OUT
+                pre = ["env", f"LD_PRELOAD={SHIM}", "PYTHONMALLOC=malloc", f"SHIM_OUT={e['SHIM_OUT']}"] if mode == "shim" else []
+                meas, res, err = run(pre + args, e, tag="py")
                 rec = {"id": d["id"], "method": method, "mode": mode, "measured": meas, "result": res}
                 if mode == "shim":
                     so = Path(e["SHIM_OUT"])
