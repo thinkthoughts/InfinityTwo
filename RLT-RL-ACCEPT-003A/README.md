@@ -1,0 +1,35 @@
+# RLT-RL-ACCEPT-003A — Independent acceptance of RLT-RL-003A
+
+**Candidate:** `8a02d03d1263282fca0ff7a45af7e63d76fcbbb6`, branch `rlt-rl-003a`, sealed.
+
+This branch adds only this folder. `RLT-RL-003A/` stays byte-identical to the candidate; the seal stage checks it, the four superseded evidence files included. Every earlier folder stays unchanged since `28ae1ca`.
+
+| File | Content |
+|---|---|
+| [accept.sh](accept.sh) | resumable acceptance procedure: preflight, seal, build, gen, run, controls, pvnp, summarize, compare, k7, comparator-tests, bookkeeping; then the receipt and an archive with its SHA-256 |
+| [tools/strict_verify.py](tools/strict_verify.py) | the acceptance comparator |
+| [tools/comparator_tests.py](tools/comparator_tests.py) | fourteen adversarial tests of both comparators |
+| [COMPARATOR-AUDIT.md](COMPARATOR-AUDIT.md) | the sealed comparator reports SAME on five defects; the strict one on none |
+| [CONTROLS.md](CONTROLS.md) | registered controls reconciled: passed, withdrawn and not-run halves kept apart |
+| [BOOKKEEPING-REVIEW.md](BOOKKEEPING-REVIEW.md) | the bookkeeping rule and seven review points, for the acceptor's verdict |
+
+## Preserved as found; not to be resolved in this acceptance
+
+| Item | State |
+|---|---|
+| H-4, registered selector-last clause ("one or two cubes") | REFUTED: 2^k cubes |
+| H-4′c, F10b selector family with auxiliary variables | BOUNDED: every instance beyond the registered size limits; never measured |
+| H-14, ceiling-reaching assertions | NOT MEASURED: the registered source family has none at the pin |
+| K-1, M-C half | WITHDRAWN (Amendment 002 §5) |
+| K-2 and K-5, second halves | NOT RUN |
+| corrections C-1, C-2, C-3, S-1; procedure fixes P-1, P-2 | recorded in RESULTS.md; superseded records kept |
+
+Acceptance replays the registered experiment as it stands. It extends no family and adds no instance.
+
+## Acceptance outcome
+
+`ACCEPTANCE=SAME` requires every stage SAME:
+- the strict comparator's verdict is SAME, and REVIEW is not SAME;
+- the bookkeeping verdict file begins `AGREED`.
+
+Developer machine for scale: 2 cores, 8 GB, Python 3.13.18. The measurement stages took about 9 hours there, of which the tracing subset took about 6.
