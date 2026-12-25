@@ -102,7 +102,8 @@ receipt() {
 
 archive() {
   a="$OUT/rlt-rl-003a-acceptance.tar.gz"
-  tar -C "$OUT" -czf "$a" --exclude=work/up --exclude=work/ext --exclude=work/tmp --exclude=work/k7 --exclude=work/ctests --exclude='*.tar.gz' .
+  tmp=$(mktemp "${TMPDIR:-/tmp}/rl3a-archive.XXXXXX")
+  tar -C "$OUT" -czf "$tmp" --exclude=work/up --exclude=work/ext --exclude=work/tmp --exclude=work/k7 --exclude=work/ctests --exclude='*.tar.gz' --exclude='*.tar.gz.sha256' . && mv "$tmp" "$a"
   (cd "$OUT" && sha256sum "$(basename "$a")" > "$(basename "$a").sha256" && cat "$(basename "$a").sha256"); }
 
 if [ "${1:-}" = status ]; then
