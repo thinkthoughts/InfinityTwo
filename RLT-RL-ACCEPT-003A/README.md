@@ -12,6 +12,7 @@ This branch adds only this folder. `RLT-RL-003A/` stays byte-identical to the ca
 | [COMPARATOR-AUDIT.md](COMPARATOR-AUDIT.md) | the sealed comparator reports SAME on five defects; the strict one on none |
 | [CONTROLS.md](CONTROLS.md) | registered controls reconciled: passed, withdrawn and not-run halves kept apart |
 | [BOOKKEEPING-REVIEW.md](BOOKKEEPING-REVIEW.md) | the bookkeeping rule and seven review points, for the acceptor's verdict |
+| [CORRECTION-001.md](CORRECTION-001.md) | five-section receipt, validation of reused records on resume, interpreter lock; tests CT-0 to CT-8 ([tools/correction_tests.py](tools/correction_tests.py)) |
 
 ## Preserved as found; not to be resolved in this acceptance
 
@@ -28,8 +29,6 @@ Acceptance replays the registered experiment as it stands. It extends no family 
 
 ## Acceptance outcome
 
-`ACCEPTANCE=SAME` requires every stage SAME:
-- the strict comparator's verdict is SAME, and REVIEW is not SAME;
-- the bookkeeping verdict file begins `AGREED`.
+`ACCEPTANCE=SAME` is defined in [CORRECTION-001.md](CORRECTION-001.md), D-1. The receipt reports reproduction, answer correctness, control completeness, bookkeeping approval and outstanding author specifications as five separate sections.
 
 Developer machine for scale: 2 cores, 8 GB, Python 3.13.18. The measurement stages took about 9 hours there, of which the tracing subset took about 6.

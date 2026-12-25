@@ -73,3 +73,11 @@ Validation is structural and provenance-based. It cannot re-establish a reused r
 | CT-6 | PROVENANCE.json naming another tool digest | resume refused |
 | CT-7 | python.lock naming another interpreter | stage fails |
 | CT-8 | receipt.py on the developer evidence treated as a replay, with no verdict file | REPRODUCTION from the given comparator report; ANSWER_CORRECTNESS CERTIFIED; CONTROL_COMPLETENESS INCOMPLETE_AS_REGISTERED; BOOKKEEPING BLOCKED; AUTHOR_SPECIFICATIONS OPEN with eleven items; ACCEPTANCE NOT_SAME |
+
+## Addendum, found during implementation, before any test ran
+
+**D-2, item 7.** The sealed `run_all.py` loads only the C and Python run files into its resume index. Its oracle, certificate and closing stages run in full on every invocation and *append* their records. A resumed run would therefore duplicate those three files, and the strict comparator would report DIFFERENT for a procedural reason.
+
+`resume_check.py` sets the previous copies aside in `OUT/quarantine/` before each run invocation, so they are recomputed once. These stages take a few minutes.
+
+**Stage added.** `correction-tests` runs CT-0 to CT-8 inside every acceptance. CT-0 is an untouched copy: it resumes with nothing quarantined except the three recomputed files.
