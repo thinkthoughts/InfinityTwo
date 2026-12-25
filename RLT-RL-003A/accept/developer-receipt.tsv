@@ -1,0 +1,14 @@
+# Developer dry run of accept.sh on the development machine, fresh clones from GitHub, 2026-12-24/25.
+# run, controls, pvnp and summarize are the developer run itself (evidence/); they are replayed only on the VPS.
+# compare: oracle, sat and closing replayed in the dry-run workspace and compared with evidence/ by verify.py: 1,242 records SAME, 0 different.
+stage	result	wall_s
+seal	SAME	24
+build	SAME	45
+gen	SAME	40
+run	DEVELOPER_RUN	-
+controls	DEVELOPER_RUN	-
+pvnp	DEVELOPER_RUN	-
+summarize	DEVELOPER_RUN	-
+compare	PARTIAL_SAME	-
+k7	SAME	1
+bookkeeping	BLOCKED	0

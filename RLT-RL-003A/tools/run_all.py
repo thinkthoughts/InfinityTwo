@@ -69,7 +69,7 @@ def run(cmd, env=None, tag="r"):
 
 
 def log(name, rec):
-    k = (name, rec["id"], rec["method"], rec.get("mode", "c"))
+    k = (name, rec["id"], rec.get("method", name), rec.get("mode", "c"))
     if k in DONE:
         return
     DONE[k] = rec

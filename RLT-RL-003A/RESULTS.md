@@ -111,6 +111,15 @@ Each was found in the developer evidence. Each is corrected, the affected runs r
 | C-3 | the malloc shim was preloaded into the runner as well, whose exit overwrote the child's figure (every shim record read 5,040 bytes) | every cumulative-allocation figure | the shim is preloaded through `env` into the measured process only. All 264 shim runs repeated |
 | S-1 | the summarizer graded the DECIDE run (`O-DPLL:first`, which stops at the first model) as an ENUM answer: 289 spurious ENUM failures and 282 spurious disagreements | certification report only | the DECIDE run is graded on DECIDE alone. Every remaining ENUM answer certifies or agrees |
 
+**Acceptance-procedure fixes found by the developer dry run.** Neither touches any recorded result:
+
+| ID | Defect | Fix |
+|---|---|---|
+| P-1 | the resume index added to `run_all.py` after the environment stopped (§ below) required a `method` field, which oracle, certificate and closing records lack; a fresh run would have stopped at its first stage | key falls back to the record kind. The developer's oracle, certificate and closing stages ran before the resume index existed |
+| P-2 | `verify.py` compared the oracle's MEASURED block | the oracle's `measured` block is excluded, as for every other stage |
+
+**Interruption.** The cloud environment stopped once during the C stage. The driver was made resumable: logged runs are reused, and the series-stop state is rebuilt from them. Runs in flight were rerun from the start. The evidence has no duplicate keys.
+
 ## Negative findings and limits, kept as found
 
 - **K-1, M-C half: withdrawn as ill-posed** (Amendment 002 §5). M-C transcribes the published functions, so a source mutant never reaches it. On the M-PY side, line events catch all three hidden-enumeration mutants of RLT-RL-002: +4,099, +4,098 and +139,281 events at n = 12, against a threshold of 4,096.

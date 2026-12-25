@@ -31,7 +31,7 @@ def strip(x, drop):
 
 
 SPEC = {
-    "oracle": (lambda r: r["id"], {"cpu_s"}),
+    "oracle": (lambda r: r["id"], {"measured", "cpu_s"}),
     "sat": (lambda r: r["id"], {"measured", "decisions", "conflicts", "propagations", "witness", "proof_bytes", "proof_lines", "tail"}),
     "closing": (lambda r: r["id"], {"measured", "phases", "stderr"}),
     "c": (lambda r: (r["id"], r["method"]), {"measured", "stderr"}),
