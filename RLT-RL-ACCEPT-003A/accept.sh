@@ -108,10 +108,11 @@ archive() {
 
 if [ "${1:-}" = status ]; then
   for s in $ALL; do printf "%-18s %s\n" "$s" "$(res $s)"; done
-  for f in c py controls pvnp; do printf "%-10s %s records\n" "$f" "$(wc -l < "$W/out/$f.jsonl" 2>/dev/null || echo 0)"; done
+  for f in c py controls pvnp; do printf "%-10s %s records\n" "$f" "$( [ -f "$W/out/$f.jsonl" ] && wc -l < "$W/out/$f.jsonl" || echo 0)"; done
   exit 0
 fi
 FORCED=${*:-}
+for s in $FORCED; do case " $ALL " in *" $s "*) ;; *) echo "unknown stage: $s (stages: $ALL; or status)"; exit 2;; esac; done
 for s in ${FORCED:-$ALL}; do
   if [ -z "$FORCED" ] && [ "$(res $s)" = SAME ]; then echo "$s: SAME (kept)"; continue; fi
   t0=$(date +%s); ( "st_$(echo $s | tr - _)" ) > "$OUT/$s.log" 2>&1; echo $(( $(date +%s) - t0 )) > "$OUT/$s.wall"
