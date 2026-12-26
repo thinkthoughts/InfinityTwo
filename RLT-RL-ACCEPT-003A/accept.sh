@@ -16,7 +16,7 @@ CAND=8a02d03d1263282fca0ff7a45af7e63d76fcbbb6
 BASE=28ae1cab79b85cf06380d478fa10c29268ea09d8
 PIN_3SAT=348d7a258546cbcd83fa00bd0e8013d37cedd1d5; PIN_PVNP=1c6810de094eb55497c94e315417175d88ae46fa; PIN_PRIM=cded662d138f7c1e62d37df9da932cbfbdb7a03a
 PIN_CADICAL=f13d74439a5b5c963ac5b02d05ce93a8098018b8; PIN_DRAT=2e3b2dc0ecf938addbd779d42877b6ed69d9a985
-ALL="preflight seal build gen run controls pvnp summarize compare k7 comparator-tests correction-tests bookkeeping"
+ALL="preflight seal seal-tests build gen run controls pvnp summarize compare k7 comparator-tests correction-tests bookkeeping"
 T="$W/rl3-parent/RLT-RL-003A"
 
 res() { cat "$OUT/$1.result" 2>/dev/null || echo NOT_RUN; }
@@ -50,11 +50,16 @@ st_seal() {
   git -C "$R" merge-base --is-ancestor $CAND HEAD || { echo "candidate $CAND is not an ancestor"; ok=DIFFERENT; }
   git -C "$R" diff --quiet $CAND HEAD -- RLT-RL-003A && echo "RLT-RL-003A identical to the candidate" || { echo "RLT-RL-003A CHANGED since the candidate"; ok=DIFFERENT; }
   git -C "$R" diff --quiet $BASE HEAD -- . ':!RLT-RL-003A' ':!RLT-RL-ACCEPT-003A' && echo "every earlier folder unchanged since $BASE" || { echo "earlier folders CHANGED"; ok=DIFFERENT; }
-  for d in RLT-RL-001E RLT-RL-002 RLT-RL-ACCEPT-002 RLT-RL-003A RLT-RL-ACCEPT-003A; do (cd "$R/$d" && sha256sum -c --quiet SHA256SUMS) && echo "$d sums ok" || { echo "$d sums FAILED"; ok=DIFFERENT; }; done
+  # Correction 002: portable seal against the files git tracks at each folder's sealing commit
+  python3 -I "$HERE/tools/seal_check.py" "$R" RLT-RL-001E=$BASE RLT-RL-002=$BASE RLT-RL-ACCEPT-002=$BASE RLT-RL-003A=$CAND RLT-RL-ACCEPT-003A=HEAD > "$OUT/seal-check.json"
+  tail -1 "$OUT/seal-check.json"; tail -1 "$OUT/seal-check.json" | grep -qx 'SEAL=SAME' || ok=DIFFERENT
+  python3 -I -c "import json,sys; t=open(sys.argv[1]).read(); r=json.loads(t[:t.rindex('}')+1])
+for d,v in r.items(): print(d, v.get('result'), 'verified', v.get('verified'), 'excluded', [x['path'] for x in v.get('excluded_generated',[])], 'problems', v.get('problems'))" "$OUT/seal-check.json"
   n=$(ls "$EV/superseded" | wc -l); echo "superseded evidence files: $n"; [ "$n" -eq 4 ] || ok=DIFFERENT
   python3 -I "$R/RLT-RL-001BD-ACCEPTANCE/tools/quotation.py" "$R" $BASE || ok=DIFFERENT
   echo "RESULT=$ok"; }
 
+st_seal_tests() { python3 -I "$HERE/tools/seal_tests.py" "$R" "$W/sealtests" $CAND $BASE > "$OUT/seal-tests.json"; tail -1 "$OUT/seal-tests.json" | sed 's/SEAL_TESTS=PASS/RESULT=SAME/; s/SEAL_TESTS=FAIL/RESULT=DIFFERENT/'; }
 st_build() {
   set -e; mkdir -p "$W/up" "$W/ext"
   for x in "3SAT:$PIN_3SAT" "pvnp:$PIN_PVNP" "relational-lysis-primitive:$PIN_PRIM"; do n=${x%%:*}; c=${x##*:}
@@ -110,7 +115,7 @@ receipt() {
 archive() {
   a="$OUT/rlt-rl-003a-acceptance.tar.gz"
   tmp=$(mktemp "${TMPDIR:-/tmp}/rl3a-archive.XXXXXX")
-  tar -C "$OUT" -czf "$tmp" --exclude=work/up --exclude=work/ext --exclude=work/tmp --exclude=work/k7 --exclude=work/ctests --exclude=work/corrtests --exclude='*.tar.gz' --exclude='*.tar.gz.sha256' . && mv "$tmp" "$a"
+  tar -C "$OUT" -czf "$tmp" --exclude=work/up --exclude=work/ext --exclude=work/tmp --exclude=work/k7 --exclude=work/ctests --exclude=work/corrtests --exclude=work/sealtests --exclude='*.tar.gz' --exclude='*.tar.gz.sha256' . && mv "$tmp" "$a"
   (cd "$OUT" && sha256sum "$(basename "$a")" > "$(basename "$a").sha256" && cat "$(basename "$a").sha256"); }
 
 if [ "${1:-}" = status ]; then
@@ -127,6 +132,6 @@ for s in ${FORCED:-$ALL}; do
   else ( "st_$(echo $s | tr - _)" ) > "$OUT/$s.log" 2>&1; fi
   echo $(( $(date +%s) - t0 )) > "$OUT/$s.wall"
   r=$(grep '^RESULT=' "$OUT/$s.log" | tail -1 | cut -d= -f2); echo "${r:-FAILED}" > "$OUT/$s.result"; echo "$s: ${r:-FAILED}"
-  case "$s" in preflight|seal|build|gen) [ "${r:-FAILED}" = SAME ] || { echo "stopping: $s must be SAME before measurement"; receipt; archive; exit 1; };; esac
+  case "$s" in preflight|seal|seal-tests|build|gen) [ "${r:-FAILED}" = SAME ] || { echo "stopping: $s must be SAME before measurement"; receipt; archive; exit 1; };; esac
 done
 receipt; archive

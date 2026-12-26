@@ -6,12 +6,13 @@ This branch adds only this folder. `RLT-RL-003A/` stays byte-identical to the ca
 
 | File | Content |
 |---|---|
-| [accept.sh](accept.sh) | resumable acceptance procedure: preflight, seal, build, gen, run, controls, pvnp, summarize, compare, k7, comparator-tests, bookkeeping; then the receipt and an archive with its SHA-256 |
+| [accept.sh](accept.sh) | resumable acceptance procedure: preflight, seal, seal-tests, build, gen, run, controls, pvnp, summarize, compare, k7, comparator-tests, bookkeeping; then the receipt and an archive with its SHA-256 |
 | [tools/strict_verify.py](tools/strict_verify.py) | the acceptance comparator |
 | [tools/comparator_tests.py](tools/comparator_tests.py) | fourteen adversarial tests of both comparators |
 | [COMPARATOR-AUDIT.md](COMPARATOR-AUDIT.md) | the sealed comparator reports SAME on five defects; the strict one on none |
 | [CONTROLS.md](CONTROLS.md) | registered controls reconciled: passed, withdrawn and not-run halves kept apart |
 | [BOOKKEEPING-REVIEW.md](BOOKKEEPING-REVIEW.md) | the bookkeeping rule and seven review points, for the acceptor's verdict |
+| [CORRECTION-002.md](CORRECTION-002.md) | portable seal: verified against the files git tracks at each folder's sealing commit; the candidate's one generated cache entry excluded by name; negative controls ST-0 to ST-7 ([tools/seal_check.py](tools/seal_check.py), [tools/seal_tests.py](tools/seal_tests.py)) |
 | [CORRECTION-001.md](CORRECTION-001.md) | five-section receipt, validation of reused records on resume, interpreter lock; tests CT-0 to CT-8 ([tools/correction_tests.py](tools/correction_tests.py)) |
 
 ## Preserved as found; not to be resolved in this acceptance
