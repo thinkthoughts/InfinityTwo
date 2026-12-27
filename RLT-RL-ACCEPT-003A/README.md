@@ -12,6 +12,7 @@ This branch adds only this folder. `RLT-RL-003A/` stays byte-identical to the ca
 | [COMPARATOR-AUDIT.md](COMPARATOR-AUDIT.md) | the sealed comparator reports SAME on five defects; the strict one on none |
 | [CONTROLS.md](CONTROLS.md) | registered controls reconciled: passed, withdrawn and not-run halves kept apart |
 | [BOOKKEEPING-REVIEW.md](BOOKKEEPING-REVIEW.md) | the bookkeeping rule and seven review points, for the acceptor's verdict |
+| [CORRECTION-003.md](CORRECTION-003.md) | reconciliation of the independent replay: E-1 and E-2 errata beside the evidence ([errata/](errata/)), [reconcile.sh](reconcile.sh) on the existing replay with no measurement run, controls RC-0 to RC-11 |
 | [CORRECTION-002.md](CORRECTION-002.md) | portable seal: verified against the files git tracks at each folder's sealing commit; the candidate's one generated cache entry excluded by name; negative controls ST-0 to ST-7 ([tools/seal_check.py](tools/seal_check.py), [tools/seal_tests.py](tools/seal_tests.py)) |
 | [CORRECTION-001.md](CORRECTION-001.md) | five-section receipt, validation of reused records on resume, interpreter lock; tests CT-0 to CT-8 ([tools/correction_tests.py](tools/correction_tests.py)) |
 

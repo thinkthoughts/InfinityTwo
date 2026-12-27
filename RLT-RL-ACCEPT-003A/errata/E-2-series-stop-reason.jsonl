@@ -1,0 +1,4 @@
+{"id":"F1-m7","method":"A-COMP@natural","mode":"shim","sealed_reason":"series stopped at series stopped at F1-m7","uninterrupted_reason":"series stopped at F1-m7"}
+{"id":"F1-m7","method":"A-COMP@clause-interleaved","mode":"shim","sealed_reason":"series stopped at series stopped at F1-m7","uninterrupted_reason":"series stopped at F1-m7"}
+{"id":"F1-m7","method":"A-COMP@closing","mode":"shim","sealed_reason":"series stopped at series stopped at F1-m7","uninterrupted_reason":"series stopped at F1-m7"}
+{"id":"F2-m7-seed1","method":"A-CL:enumerate_all","mode":"shim","sealed_reason":"series stopped at series stopped at F2-m7-seed1","uninterrupted_reason":"series stopped at F2-m7-seed1"}

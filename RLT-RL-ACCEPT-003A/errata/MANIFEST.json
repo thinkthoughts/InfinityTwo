@@ -1,0 +1,17 @@
+{
+ "E-1": {
+  "file": "E-1-dpll-first.jsonl",
+  "records": 414,
+  "sha256": "4d169441c271f7ae023a69b5b095470fba18ead94be6f88f2935f00c32f5cd09",
+  "source": "RLT-RL-003A/c/mc.c at 8a02d03d1263282fca0ff7a45af7e63d76fcbbb6",
+  "source_sha256": "198b9241aec89088bfa4955214140bb7887bca477ec8c53379db2f251df57ee5",
+  "build": "gcc -O2 -march=native -w -o mc mc.c",
+  "env": "MC_STOP=first",
+  "order": "natural"
+ },
+ "E-2": {
+  "file": "E-2-series-stop-reason.jsonl",
+  "records": 4,
+  "sha256": "7afdac4d758e7cd156c5a1148313d7b9d77172e1683665147df05aab7a6f5d3d"
+ }
+}

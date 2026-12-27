@@ -117,3 +117,21 @@ Built from the sealed evidence with the errata applied, as a synthetic replay:
 | RC-11 | the replay's OUT modified during reconciliation | refusal |
 
 Verification: from a fresh clone of the new acceptance commit, the seal stages, `seal-tests`, the correction tests and `reconcile_tests.py` all pass before the push.
+
+## Implementation notes, found by the controls before any push
+
+| ID | Found by | Defect | Fix |
+|---|---|---|---|
+| I-1 | RC-5 (the reconciler crashed) | `reconcile.py` mapped machine-dependent Python runs to their certificate rows with the key indexed off by one | py keys `(id, method, mode)` map to `(id, method, mode)`; C keys to `(id, method, "c")` |
+| I-2 | RC-1 (a false pass) | for its first `O-DPLL:first` instance the sealed peak is exactly the erratum plus one, so the test's "erratum + 1" equalled the sealed value and left nothing to detect; the test also shared, and mutated, the erratum objects between cases | the perturbation is chosen to differ from both the erratum and the sealed value; every case deep-copies the erratum |
+
+**Tool added: `tools/rederive_e1.py`.** It is the VPS re-derivation of E-1 (Correction §3). `reconcile.sh` runs, in order:
+1. the interpreter check against the replay's `python.lock`;
+2. the seal;
+3. `seal-tests`;
+4. `reconcile_tests.py`;
+5. the E-1 re-derivation;
+6. `reconcile.py`;
+7. the reconciliation receipt, and an archive with its SHA-256.
+
+**Test-only hook.** `reconcile.py` holds one: the variable `RECONCILE_TEST_MUTATE`, used only by RC-11, and inert unless set.
