@@ -1,0 +1,384 @@
+{
+ "predictions": [
+  {
+   "prediction": "B-04 O-BDD construct = +2^20 + (m+1)*2^18 + sum over growths (2^20 + 2c)",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "runs": 821,
+    "off": [],
+    "n_off": 0
+   }
+  },
+  {
+   "prediction": "B-04 O-BDD count = +peak_nodes",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "off": [],
+    "n_off": 0
+   }
+  },
+  {
+   "prediction": "B-04 O-CNT count = +n",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "runs": 410,
+    "off": []
+   }
+  },
+  {
+   "prediction": "B-04 A-COMP bands = +n+2, construct = +2*calls_go",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "runs": 1025,
+    "off": [],
+    "n_off": 0
+   }
+  },
+  {
+   "prediction": "B-04 O-DPLL search = +3 + 2P + 4*branches",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "runs": 812,
+    "off": [],
+    "n_off": 0
+   }
+  },
+  {
+   "prediction": "F1 m=8 O-BDD construct 3,408,666",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "A-COMP": 403147155,
+    "O-BDD": 3408666,
+    "O-CE1": 641317
+   }
+  },
+  {
+   "prediction": "F1 m=8 A-COMP construct 403,147,155",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "A-COMP": 403147155,
+    "O-BDD": 3408666,
+    "O-CE1": 641317
+   }
+  },
+  {
+   "prediction": "F1 m=8 O-CE1 construct 641,317",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "A-COMP": 403147155,
+    "O-BDD": 3408666,
+    "O-CE1": 641317
+   }
+  },
+  {
+   "prediction": "F1 m=5 values 787,575 (A-COMP) and 2,621,750 (O-BDD)",
+   "verdict": "REFUTED",
+   "detail": {
+    "A-COMP": 787575,
+    "O-BDD": 2621742,
+    "O-CE1": 15718
+   }
+  },
+  {
+   "prediction": "F1 m=6 values 6,417,920 (A-COMP) and 2,884,024 (O-BDD)",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "A-COMP": 6417920,
+    "O-BDD": 2884024,
+    "O-CE1": 55204
+   }
+  },
+  {
+   "prediction": "crossover: O-BDD above A-COMP for m <= 5, below from m = 6",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "4": false,
+    "5": false,
+    "6": true,
+    "7": true,
+    "8": true
+   }
+  },
+  {
+   "prediction": "F1 m=8 A-COMP / O-BDD ratio about 118",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "ratio": 118.27124012736948
+   }
+  },
+  {
+   "prediction": "B-05 O-CE1 construct with ENUM falls by one per stored cube",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "off": [],
+    "n_off": 0
+   }
+  },
+  {
+   "prediction": "B-03 WORKED: MODEL-UNIT constant and > 97",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "unit": [
+     233
+    ]
+   }
+  },
+  {
+   "prediction": "B-03 WORKED: MODEL-LOG linear, zero residual, slope >= 151",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "slope": 151.0,
+    "max_residual": 0.0,
+    "log_b0": 989
+   }
+  },
+  {
+   "prediction": "B-03 SECOND: MODEL-UNIT constant and > 97",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "unit": [
+     234
+    ]
+   }
+  },
+  {
+   "prediction": "B-03 SECOND: MODEL-LOG linear, zero residual, slope >= 154",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "slope": 154.0,
+    "max_residual": 0.0,
+    "log_b0": 966
+   }
+  },
+  {
+   "prediction": "B-02 model counts and model-set hashes identical to sealed",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "compared": 1254,
+    "diff": [],
+    "n_diff": 0,
+    "not_rerun": []
+   }
+  },
+  {
+   "prediction": "B-01 every M-PY witness accepted by check_model",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "certified": 996,
+    "rejected": [],
+    "witness_changed_vs_sealed": 678
+   }
+  },
+  {
+   "prediction": "B-01 M-PY DECIDE CPU no greater on every run with >= 1000 cubes (MEASURED, directional)",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "runs": 309,
+    "greater": [],
+    "n_greater": 0,
+    "median_ratio": 0.011311525527361662
+   }
+  },
+  {
+   "prediction": "B-02 ENUM CPU falls on every T3 row with sealed ENUM >= 0.05 s (MEASURED, directional)",
+   "verdict": "CONFIRMED",
+   "detail": {
+    "rows": [
+     {
+      "row": "compose enum m=6",
+      "sealed_with_hash": 0.136533,
+      "r02_enum": 0.07507,
+      "r02_certify": 0.072227
+     },
+     {
+      "row": "compose enum m=7",
+      "sealed_with_hash": 1.696055,
+      "r02_enum": 0.607782,
+      "r02_certify": 0.531399
+     },
+     {
+      "row": "produce enum m=5",
+      "sealed_with_hash": 0.051216,
+      "r02_enum": 0.025235,
+      "r02_certify": 0.010763
+     },
+     {
+      "row": "produce enum m=6",
+      "sealed_with_hash": 0.255228,
+      "r02_enum": 0.170153,
+      "r02_certify": 0.075506
+     }
+    ]
+   }
+  }
+ ],
+ "controls": [
+  {
+   "control": "P4-1",
+   "pass": true,
+   "detail": {
+    "compared": 3477,
+    "mismatches": [],
+    "n_mismatch": 0,
+    "not_rerun": 0,
+    "rerun_not_exit0": []
+   }
+  },
+  {
+   "control": "P4-4",
+   "pass": true,
+   "detail": {
+    "instances": 169,
+    "unequal": []
+   }
+  },
+  {
+   "control": "P4-3",
+   "pass": true,
+   "detail": {
+    "runs": 66,
+    "sealed_runs": 66,
+    "registered_runs": 68
+   }
+  },
+  {
+   "control": "P4-2",
+   "pass": true,
+   "detail": [
+    {
+     "control": "P4-2",
+     "unit": 65,
+     "expected": 65,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "control": "A4-2",
+   "pass": true,
+   "detail": [
+    {
+     "control": "A4-2",
+     "b": 8,
+     "unit": 257,
+     "at_least": 256,
+     "pass": true
+    },
+    {
+     "control": "A4-2",
+     "b": 12,
+     "unit": 4097,
+     "at_least": 4096,
+     "pass": true
+    }
+   ]
+  },
+  {
+   "control": "A4-1",
+   "pass": true,
+   "detail": {
+    "mutant": 1310824,
+    "predicted": 2097256,
+    "gap": 786432,
+    "expected_gap": 786432
+   }
+  },
+  {
+   "control": "A4-3",
+   "pass": true,
+   "detail": {
+    "cubes": 352947,
+    "old_min_examined": 352947,
+    "r01_examined": 1,
+    "old_flagged_non_conforming": true
+   }
+  },
+  {
+   "control": "A4-4",
+   "pass": true,
+   "detail": {
+    "sealed_child_flagged_lines": [
+     132,
+     177
+    ],
+    "mpy_child004_flagged": [],
+    "rerun_records": 1254,
+    "rerun_records_missing_certify": []
+   }
+  }
+ ],
+ "notes": [
+  "Registration B-03 says 68 h14-read runs; the sealed evidence holds 66 (2 bases x 33 values of b). All of them were recomputed."
+ ],
+ "f1_construct_unit": {
+  "1": {
+   "A-COMP": 93,
+   "O-BDD": 1572874,
+   "O-CE1": 52
+  },
+  "2": {
+   "A-COMP": 1146,
+   "O-BDD": 1835052,
+   "O-CE1": 274
+  },
+  "3": {
+   "A-COMP": 10778,
+   "O-BDD": 2097256,
+   "O-CE1": 1141
+  },
+  "4": {
+   "A-COMP": 94029,
+   "O-BDD": 2359486,
+   "O-CE1": 4339
+  },
+  "5": {
+   "A-COMP": 787575,
+   "O-BDD": 2621742,
+   "O-CE1": 15718
+  },
+  "6": {
+   "A-COMP": 6417920,
+   "O-BDD": 2884024,
+   "O-CE1": 55204
+  },
+  "7": {
+   "A-COMP": 51258996,
+   "O-BDD": 3146332,
+   "O-CE1": 189703
+  },
+  "8": {
+   "A-COMP": 403147155,
+   "O-BDD": 3408666,
+   "O-CE1": 641317
+  }
+ },
+ "t3_r02": [
+  {
+   "row": "compose enum m=6",
+   "sealed_with_hash": 0.136533,
+   "r02_enum": 0.07507,
+   "r02_certify": 0.072227
+  },
+  {
+   "row": "compose enum m=7",
+   "sealed_with_hash": 1.696055,
+   "r02_enum": 0.607782,
+   "r02_certify": 0.531399
+  },
+  {
+   "row": "produce enum m=5",
+   "sealed_with_hash": 0.051216,
+   "r02_enum": 0.025235,
+   "r02_certify": 0.010763
+  },
+  {
+   "row": "produce enum m=6",
+   "sealed_with_hash": 0.255228,
+   "r02_enum": 0.170153,
+   "r02_certify": 0.075506
+  }
+ ]
+}

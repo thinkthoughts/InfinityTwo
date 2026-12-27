@@ -1,0 +1,147 @@
+--- mc.sealed.c	2026-12-26 23:36:59.075664680 -0700
++++ mc004.c	2026-12-26 23:36:59.110580505 -0700
+@@ -1,4 +1,12 @@
+-/* mc.c -- RLT-RL-003A meter M-C and the C comparators.
++/* mc004.c -- RLT-RL-ACCEPT-003A Correction 004: mc.c of candidate 8a02d03 with rules R-04 and R-05.
++ *   R-04(a) native comparators (O-BDD, O-CE1, O-CNT): every element initialized before use whose initial value is
++ *           relied on, and every element moved by dynamic-array growth, is charged (CHINIT) in the phase that uses it.
++ *   R-04(b) transcriptions (A-COMP, O-DPLL): each container the modeled Python program creates (set, frozenset,
++ *           dict, list) is charged one unit (CHC); C-only buffer management stays uncharged.
++ *   R-05    O-CE1 cube storage, needed only by ENUM, and its growth moves are charged to ENUM.
++ * Every other line is the sealed mc.c. Non-charge outputs must equal the sealed ones (control P4-1).
++ *
++ * mc.c -- RLT-RL-003A meter M-C and the C comparators.
+  *
+  * Modes (instance file: line 1 "n m", then one clause per line as signed 1-based
+  * literals ending in 0, then a line "order v1 ... vn", 1-based):
+@@ -47,6 +55,8 @@
+ static inline void CH2(M a, M b) { ch.unit++; ch.logc += lmax1(mlen(a)) + lmax1(mlen(b)); ch.word += W; }
+ /* charge k element operations (container insert/copy/examine) or calls */
+ static inline void CHE(u64 k) { ch.unit += k; ch.logc += k; ch.word += k; }
++static inline void CHC(u64 k) { ch.unit += k; ch.logc += k; ch.word += k; }                          /* R-04(b) */
++static inline void CHINIT(u64 el, u64 bytes) { ch.unit += el; ch.logc += el; ch.word += (bytes + 7) / 8; }  /* R-04(a) */
+ static inline void CHI(u64 a, u64 b) { ch.unit++; ch.logc += lmax1(blen64(a)) + lmax1(blen64(b)); ch.word++; }
+ 
+ static M mand(M a, M b) { M r; CH2(a, b); for (int i = 0; i < W; i++) r.w[i] = a.w[i] & b.w[i]; for (int i = W; i < MAXW; i++) r.w[i] = 0; return r; }
+@@ -118,9 +128,9 @@
+   int all = 1; for (int t = 0; t < m; t++) { if (!barred(f, v, t)) { all = 0; break; } }
+   if (all) { if (ncubes == capcubes) { u64 nc = capcubes ? 2 * capcubes : 1024; Cube *p = realloc(cubes, nc * sizeof(Cube)); if (!p) { printf("{\"error\":\"OOM\"}\n"); exit(3); }
+       cur_bytes += (nc - capcubes) * sizeof(Cube); cum_bytes += nc * sizeof(Cube); if (cur_bytes > peak_bytes) peak_bytes = cur_bytes; cubes = p; capcubes = nc; }
+-    cubes[ncubes].f = f; cubes[ncubes].v = v; ncubes++; c_setops += 1; CHE(1); c_depthsum += d; return 1; }
++    cubes[ncubes].f = f; cubes[ncubes].v = v; ncubes++; c_setops += 1; CHE(1); CHC(2); /* R-04(b): [region], frozenset */ c_depthsum += d; return 1; }
+   if (d == n) { printf("{\"error\":\"full-depth stratum not all-barred\"}\n"); exit(4); }
+-  M bit = mbit(ord[d]); u64 fam = 0;
++  M bit = mbit(ord[d]); u64 fam = 0; CHC(2); /* R-04(b): fam = set(), frozenset(fam) */
+   for (int o = 0; o < 2; o++) {
+     M sf = mor(f, bit), sv = o == 0 ? mor(v, bit) : v; if (o == 1) ch.unit++;
+     int skip = 0; for (int j = 0; j < bandn[d]; j++) if (at_residual(sf, sv, band[d][j])) { skip = 1; break; }
+@@ -138,6 +148,7 @@
+ static int run_compose(void) {
+   band = calloc(n, sizeof(int *)); bandn = calloc(n, sizeof(int));
+   for (int t = 0; t < m; t++) { int b = -1; for (int j = 0; j < clen[t]; j++) { int p = pos[abs(lit[t][j]) - 1]; CHI(p, b < 0 ? 0 : b); if (p > b) b = p; } band[b] = realloc(band[b], (bandn[b] + 1) * sizeof(int)); band[b][bandn[b]++] = t; CHE(1); }
++  CHC((u64)n + 2);   /* R-04(b): bands' genesis list and n band lists; held = [0] */
+   Ch cb = ch_take();
+   M z; memset(&z, 0, sizeof z);
+   go(0, z, z, 1);
+@@ -218,17 +229,19 @@
+   M full = mfull(); M z; memset(&z, 0, sizeof z);
+   Frame *stack = xalloc((size_t)(2 * n + 4) * sizeof(Frame)); int sp = 0;
+   u64 *live0 = xalloc(LW * 8); signed char *want0 = xalloc(n); memset(want0, -1, n); int nw0 = 0; int opened = 1;
++  u64 frames_popped = 0; CHC(2); /* R-04(b): live0 = set(), forcing0 = {} */
+   for (int i = 0; i < m; i++) { L_consult++; int c = classify(i, z, z); if (c == DISCH) continue; if (c == MATCHED) { opened = 0; break; }
+     live0[i >> 6] |= 1ULL << (i & 63); CHE(1);
+     if (c == FORCING) { int q = freevar(i, z); int w = mtest(bval[i], q) ? 0 : 1; if (want0[q] >= 0 && want0[q] != w) { opened = 0; break; } if (want0[q] < 0) nw0++; want0[q] = w; CHE(1); } }
+   hsum = hxor = hcount = 0; enum_symbols = 0; char wit[260]; int sat = 0;
+   if (!opened) { L_closures++; goto done; }
++  CHC(1); /* R-04(b): stack = [...] */
+   stack[sp].fixed = z; stack[sp].value = z; stack[sp].live = live0; stack[sp].want = want0; stack[sp].nwant = nw0; sp++;
+   cur_elems = livecount(live0) + nw0; peak_elems = cur_elems; /* initial frame */
+   while (sp) {
+     if ((u64)sp > L_maxdepth) L_maxdepth = sp;
+     { u64 tot = 0; for (int k = 0; k < sp; k++) tot += livecount(stack[k].live) + stack[k].nwant; if (tot > peak_elems) peak_elems = tot; }
+-    Frame fr = stack[--sp];
++    Frame fr = stack[--sp]; frames_popped++; CHC(2); /* R-04(b): set(live), dict(forcing) */
+     cur_elems -= livecount(fr.live) + fr.nwant;
+     /* live = set(live); forcing = dict(forcing): copies */
+     u64 *live = xalloc(LW * 8); memcpy(live, fr.live, LW * 8); CHE(livecount(fr.live));
+@@ -257,7 +270,7 @@
+     L_branches++; L_chosen++;
+     { u64 tot = livecount(live) + nwant; for (int k = 0; k < sp; k++) tot += livecount(stack[k].live) + stack[k].nwant; if (tot > peak_elems) peak_elems = tot; }
+     for (int o = 0; o < 2; o++) {
+-      M cf = mor(fixed, mbit(q)); M cv = o == 0 ? mor(value, mbit(q)) : value;
++      M cf = mor(fixed, mbit(q)); M cv = o == 0 ? mor(value, mbit(q)) : value; CHC(2); /* R-04(b): set(live), {} */
+       u64 *cl = xalloc(LW * 8); memcpy(cl, live, LW * 8); CHE(livecount(live));
+       signed char *cw = xalloc(n); memset(cw, -1, n); int cn = 0;
+       if (reclassify(q, cl, cw, &cn, cf, cv)) { stack[sp].fixed = cf; stack[sp].value = cv; stack[sp].live = cl; stack[sp].want = cw; stack[sp].nwant = cn; sp++;
+@@ -268,14 +281,14 @@
+   Ch cs = ch_take();
+   printf("{\"mode\":\"dpll\",\"n\":%d,\"m\":%d,\"stop\":\"%s\",\"ledger\":{\"consultations\":%llu,\"chosen\":%llu,\"forced\":%llu,\"branches\":%llu,\"closures\":%llu,\"emitted\":%llu,\"discarded\":%llu,\"max_depth\":%llu},",
+          n, m, stop_first ? "first" : "all", L_consult, L_chosen, L_forced, L_branches, L_closures, L_emitted, L_discarded, L_maxdepth);
+-  printf("\"peak_frame_elements\":%llu,\"peak_live_bytes\":%llu,\"cum_bytes\":%llu,", peak_elems, peak_bytes, cum_bytes);
++  printf("\"peak_frame_elements\":%llu,\"peak_live_bytes\":%llu,\"cum_bytes\":%llu,\"frames_popped\":%llu,", peak_elems, peak_bytes, cum_bytes, frames_popped);
+   ch_print("charge_index", cidx); printf(","); ch_print("charge_search", cs);
+   printf(",\"sat\":%d,\"witness\":\"%s\",\"enum_count\":%llu,\"enum_hsum\":\"%llx\",\"enum_hxor\":\"%llx\",\"enum_symbols\":%llu", sat, sat ? wit : "", hcount, hsum, hxor, enum_symbols);
+   if (nth_native_k) { printf(",\"nth_native\":["); for (int r = 0; r < nth_native_k; r++) printf("%s\"%s\"", r ? "," : "", nth_native_found[r] ? nth_native[r] : ""); printf("]"); }
+   printf("}\n"); return 0; }
+ 
+ /* ============================================================ C-E1 */
+-static u64 e_nodes; static u64 e_cubes; static B e_cnt; static Ch e_cnt_charge; static Cube e_first; static int e_have_first;
++static u64 e_nodes; static u64 e_cubes; static B e_cnt; static Ch e_cnt_charge; static Cube e_first; static int e_have_first; static u64 e_moves; /* R-05 */
+ static int lit_true(int l, M f, M v) { int x = abs(l) - 1; return mtest(f, x) && (mtest(v, x) == (l > 0)); }
+ static int lit_false(int l, M f, M v) { int x = abs(l) - 1; return mtest(f, x) && (mtest(v, x) != (l > 0)); }
+ static int do_enum_ce1;
+@@ -284,8 +297,8 @@
+   for (int i = 0; i < m; i++) { int all = 1; for (int j = 0; j < clen[i]; j++) { CHE(1); if (!lit_false(lit[i][j], f, v)) { all = 0; break; } } if (all) return; }
+   int first = -1; for (int i = 0; i < m; i++) { int s = 0; for (int j = 0; j < clen[i]; j++) { CHE(1); if (lit_true(lit[i][j], f, v)) { s = 1; break; } } if (!s) { first = i; break; } }
+   if (first < 0) { e_cubes++; if (!e_have_first) { e_first.f = f; e_first.v = v; e_have_first = 1; } if (do_enum_ce1) { /* correction C-2: store the cube; count and enumeration are separate phases */
+-      if (ncubes == capcubes) { u64 nc = capcubes ? 2 * capcubes : 1024; Cube *p = realloc(cubes, nc * sizeof(Cube)); if (!p) { printf("{\"error\":\"OOM\"}\n"); exit(3); } cur_bytes += (nc - capcubes) * sizeof(Cube); cum_bytes += nc * sizeof(Cube); if (cur_bytes > peak_bytes) peak_bytes = cur_bytes; cubes = p; capcubes = nc; }
+-      cubes[ncubes].f = f; cubes[ncubes].v = v; ncubes++; CHE(1); }
++      if (ncubes == capcubes) { u64 nc = capcubes ? 2 * capcubes : 1024; Cube *p = realloc(cubes, nc * sizeof(Cube)); if (!p) { printf("{\"error\":\"OOM\"}\n"); exit(3); } cur_bytes += (nc - capcubes) * sizeof(Cube); cum_bytes += nc * sizeof(Cube); if (cur_bytes > peak_bytes) peak_bytes = cur_bytes; e_moves += ncubes; cubes = p; capcubes = nc; }
++      cubes[ncubes].f = f; cubes[ncubes].v = v; ncubes++; /* R-05: storage charged to ENUM */ }
+     else { Cube c = {f, v}; Ch save = ch; e_cnt = badd(e_cnt, bpow2(cube_free(c))); e_cnt_charge.unit += ch.unit - save.unit; e_cnt_charge.logc += ch.logc - save.logc; e_cnt_charge.word += ch.word - save.word; ch = save; }
+     return; }
+   int x = -1; for (int j = 0; j < clen[first]; j++) { CHE(1); int y = abs(lit[first][j]) - 1; if (!mtest(f, y)) { x = y; break; } }
+@@ -293,6 +306,7 @@
+ static int run_ce1(void) { M z; memset(&z, 0, sizeof z); e_cnt = bz(); do_enum_ce1 = getenv("MC_ENUM") != 0; hsum = hxor = hcount = 0; enum_symbols = 0;
+   ce1go(z, z); Ch c = ch_take(); Ch ck = e_cnt_charge, ce = {0, 0, 0};
+   if (do_enum_ce1) { for (u64 i = 0; i < ncubes; i++) e_cnt = badd(e_cnt, bpow2(cube_free(cubes[i]))); ck = ch_take();
++    CHE(ncubes); CHINIT(e_moves, e_moves * sizeof(Cube)); /* R-05: cube storage and growth moves */
+     for (u64 i = 0; i < ncubes; i++) read_region(cubes[i], 1); ce = ch_take(); }
+   char wit[260] = ""; if (e_have_first) word_of(e_first.v, wit);
+   printf("{\"mode\":\"ce1\",\"n\":%d,\"m\":%d,\"nodes\":%llu,\"cubes\":%llu,\"rep_bits\":%llu,\"count\":\"", n, m, e_nodes, e_cubes, e_cubes * 2ULL * W * 64); bprint(stdout, e_cnt);
+@@ -309,7 +323,7 @@
+   CHI(lo, hi); if (lo == hi) return lo;
+   unsigned h = hnode(l, lo, hi); CHE(1);
+   for (int e = ut[h]; e >= 0; e = ut[utsz + e]) { CHE(1); if (nd[e].var == l && nd[e].lo == lo && nd[e].hi == hi) return e; }
+-  if (nn == capn) { int nc = capn * 2; Node *p = realloc(nd, nc * sizeof(Node)); int *u = realloc(ut, (utsz + nc) * sizeof(int)); if (!p || !u) { printf("{\"error\":\"OOM\"}\n"); exit(3); }
++  if (nn == capn) { int nc = capn * 2; CHINIT((u64)capn + utsz + capn, (u64)capn * sizeof(Node) + ((u64)utsz + capn) * sizeof(int)); /* R-04(a): growth moves */ Node *p = realloc(nd, nc * sizeof(Node)); int *u = realloc(ut, (utsz + nc) * sizeof(int)); if (!p || !u) { printf("{\"error\":\"OOM\"}\n"); exit(3); }
+     cur_bytes += (nc - capn) * (sizeof(Node) + sizeof(int)); cum_bytes += nc * (sizeof(Node) + sizeof(int)); if (cur_bytes > peak_bytes) peak_bytes = cur_bytes; nd = p; ut = u; capn = nc; }
+   nd[nn].var = l; nd[nn].lo = lo; nd[nn].hi = hi; ut[utsz + nn] = ut[h]; ut[h] = nn; CHE(1); return nn++; }
+ /* computed table for AND, direct-mapped, cleared per clause */
+@@ -349,14 +363,16 @@
+   capn = 1024; nd = xalloc(capn * sizeof(Node)); utsz = 1 << 20; ut = malloc((utsz + capn) * sizeof(int)); memset(ut, -1, utsz * sizeof(int));
+   cur_bytes += (utsz + capn) * sizeof(int); cum_bytes += (utsz + capn) * sizeof(int); peak_bytes = cur_bytes;
+   nd[0].var = n; nd[1].var = n; nn = 2; csz = 1 << 18; ctab = xalloc(csz * sizeof(CE));
++  CHINIT((u64)utsz, (u64)utsz * sizeof(int)); CHINIT((u64)csz, (u64)csz * sizeof(CE)); /* R-04(a): unique table, computed table */
+   int root = 1; u64 peak_nodes = 2;
+-  for (int i = 0; i < m; i++) { int c = clause_bdd(i); for (int h = 0; h < csz; h++) ctab[h].a = -1; root = band_(root, c); if ((u64)nn > peak_nodes) peak_nodes = nn; }
++  for (int i = 0; i < m; i++) { int c = clause_bdd(i); for (int h = 0; h < csz; h++) ctab[h].a = -1; CHINIT((u64)csz, (u64)csz * sizeof(CE)); /* R-04(a): cache cleared per clause */ root = band_(root, c); if ((u64)nn > peak_nodes) peak_nodes = nn; }
+   Ch cb = ch_take();
+   mark = xalloc(nn * sizeof(int)); reach_cnt = 0; reach(root); int final = reach_cnt + (root >= 2 ? 2 : 1);
+   memset(mark, 0, nn * sizeof(int)); pc = xalloc(nn * sizeof(B));
+   int sat = root != 0; ch.unit++; char wit[260] = "";
+   if (sat) { M a; memset(&a, 0, sizeof a); int u = root; for (int l = 0; l < n; l++) { ch.unit++; if (u >= 2 && nd[u].var == l) { if (nd[u].lo != 0) u = nd[u].lo; else { u = nd[u].hi; a = mor(a, mbit(ord[l])); } } } word_of(a, wit); }
+   Ch cd = ch_take();
++  CHINIT((u64)nn, (u64)nn * sizeof(int)); /* R-04(a): memo marks cleared before counting (memset above) */
+   B top = pcount(root); int g = root >= 2 ? nd[root].var : n; B cnt = bz(); for (int s = 0; s < 256; s++) if ((top.l[s >> 6] >> (s & 63)) & 1 && s + g < 256) cnt.l[(s + g) >> 6] |= 1ULL << ((s + g) & 63);
+   Ch ck = ch_take();
+   int nat = natural_order(); char nth[3][260]; Ch cn = {0, 0, 0}; int nth_ok = 0;
+@@ -395,7 +411,7 @@
+   int x = -1; for (int i = 0; i < m && x < 0; i++) { int s = 0; for (int j = 0; j < clen[i]; j++) { int y = abs(lit[i][j]) - 1; if (asg[y] >= 0 && (asg[y] == 1) == (lit[i][j] > 0)) { s = 1; break; } } if (s) continue; for (int j = 0; j < clen[i]; j++) { int y = abs(lit[i][j]) - 1; if (asg[y] < 0) { x = y; break; } } }
+   int nf = nfree - tn - 1; asg[x] = 1; B a = cntgo(nf); asg[x] = 0; B b = cntgo(nf); asg[x] = -1;
+   for (int t = 0; t < tn; t++) asg[trail[t]] = -1; return badd(a, b); }
+-static int run_cnt(void) { asg = xalloc(n); memset(asg, -1, n); B c = cntgo(n); Ch k = ch_take();
++static int run_cnt(void) { asg = xalloc(n); memset(asg, -1, n); CHINIT((u64)n, (u64)n); /* R-04(a) */ B c = cntgo(n); Ch k = ch_take();
+   printf("{\"mode\":\"cnt\",\"n\":%d,\"m\":%d,\"nodes\":%llu,\"count\":\"", n, m, k_nodes); bprint(stdout, c); printf("\","); ch_print("charge_count", k); printf("}\n"); return 0; }
+ 
+ /* ============================================================ O-EX */

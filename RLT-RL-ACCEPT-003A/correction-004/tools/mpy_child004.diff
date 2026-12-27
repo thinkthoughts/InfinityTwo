@@ -1,0 +1,62 @@
+--- /tmp/mpy_sealed.py	2026-12-26 23:48:37.974857029 -0700
++++ RLT-RL-ACCEPT-003A/correction-004/tools/mpy_child004.py	2026-12-26 23:49:08.901335714 -0700
+@@ -1,5 +1,12 @@
+ #!/usr/bin/env python3
+-"""M-PY child: run one upstream method on one instance, from a pinned scratch clone, unmodified.
++"""M-PY child, Correction 004 (rules R-01 and R-02): mpy_child.py of candidate 8a02d03 with two changes.
++  R-01  A-COMP DECIDE takes the first cube the family yields, next(iter(family)), as O-CE1 and the C transcription
++        do; the sealed child scanned for min(fl). A-PROD DECIDE is unchanged (produce_first is the first in its order).
++  R-02  ENUM ends when every model is materialized in a list; hashing for certification is a separate CERTIFY phase.
++        This matches A-CL, whose hashing was already outside its ENUM phase.
++Every other line is the sealed child.
++
++M-PY child: run one upstream method on one instance, from a pinned scratch clone, unmodified.
+ 
+ usage: mpy_child.py UPSTREAM_DIR INSTANCES_JSONL INSTANCE_ID METHOD MODE [ORDER] [NTH_RANKS]
+   METHOD  comp | prod | closing | cl:enumerate_all | cl:davis_putnam | cl:dpll_jw | cl:cdcl
+@@ -123,19 +130,21 @@
+         def decide():
+             if not fl:
+                 return {"sat": 0, "witness": ""}
+-            # first cube in the descent's order is not recoverable from a frozenset; any cube serves DECIDE
+-            r = min(fl)
++            # R-01: first cube the family yields; no scan over the family
++            r = next(iter(fam))
+             return {"sat": 1, "witness": word(next(C.read_region(r, n)))}
+         out.update(phase("decide", decide))
+         out["count"] = str(phase("count", lambda: sum(1 << C.free_count(r, n) for r in fl)))
+         if os.environ.get("MPY_ENUM"):
+             def enum():
++                return [a for r in fl for a in C.read_region(r, n)]          # R-02: materialize only
++            models = phase("enum", enum)
++            def certify():
+                 h = H()
+-                for r in fl:
+-                    for a in C.read_region(r, n):
+-                        h.add(a)
++                for a in models:
++                    h.add(a)
+                 return h.out()
+-            out.update(phase("enum", enum))
++            out.update(phase("certify", certify)); del models
+         if list(order) == list(range(n)) and fl:
+             def nth():
+                 # cubes fix a prefix of x1..xn; ascending lexicographic (F before T) by their written prefix
+@@ -175,11 +184,14 @@
+     out["count"] = str(run("count", lambda led: P.produce_count(n, bnds, led)))
+     if os.environ.get("MPY_ENUM"):
+         def enum(led):
++            return list(P.produce(n, bnds, led))                             # R-02: materialize only
++        models = run("enum", enum)
++        def certify():
+             h = H()
+-            for x in P.produce(n, bnds, led):
+-                h.add(x)
++            for a in models:
++                h.add(a)
+             return h.out()
+-        out.update(run("enum", enum))
++        out.update(phase("certify", certify)); del models
+     if RANKS:
+         out["nth_native"] = [word(x) if x is not None else "" for x in
+                              [run(f"nth_native_{i}", lambda led, i=i: P.produce_nth(i, n, bnds, led)) for i in RANKS]]
