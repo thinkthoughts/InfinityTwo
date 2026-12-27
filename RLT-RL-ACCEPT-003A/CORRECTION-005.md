@@ -157,3 +157,13 @@ The pinned VPS command is given at the new acceptance commit. It runs `verify005
 - the sealed comparator and `mc004.c`.
 
 The base-commit versions of `verify004.py`, `verify004.sh` and `scoped_receipt.py` remain at `093bfdd` and are used by the reproduction controls. The BDD sensitivity experiment is registered separately and implemented only after review.
+
+## Addendum 1 (registered before its correction, after the registration commit `cbec71c`)
+
+**G-07b, found while preparing the implementation.** The M-PY children run under `python3 -I`, which ignores `PYTHONDONTWRITEBYTECODE`. They therefore write `__pycache__` into the pinned upstream clones. On a later run they may read that cache, whose timestamp validation stands in for the pinned source. The developer clones hold such folders now; `git diff` reports them clean, since git ignores them.
+
+**Rule V-R5.** `verify005.sh` checks each upstream clone's HEAD against its pin. It then runs from a private, pristine copy, extracted with `git archive <pin>`, and leaves the clone read only, so no bytecode cache is read or written there.
+
+**Controls:**
+- **R5-07b** reproduces the gap: a run of the base-commit rerun tool over a pristine clone leaves `__pycache__` in it.
+- **A5-07b** checks the fix: after `verify005.sh`, the upstream clone's listing with ignored files, taken with digests, equals its listing before.
