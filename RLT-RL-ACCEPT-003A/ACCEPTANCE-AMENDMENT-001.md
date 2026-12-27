@@ -1,6 +1,9 @@
 # RLT-RL-ACCEPT-003A — Acceptance Amendment 001: scoped acceptance with reconciled reproduction
 
-**Revision 2** (Correction 005, rules S-R1 … S-R6). Revision 1 stays at commit `093bfdd`. Revision 2 binds every input to the commit under acceptance and adds condition C-7.
+**Revision 3** (Correction 006, rules R6-1 … R6-3). Revision 1 is at commit `093bfdd` and revision 2 at `fa6d629`.
+- Revision 2 bound every input to the commit under acceptance and added condition C-7.
+- Revision 3 reads the reconciliation categories and the correctness row in the shapes their writers produce.
+- Revision 3 also lets a completed full verification be reused at a later commit when every verification path is byte-identical.
 
 **Status: PREPARED, NOT ADOPTED.** Adoption is the acceptor's act alone. The acceptor may also reject the amendment, ask for changes, or leave it unadopted.
 
@@ -42,11 +45,11 @@ It writes `scoped-receipt.json` and `scoped-receipt.tsv` into a new folder, DEST
 | | Condition | Rests on |
 |---|---|---|
 | C-1 | RECONCILIATION = RECONCILED, bound to this replay. The candidate is `8a02d03…`. The acceptance commit reconciled is an ancestor of the commit under acceptance. All eight reconciliation steps hold. Every replay input digest equals the current file, and the recorded replay receipt digest equals `receipt.tsv` | `reconciliation.json`, `reconciliation-receipt.tsv`, OUT |
-| C-2 | every count is a registered category and equals its list, with E-1 = 414, E-2 = 4 and UNEXPLAINED = 0 | `reconciliation.json` |
-| C-3 | ANSWER_CORRECTNESS = CERTIFIED in `receipt.tsv`, with `receipt.json` agreeing | the strict receipt |
+| C-2 | every category is an object `{"count": n, "items": [...]}`, as `reconcile.py` writes it, with `count` equal to its items and to `counts`; only registered categories; E-1 = 414, E-2 = 4 and UNEXPLAINED = 0 | `reconciliation.json` |
+| C-3 | the `receipt.tsv` row reads `CERTIFIED`, then `certified N`, `agreement-only M` and `failures 0`, tab-separated, as `receipt.py` writes it. Status and each number equal `receipt.json` | the strict receipt |
 | C-4 | CONTROL_COMPLETENESS is COMPLETE or INCOMPLETE_AS_REGISTERED. The Correction 004 report holds exactly P4-1 … P4-4 and A4-1 … A4-4, all passing. Its digest equals both the committed `controls004.json` and the verification report's | strict receipt, `controls004.json` |
 | C-5 | the acceptor's `bookkeeping-verdict.txt` reads exactly `AGREED` or `AGREED WITH NOTES`, with lines `acceptor:`, `date:` and `reviewed: CORRECTION-004.md <sha256>`, the digest taken at the commit under acceptance | `bookkeeping-verdict.txt` |
-| C-7 | independent full verification: mode `full`, the full-roster digest, VERIFY005 = SAME, CONTROLS004 = PASS, every check OK, the commit under acceptance, the candidate and the upstream pins. The host fingerprint differs from every fingerprint in `correction-005/evidence/developer-host.json` | `verify-report.json` |
+| C-7 | independent full verification: mode `full`, the full-roster digest, VERIFY005 = SAME, CONTROLS004 = PASS, every check OK, the candidate and the upstream pins. The report's commit is either the commit under acceptance, or an ancestor of it at which every verification path is byte-identical. Those paths are the candidate folder, `correction-004/`, the rosters, `verify005.sh`, `verify005.py` and the developer host record. The host fingerprint differs from every fingerprint in `correction-005/evidence/developer-host.json` | `verify-report.json` |
 
 The other values are:
 - **NOT_ACCEPTED_SCOPED**: the amendment is adopted and at least one condition fails.

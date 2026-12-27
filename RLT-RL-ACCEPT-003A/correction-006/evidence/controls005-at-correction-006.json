@@ -1,0 +1,372 @@
+{
+ "base": "093bfddb7fcd38ff460ae36ba18a49f9da6f3183",
+ "controls": [
+  {
+   "control": "R5-01",
+   "gap": "G-01",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-01",
+   "gap": "G-01",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-02",
+   "gap": "G-02",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-02",
+   "gap": "G-02",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-03",
+   "gap": "G-03",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-03",
+   "gap": "G-03",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-04",
+   "gap": "G-04",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "TRACEBACK KeyError: 'measured'",
+   "pass": true
+  },
+  {
+   "control": "A5-04",
+   "gap": "G-04",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-05",
+   "gap": "G-05",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-05",
+   "gap": "G-05",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-08",
+   "gap": "G-08",
+   "expected": "base tool misses the breach (SAME or traceback)",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-08",
+   "gap": "G-08",
+   "expected": "VERIFY005=INVALID or DIFFERENT",
+   "observed": "VERIFY005=DIFFERENT",
+   "pass": true
+  },
+  {
+   "control": "R5-04b",
+   "gap": "G-04",
+   "expected": "traceback, no verdict",
+   "observed": "TRACEBACK json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+   "pass": true
+  },
+  {
+   "control": "A5-04b",
+   "gap": "G-04",
+   "expected": "VERIFY005=INVALID",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "R5-03c",
+   "gap": "G-03",
+   "expected": "base tool misses a committed duplicate",
+   "observed": "VERIFY004=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-03c",
+   "gap": "G-03",
+   "expected": "VERIFY005=INVALID",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "P5-01",
+   "gap": "-",
+   "expected": "committed evidence against itself, full roster: VERIFY005=SAME",
+   "observed": "VERIFY005=SAME",
+   "pass": true
+  },
+  {
+   "control": "P5-02s",
+   "gap": "-",
+   "expected": "quick roster, exact subset: VERIFY005=SAME",
+   "observed": "VERIFY005=SAME",
+   "pass": true
+  },
+  {
+   "control": "A5-02q",
+   "gap": "G-02",
+   "expected": "quick roster less one record: VERIFY005=INVALID",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "A5-02u",
+   "gap": "G-02",
+   "expected": "full evidence against quick roster (unexpected records): VERIFY005=INVALID",
+   "observed": "VERIFY005=INVALID",
+   "pass": true
+  },
+  {
+   "control": "P5-04",
+   "gap": "-",
+   "expected": "honest synthetic fixture: ACCEPTED_SCOPED (fixture only)",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3']",
+   "pass": false
+  },
+  {
+   "control": "P5-05",
+   "gap": "-",
+   "expected": "adoption file absent: NOT_ADOPTED",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ADOPTED",
+   "pass": true
+  },
+  {
+   "control": "P5-061",
+   "gap": "-",
+   "expected": "only C-1 broken: NOT_ACCEPTED_SCOPED with exactly C-1 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-1', 'C-2', 'C-3']",
+   "pass": false
+  },
+  {
+   "control": "P5-062",
+   "gap": "-",
+   "expected": "only C-2 broken: NOT_ACCEPTED_SCOPED with exactly C-2 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3']",
+   "pass": false
+  },
+  {
+   "control": "P5-063",
+   "gap": "-",
+   "expected": "only C-3 broken: NOT_ACCEPTED_SCOPED with exactly C-3 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3']",
+   "pass": false
+  },
+  {
+   "control": "P5-064",
+   "gap": "-",
+   "expected": "only C-4 broken: NOT_ACCEPTED_SCOPED with exactly C-4 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-4']",
+   "pass": false
+  },
+  {
+   "control": "P5-065",
+   "gap": "-",
+   "expected": "only C-5 broken: NOT_ACCEPTED_SCOPED with exactly C-5 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-5']",
+   "pass": false
+  },
+  {
+   "control": "P5-067",
+   "gap": "-",
+   "expected": "only C-7 broken: NOT_ACCEPTED_SCOPED with exactly C-7 failing",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-7']",
+   "pass": false
+  },
+  {
+   "control": "R5-09",
+   "gap": "G-09",
+   "expected": "base tool adopts on 'ADOPTED WITH CHANGES'",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-09",
+   "gap": "G-09",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ADOPTED failing=['C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "R5-09b",
+   "gap": "G-09",
+   "expected": "base tool adopts on 'ADOPTEDX'",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-09b",
+   "gap": "G-09",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ADOPTED failing=['C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "R5-10",
+   "gap": "G-10",
+   "expected": "base tool takes AGREED from receipt.json over the acceptor's file",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-10",
+   "gap": "G-10",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-5']",
+   "pass": true
+  },
+  {
+   "control": "R5-11",
+   "gap": "G-11",
+   "expected": "base tool accepts an unbound reconciliation",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-11",
+   "gap": "G-11",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-1', 'C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "R5-12",
+   "gap": "G-12",
+   "expected": "base tool accepts a forged one-line control report",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-12",
+   "gap": "G-12",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-4']",
+   "pass": true
+  },
+  {
+   "control": "R5-13",
+   "gap": "G-13",
+   "expected": "base tool accepts with no verification report",
+   "observed": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+   "pass": true
+  },
+  {
+   "control": "A5-13",
+   "gap": "G-13",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-4', 'C-7']",
+   "pass": true
+  },
+  {
+   "control": "R5-14",
+   "gap": "G-14",
+   "expected": "base tool raises on malformed reconciliation.json",
+   "observed": "TRACEBACK json.decoder.JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+   "pass": true
+  },
+  {
+   "control": "A5-14",
+   "gap": "G-14",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-1', 'C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "A5-15",
+   "gap": "S-R5",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-7']",
+   "pass": true
+  },
+  {
+   "control": "A5-16",
+   "gap": "S-R5",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-2', 'C-3', 'C-7']",
+   "pass": true
+  },
+  {
+   "control": "A5-17",
+   "gap": "S-R3",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-1', 'C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "A5-18",
+   "gap": "S-R1",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ADOPTED failing=['C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "A5-19",
+   "gap": "S-R3",
+   "expected": "condition fails with its reason, receipt written",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED failing=['C-1', 'C-2', 'C-3']",
+   "pass": true
+  },
+  {
+   "control": "R5-06",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "R5-07",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "R5-07b",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "A5-06",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "P5-02",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "A5-07",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  },
+  {
+   "control": "A5-07b",
+   "pass": null,
+   "observed": "NOT_RUN (no --drivers)"
+  }
+ ],
+ "ran": 47,
+ "passed": 40,
+ "CONTROLS005": "FAIL"
+}

@@ -1,0 +1,426 @@
+{
+ "commit_under_test": "b4cababd9341479eec2e142432636eb061c55386",
+ "controls": [
+  {
+   "control": "P6-04",
+   "expected": "fixture shapes are the writers' shapes; writer lines present at HEAD",
+   "observed": {
+    "categories_objects": true,
+    "row": "ANSWER_CORRECTNESS\tCERTIFIED\tcertified 15981\tagreement-only 1236\tfailures 0",
+    "writer_reconcile": true,
+    "writer_receipt": true,
+    "reconciliation": "RECONCILED",
+    "counts": {
+     "E-1": 414,
+     "E-2": 4,
+     "MACHINE_DEPENDENT": 0,
+     "H-derived": 0,
+     "UNEXPLAINED": 0
+    }
+   },
+   "pass": true
+  },
+  {
+   "control": "R6-01",
+   "expected": "revision 2 fails C-2 on the genuine schema (counts read as 2)",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-2",
+     "C-3"
+    ],
+    "C-2": [
+     "category E-1: count 414 against 2 entries",
+     "category H-derived: count 0 against 2 entries"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "R6-02",
+   "expected": "revision 2 fails C-3 on the detailed row",
+   "observed": {
+    "failing": [
+     "C-2",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "R6-01b",
+   "expected": "revision 2 holds C-1 and C-4 on the genuine fixture (else a further finding)",
+   "observed": {
+    "failing": [
+     "C-2",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "R6-03",
+   "expected": "revision 2 fails C-7 on a completed report from an earlier commit",
+   "observed": {
+    "failing": [
+     "C-2",
+     "C-3",
+     "C-7"
+    ],
+    "C-7": [
+     "verification ran at fd9a923da96173ecabe01732dcca4ee23f6a6177, acceptance is at b4cababd9341479eec2e142432636eb061c55386"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-01",
+   "expected": "genuine fixture, adopted, AGREED, report reused under R6-3: ACCEPTED_SCOPED (fixture only)",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+    "failing": [],
+    "binding": {
+     "verification_commit": "fd9a923da96173ecabe01732dcca4ee23f6a6177",
+     "rule": "R6-3 reuse",
+     "verification_paths_changed": []
+    }
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-02",
+   "expected": "without adoption: NOT_ADOPTED",
+   "observed": "SCOPED_ACCEPTANCE=NOT_ADOPTED",
+   "pass": true
+  },
+  {
+   "control": "A6-01",
+   "expected": "category count differs from its items: C-2 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-02",
+   "expected": "categories as lists: C-2 fails (schema)",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-03",
+   "expected": "E-1 with 413 consistent items: C-2 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-04",
+   "expected": "row certified number differs from receipt.json: C-3 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-05",
+   "expected": "CERTIFIED with failures 1: C-3 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-06",
+   "expected": "bare CERTIFIED: C-3 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-07",
+   "expected": "status FAILURES: C-3 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-08",
+   "expected": "malformed token: C-3 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-10",
+   "expected": "report commit that is no ancestor: C-7 fails",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-7"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "A6-09",
+   "expected": "a verification path changed after the report's commit: C-7 fails, naming it",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-7"
+    ],
+    "binding": {
+     "verification_commit": "fd9a923da96173ecabe01732dcca4ee23f6a6177",
+     "rule": "R6-3 reuse",
+     "verification_paths_changed": [
+      "RLT-RL-ACCEPT-003A/correction-004"
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-04",
+   "expected": "Correction 005 case P5-04 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=ACCEPTED_SCOPED",
+    "failing": []
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-1",
+   "expected": "Correction 005 case P5-06/C-1 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-2",
+   "expected": "Correction 005 case P5-06/C-2 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-3",
+   "expected": "Correction 005 case P5-06/C-3 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-3"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-4",
+   "expected": "Correction 005 case P5-06/C-4 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-4"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-5",
+   "expected": "Correction 005 case P5-06/C-5 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-5"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 P5-06/C-7",
+   "expected": "Correction 005 case P5-06/C-7 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-7"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-09",
+   "expected": "Correction 005 case A5-09 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ADOPTED",
+    "failing": []
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-09b",
+   "expected": "Correction 005 case A5-09b on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ADOPTED",
+    "failing": []
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-10",
+   "expected": "Correction 005 case A5-10 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-5"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-11",
+   "expected": "Correction 005 case A5-11 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-12",
+   "expected": "Correction 005 case A5-12 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-4"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-13",
+   "expected": "Correction 005 case A5-13 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-4",
+     "C-7"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-14",
+   "expected": "Correction 005 case A5-14 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1",
+     "C-2"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-15",
+   "expected": "Correction 005 case A5-15 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-7"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-16",
+   "expected": "Correction 005 case A5-16 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-7"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-17",
+   "expected": "Correction 005 case A5-17 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-18",
+   "expected": "Correction 005 case A5-18 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ADOPTED",
+    "failing": []
+   },
+   "pass": true
+  },
+  {
+   "control": "P6-03 A5-19",
+   "expected": "Correction 005 case A5-19 on the genuine fixture: its registered verdict",
+   "observed": {
+    "last": "SCOPED_ACCEPTANCE=NOT_ACCEPTED_SCOPED",
+    "failing": [
+     "C-1"
+    ]
+   },
+   "pass": true
+  }
+ ],
+ "ran": 36,
+ "passed": 36,
+ "CONTROLS006": "PASS"
+}
