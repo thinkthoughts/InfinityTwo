@@ -125,6 +125,8 @@ Verification: from a fresh clone of the new acceptance commit, the seal stages, 
 | I-1 | RC-5 (the reconciler crashed) | `reconcile.py` mapped machine-dependent Python runs to their certificate rows with the key indexed off by one | py keys `(id, method, mode)` map to `(id, method, mode)`; C keys to `(id, method, "c")` |
 | I-2 | RC-1 (a false pass) | for its first `O-DPLL:first` instance the sealed peak is exactly the erratum plus one, so the test's "erratum + 1" equalled the sealed value and left nothing to detect; the test also shared, and mutated, the erratum objects between cases | the perturbation is chosen to differ from both the erratum and the sealed value; every case deep-copies the erratum |
 
+| I-3 | the fresh-clone end-to-end run (the checkout was no longer clean afterwards) | loading `strict_verify.py` through `importlib` made CPython write `tools/__pycache__/` into the checkout, the same mechanism as Correction 002's cause | `reconcile.py` sets `sys.dont_write_bytecode` before the import; `reconcile.sh` checks the checkout is clean before and after (`git status --porcelain --ignored`) and reports CHECKOUT=DIRTY otherwise |
+
 **Tool added: `tools/rederive_e1.py`.** It is the VPS re-derivation of E-1 (Correction §3). `reconcile.sh` runs, in order:
 1. the interpreter check against the replay's `python.lock`;
 2. the seal;

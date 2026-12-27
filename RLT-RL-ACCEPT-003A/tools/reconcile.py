@@ -12,6 +12,7 @@ E-1, E-2, MACHINE_DEPENDENT, H-derived, or UNEXPLAINED. The strict verdict is re
 import hashlib, importlib.util, json, sys
 from pathlib import Path
 
+sys.dont_write_bytecode = True   # implementation note I-3: importing strict_verify must not write a cache into the checkout
 REPO, OUT, REP = Path(sys.argv[1]).resolve(), Path(sys.argv[2]).resolve(), Path(sys.argv[3]).resolve()
 REP.mkdir(parents=True, exist_ok=True)
 EV, ER, W = REPO / "RLT-RL-003A/evidence", REPO / "RLT-RL-ACCEPT-003A/errata", OUT / "work/out"
