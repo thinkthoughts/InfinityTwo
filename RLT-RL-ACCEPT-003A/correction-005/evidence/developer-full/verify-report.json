@@ -1,0 +1,38 @@
+{
+ "report": "RLT-RL-ACCEPT-003A Correction 005 verify-report",
+ "mode": "full",
+ "roster": "full.json",
+ "roster_sha256": "8abd93f47dacd085c0928396dc1cee8f4d4cef7ed48d2ba28f8f3b4c82052012",
+ "acceptance_commit": "fd9a923da96173ecabe01732dcca4ee23f6a6177",
+ "candidate": "8a02d03d1263282fca0ff7a45af7e63d76fcbbb6",
+ "upstream_heads": {
+  "3SAT": "348d7a258546cbcd83fa00bd0e8013d37cedd1d5",
+  "pvnp": "1c6810de094eb55497c94e315417175d88ae46fa"
+ },
+ "host_fingerprint": "9b0effb4038813457b853355579a79b1ce5676cd8f44b2e79f06d9f3ed0563fd",
+ "python": "3.13.18",
+ "gcc": "13.3.0",
+ "checks": {
+  "checkout-before": "OK",
+  "pins": "OK",
+  "mc-sealed": "OK",
+  "mc004-diff": "OK",
+  "mpy004-diff": "OK",
+  "controls004": "OK",
+  "controls004-equal": "OK",
+  "upstream-unchanged": "OK",
+  "checkout-after": "OK"
+ },
+ "VERIFY005": "SAME",
+ "n_invalid": 0,
+ "n_different": 0,
+ "CONTROLS004": "PASS",
+ "controls004_sha256": "94263fac00989b007d43e2ff75353caa9f6634c8a6c939017a2666743481b984",
+ "fresh_sha256": {
+  "c004-ce1-noenum.jsonl": "33a8ae8f48d310410fe7da6bae20190843ecda6f07f630cf4b9aeb2bb17d6bc7",
+  "c004.jsonl": "416c3ea1d335d1061897556e6209e73f809f6b5dc5f280fc1ba19188cc71b1f8",
+  "pvnp_ast.jsonl": "e072b8200c3951d6d7ba2b596882e6882e15f20c76406b36e24b970cf8ba3712",
+  "py004.jsonl": "e222014c3ad325d4e252bff378c04a9690663d588cbe11d84977ddd3b641d58f"
+ },
+ "VERIFY005_REPORT": "SAME"
+}

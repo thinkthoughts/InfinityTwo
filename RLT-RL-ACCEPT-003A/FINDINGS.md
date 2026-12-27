@@ -51,7 +51,12 @@ The certificates share no code with the methods. The replay's own certificate re
 
 Both errata are stored beside the sealed evidence, in `errata/`, with a manifest and with rederivation from the sealed tools.
 
-**Scoped acceptance.** Acceptance Amendment 001 defines a separate line, SCOPED_ACCEPTANCE. It would accept this reconciled reproduction together with conditions 1, 3 and 5 of this report. It is prepared and unadopted, and it leaves the strict verdict as recorded.
+**Scoped acceptance.** Acceptance Amendment 001 (revision 2, Correction 005) defines a separate line, SCOPED_ACCEPTANCE. It would accept this reconciled reproduction together with Sections 1 and 3 of this report, and it requires three things:
+- the acceptor's own bookkeeping verdict;
+- a reconciliation bound to this replay;
+- an independent full verification of Correction 004.
+
+It is prepared and unadopted, and it leaves the strict verdict as recorded.
 
 ## 3. Validated computational-cost comparisons
 

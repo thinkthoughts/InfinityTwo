@@ -7,8 +7,8 @@ b9a2bbb7e9a9a1c38cb41a469bff25f090dcffc2d5f76a8bd89f4f7ef952e107  ./CORRECTION-0
 413d9625b3f462bf1add96fb0b4fee53bcccc0c6f506eef70ca61ce1990807d5  ./CORRECTION-003.md
 007e98e8d3121ae40492fd70bc9cf143fb0b6d61f064f0e3ebf7ab6f96b1885c  ./CORRECTION-004.md
 a29268ddb92201bc39d3b557189cc5bf587de594c6ecb9cf020db5594c0a1f1f  ./CORRECTION-005.md
-29b6d5f0482f9eab3b94388dc9748d1168b2cab99d7f797aca268d564a71575a  ./FINDINGS.md
-18f6e3eeaaad4cb1e5d1f0fb50286e9ea1589764eed38c541cfaf8b73a6967f5  ./README.md
+6bcf4a95950f4bfc5c4ed81d1c64628c0a08b498ddc7fa83a55025217f2b946f  ./FINDINGS.md
+f4902f9856fa932ec323246873ebc82b9a605a4b94c0d908d9d4ca28a7bdd6ed  ./README.md
 c997e5993bdb4845de1cd6881fdaf3719e6917b8de29535c22ea5dc515bb5703  ./accept.sh
 3afabc4ff9effe6427d67abb0c0db947d173bef54fd6bcd1e04c261cc6e6aabd  ./correction-004/CONCLUSIONS.md
 198b9241aec89088bfa4955214140bb7887bca477ec8c53379db2f251df57ee5  ./correction-004/c/mc.sealed.c
@@ -30,6 +30,12 @@ b682cb9f924e9e82cf058b37f113e757f03b12d7c59849c464f4b930cfb9611c  ./correction-0
 3dafd883a361b792330c129bdcf899b79904d2e1121e20428b41aff16761d5e7  ./correction-004/tools/rerun_py.py
 3a8edc3dafac7c892c1d7dc4dc32d833933141fc7b7ae14ca7f522c0146c3692  ./correction-004/tools/verify004.py
 d4297471f789dc9f173b796bcefbebe8d8fdb66925406aff583c3c07ee2b0574  ./correction-004/verify004.sh
+f03c66d41a60f0d6b2dcdb24d0c1da12f6a2ff3d544258793ca480ce82e63842  ./correction-005/RESULTS.md
+8f576a26735e310261ddd588463a7b43e34938025315c777bd352f23addaa9d7  ./correction-005/evidence/controls005.json
+7b6ba6c8eb3dc583e8297f1bbc99255f244823f3bc74c40b1a6392a6b22fb965  ./correction-005/evidence/developer-full/checks.txt
+94263fac00989b007d43e2ff75353caa9f6634c8a6c939017a2666743481b984  ./correction-005/evidence/developer-full/controls004.json
+1def8021fd128f3d8697ab1408dcf3266a7c8f0c739041e1daf8dda539610220  ./correction-005/evidence/developer-full/verify-report.json
+ac70742d01c6413d196d591aae144d7cc730f0e65b8effd79778427c3ce126bc  ./correction-005/evidence/developer-full/verify.json
 a40508a0a174bdc75939b789f93159cb0afb3846cf1124d46f4e197c75fbb322  ./correction-005/evidence/developer-host.json
 8abd93f47dacd085c0928396dc1cee8f4d4cef7ed48d2ba28f8f3b4c82052012  ./correction-005/rosters/full.json
 d68ec2a474633123caf65d5c3d8a96cbb021994a40e0bfad33009674c51b3423  ./correction-005/rosters/quick.json

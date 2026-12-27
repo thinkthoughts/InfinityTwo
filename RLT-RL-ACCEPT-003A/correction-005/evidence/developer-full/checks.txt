@@ -1,0 +1,9 @@
+checkout-before=OK
+pins=OK
+mc-sealed=OK
+mc004-diff=OK
+mpy004-diff=OK
+controls004=OK
+controls004-equal=OK
+upstream-unchanged=OK
+checkout-after=OK
