@@ -1,0 +1,8 @@
+{
+ "record": "RLT-RL-ACCEPT-003A Correction 005 developer host fingerprints (rule S-R5)",
+ "formula": "sha256(hostname + '\\n' + /etc/machine-id (or 'none') + '\\n' + first /proc/cpuinfo 'model name')",
+ "host_fingerprints": [
+  "9b0effb4038813457b853355579a79b1ce5676cd8f44b2e79f06d9f3ed0563fd"
+ ],
+ "note": "Self-reported. A fingerprint separates machines; it cannot show who ran a command. Every developer run of verify005.sh adds its fingerprint here. The acceptor's own run is the evidence of independence."
+}

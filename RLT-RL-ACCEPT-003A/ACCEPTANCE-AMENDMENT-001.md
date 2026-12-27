@@ -1,30 +1,58 @@
 # RLT-RL-ACCEPT-003A — Acceptance Amendment 001: scoped acceptance with reconciled reproduction
 
-**Status: PREPARED, NOT ADOPTED.** Adoption is the acceptor's act alone. It takes effect only when the acceptor writes `OUT/amendment-001-adopted.txt` with a first line beginning `ADOPTED`, followed by their name and the date. The acceptor may also reject it, amend it, or leave it unadopted.
+**Revision 2** (Correction 005, rules S-R1 … S-R6). Revision 1 stays at commit `093bfdd`. Revision 2 binds every input to the commit under acceptance and adds condition C-7.
+
+**Status: PREPARED, NOT ADOPTED.** Adoption is the acceptor's act alone. The acceptor may also reject the amendment, ask for changes, or leave it unadopted.
+
+## Adoption
+
+Adoption takes effect when the acceptor writes `OUT/amendment-001-adopted.txt` with exactly these four lines:
+
+```
+ADOPTED
+acceptor: <name>
+date: YYYY-MM-DD
+amendment_sha256: <SHA-256 of this file at the commit under acceptance>
+```
+
+- `NOT ADOPTED`, or any other first line, gives NOT_ADOPTED.
+- `ADOPTED WITH CHANGES: …` is recorded as a request for a new amendment, and also gives NOT_ADOPTED.
 
 ## What stays exactly as it is
 
 - **The strict verdict.** The independent VPS replay's strict comparison is REPRODUCTION = DIFFERENT, and its receipt reads ACCEPTANCE = NOT_SAME. Both remain the record of that replay. This amendment adds a second, separately named line beside them.
 - **The strict definition.** Correction 001 D-1 still defines ACCEPTANCE = SAME, and `receipt.py` keeps computing it unchanged.
-- **Every earlier file.** This includes the candidate `8a02d03`, both failed VPS attempts, the receipts, errata E-1 and E-2, the reconciliation report, the negative findings and Corrections 001–004. All of them stay as committed.
+- **Every earlier file.** This includes the candidate `8a02d03`, both failed VPS attempts, the receipts, errata E-1 and E-2, the reconciliation report, the negative findings and Corrections 001–005. All of them stay as committed.
 
 ## The scoped line
 
-`tools/scoped_receipt.py` reads three inputs: the strict receipt, the reconciliation report and the Correction 004 control report. It writes `OUT/scoped-receipt.json` and `OUT/scoped-receipt.tsv`, and leaves the strict receipt files as they are, recording the strict receipt's SHA-256.
+```
+python3 -I -B RLT-RL-ACCEPT-003A/tools/scoped_receipt.py OUT RECON_REPORT VERIFY_REPORT DEST
+```
 
-**SCOPED_ACCEPTANCE = ACCEPTED_SCOPED** requires all five conditions:
+`tools/scoped_receipt.py` reads three things:
+- the strict replay folder OUT, read only, including the acceptor's two files;
+- the reconciliation report folder;
+- the `verify-report.json` written by `correction-005/verify005.sh full`, with `controls004.json` beside it.
+
+It writes `scoped-receipt.json` and `scoped-receipt.tsv` into a new folder, DEST. The commit under acceptance is the HEAD of the clone that holds the tool, and every committed digest is read at that commit. A missing or malformed input makes its condition fail, with the reason recorded, and the receipt is still written.
+
+**SCOPED_ACCEPTANCE = ACCEPTED_SCOPED** requires adoption (C-6) and all six of these conditions:
 
 | | Condition | Rests on |
 |---|---|---|
-| C-1 | RECONCILIATION = RECONCILED, with UNEXPLAINED = 0 | `reconciliation.json` |
-| C-2 | every reconciled difference falls in a category registered in Correction 003: E-1, E-2, MACHINE_DEPENDENT, H-derived | `reconciliation.json` counts |
-| C-3 | ANSWER_CORRECTNESS = CERTIFIED | the strict receipt |
-| C-4 | every executed control passes, including Correction 004's P4-1 … P4-4 and A4-1 … A4-4 | the strict receipt and `controls004.py` |
-| C-5 | BOOKKEEPING = AGREED or AGREED WITH NOTES, written by the acceptor after reading Correction 004 | `bookkeeping-verdict.txt` |
+| C-1 | RECONCILIATION = RECONCILED, bound to this replay. The candidate is `8a02d03…`. The acceptance commit reconciled is an ancestor of the commit under acceptance. All eight reconciliation steps hold. Every replay input digest equals the current file, and the recorded replay receipt digest equals `receipt.tsv` | `reconciliation.json`, `reconciliation-receipt.tsv`, OUT |
+| C-2 | every count is a registered category and equals its list, with E-1 = 414, E-2 = 4 and UNEXPLAINED = 0 | `reconciliation.json` |
+| C-3 | ANSWER_CORRECTNESS = CERTIFIED in `receipt.tsv`, with `receipt.json` agreeing | the strict receipt |
+| C-4 | CONTROL_COMPLETENESS is COMPLETE or INCOMPLETE_AS_REGISTERED. The Correction 004 report holds exactly P4-1 … P4-4 and A4-1 … A4-4, all passing. Its digest equals both the committed `controls004.json` and the verification report's | strict receipt, `controls004.json` |
+| C-5 | the acceptor's `bookkeeping-verdict.txt` reads exactly `AGREED` or `AGREED WITH NOTES`, with lines `acceptor:`, `date:` and `reviewed: CORRECTION-004.md <sha256>`, the digest taken at the commit under acceptance | `bookkeeping-verdict.txt` |
+| C-7 | independent full verification: mode `full`, the full-roster digest, VERIFY005 = SAME, CONTROLS004 = PASS, every check OK, the commit under acceptance, the candidate and the upstream pins. The host fingerprint differs from every fingerprint in `correction-005/evidence/developer-host.json` | `verify-report.json` |
 
 The other values are:
 - **NOT_ACCEPTED_SCOPED**: the amendment is adopted and at least one condition fails.
-- **NOT_ADOPTED**: the adoption file is absent. This is the value today.
+- **NOT_ADOPTED**: adoption is absent or malformed. This is the value today.
+
+The host fingerprint is self-reported. It separates machines, and cannot show who ran a command; the acceptor's own run of `verify005.sh full` is the evidence of independence.
 
 ## Scope of a scoped acceptance
 
@@ -49,15 +77,11 @@ The other values are:
 
 The VPS replay ran the sealed meters, so its reconciliation compares like with like: sealed against replay. Correction 004's values form a separate layer in `correction-004/evidence/`, stored beside the sealed evidence. Both are reproducible:
 
-- **MODEL-tier recomputations** (C meter `mc004`, AST instrument) are deterministic. A fresh clone reproduces them exactly, and `correction-004/verify004.sh` checks this.
+- **MODEL-tier recomputations** (C meter `mc004`, AST instrument) are deterministic. A fresh clone reproduces them exactly, and `correction-005/verify005.sh` checks this against exact rosters.
 - **M-PY reruns under R-01/R-02** are MEASURED for their CPU phases. They are deterministic for counts, hashes and witnesses, and those are compared exactly.
 
-An acceptor who wants the Correction 004 layer replayed independently can run `correction-004/verify004.sh --full`. It takes about 15 minutes of C and 10 of Python on two cores.
+Condition C-7 asks for the Correction 004 layer to be replayed independently with `correction-005/verify005.sh full`. It takes about 15 minutes of C and 10 of Python on two cores.
 
 ## Adoption record
 
-```
-ADOPTED | NOT ADOPTED | ADOPTED WITH CHANGES: ...
-acceptor:
-date:
-```
+The record is the acceptor's file `OUT/amendment-001-adopted.txt`, in the four-line form given under Adoption. Nothing in this repository records an adoption.
