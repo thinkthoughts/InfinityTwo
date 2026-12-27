@@ -9,7 +9,7 @@ b9a2bbb7e9a9a1c38cb41a469bff25f090dcffc2d5f76a8bd89f4f7ef952e107  ./CORRECTION-0
 29b6d5f0482f9eab3b94388dc9748d1168b2cab99d7f797aca268d564a71575a  ./FINDINGS.md
 18f6e3eeaaad4cb1e5d1f0fb50286e9ea1589764eed38c541cfaf8b73a6967f5  ./README.md
 c997e5993bdb4845de1cd6881fdaf3719e6917b8de29535c22ea5dc515bb5703  ./accept.sh
-6e536c978b6e0160d40a9dcaf151f36f938f1add9163c01c342e02bb80d7bef2  ./correction-004/CONCLUSIONS.md
+3afabc4ff9effe6427d67abb0c0db947d173bef54fd6bcd1e04c261cc6e6aabd  ./correction-004/CONCLUSIONS.md
 198b9241aec89088bfa4955214140bb7887bca477ec8c53379db2f251df57ee5  ./correction-004/c/mc.sealed.c
 c762bd8048c5dacfc2690671cacbd877472bacd87df24b173a1c71b6b601dd3a  ./correction-004/c/mc004.c
 ad928bda453741e0e3502bc8ba733e5c8c1a61448597db4081a2ec5b9572c7b2  ./correction-004/c/mc004.diff
@@ -28,7 +28,7 @@ dc5945ae8e2d0a91c456a32abc084ad39df52093274ffcb137277b5fd3563e6c  ./correction-0
 b682cb9f924e9e82cf058b37f113e757f03b12d7c59849c464f4b930cfb9611c  ./correction-004/tools/rerun_c.py
 3dafd883a361b792330c129bdcf899b79904d2e1121e20428b41aff16761d5e7  ./correction-004/tools/rerun_py.py
 3a8edc3dafac7c892c1d7dc4dc32d833933141fc7b7ae14ca7f522c0146c3692  ./correction-004/tools/verify004.py
-d432e5e25fc0e6cd6076bae4e520c5e3e0bddc35f0f8553ef6310c3e55c587b7  ./correction-004/verify004.sh
+d4297471f789dc9f173b796bcefbebe8d8fdb66925406aff583c3c07ee2b0574  ./correction-004/verify004.sh
 4d169441c271f7ae023a69b5b095470fba18ead94be6f88f2935f00c32f5cd09  ./errata/E-1-dpll-first.jsonl
 7afdac4d758e7cd156c5a1148313d7b9d77172e1683665147df05aab7a6f5d3d  ./errata/E-2-series-stop-reason.jsonl
 26e4bc2a99895c1435367d27428cb4fd7a63baa24c220c3f4eb8a25d3e65e8ff  ./errata/MANIFEST.json

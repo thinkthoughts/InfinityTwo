@@ -14,10 +14,11 @@ done
 F=$(mktemp -d); B=$F/bin; mkdir -p $B "$F/fresh" "$WORK/tmp004"
 echo "== sealed source and documented diff"
 git -C "$REPO" show $CAND:RLT-RL-003A/c/mc.c > $B/mc.c
-cmp $B/mc.c "$HERE/c/mc.sealed.c" && echo "mc.sealed.c=SEALED"
-( cd "$HERE/c" && diff -u mc.sealed.c mc004.c > $B/d.diff || true ); cmp $B/d.diff "$HERE/c/mc004.diff" && echo "mc004.diff=SAME"
+cmp $B/mc.c "$HERE/c/mc.sealed.c" && echo "mc.sealed.c=SEALED" || { echo "mc.sealed.c=DIFFERENT"; exit 1; }
+# diff headers carry file times, which a clone resets; bodies are compared (I-5)
+( cd "$HERE/c" && diff -u mc.sealed.c mc004.c | tail -n +3 > $B/d.diff || true ); tail -n +3 "$HERE/c/mc004.diff" | cmp - $B/d.diff && echo "mc004.diff=SAME" || { echo "mc004.diff=DIFFERENT"; exit 1; }
 git -C "$REPO" show $CAND:RLT-RL-003A/tools/mpy_child.py > $B/mpy_child.py
-( cd "$B" && diff -u mpy_child.py "$HERE/tools/mpy_child004.py" | tail -n +3 > d2.diff || true ); tail -n +3 "$HERE/tools/mpy_child004.diff" | cmp - $B/d2.diff && echo "mpy_child004.diff=SAME"
+( cd "$B" && diff -u mpy_child.py "$HERE/tools/mpy_child004.py" | tail -n +3 > d2.diff || true ); tail -n +3 "$HERE/tools/mpy_child004.diff" | cmp - $B/d2.diff && echo "mpy_child004.diff=SAME" || { echo "mpy_child004.diff=DIFFERENT"; exit 1; }
 git -C "$REPO" show $CAND:RLT-RL-003A/c/runner.c > $B/runner.c
 gcc -O2 -march=native -w -o $B/mc004 "$HERE/c/mc004.c"; gcc -O2 -w -o $B/runner $B/runner.c
 echo "== recompute ($MODE)"
@@ -26,7 +27,7 @@ python3 -I "$HERE/tools/rerun_c.py" "$REPO" "$WORK" $B/mc004 $B/runner "$F/fresh
 python3 -I "$HERE/tools/rerun_c.py" "$REPO" "$WORK" $B/mc004 $B/runner "$F/fresh/c004-ce1-noenum.jsonl" --ce1-noenum
 python3 -I "$HERE/tools/ast_charge.py" "$WORK/up" "$F/fresh/pvnp_ast.jsonl"
 python3 -I "$HERE/tools/rerun_py.py" "$REPO" "$WORK" $B/runner "$F/fresh/py004.jsonl" $LP
-python3 -I "$HERE/tools/verify004.py" "$HERE/evidence" "$F/fresh"
+python3 -I "$HERE/tools/verify004.py" "$HERE/evidence" "$F/fresh" | tee $F/v.txt; tail -1 $F/v.txt | grep -qx VERIFY004=SAME || exit 1
 echo "== predictions and controls on the committed evidence"
 python3 -I "$HERE/tools/controls004.py" "$REPO" "$WORK" $B/mc004 $B/runner "$F/controls004.json" | tail -1
 cmp "$F/controls004.json" "$HERE/evidence/controls004.json" && echo "controls004.json=SAME"

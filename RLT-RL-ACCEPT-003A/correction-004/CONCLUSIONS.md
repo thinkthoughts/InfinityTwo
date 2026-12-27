@@ -74,6 +74,7 @@ The rows below 0.05 s lie under the registered noise floor and carry no predicti
   - `evidence/c004.attempt1.jsonl`
   - `evidence/c004.attempt1-failed-keys.jsonl`
 - **Registration count.** B-03 says 68 `h14-read` runs. The sealed evidence holds 66, two bases × 33 values of b, and all 66 were recomputed.
+- **I-5, verification script.** The first fresh-clone run of `verify004.sh` compared `mc004.diff` byte for byte, and a diff's header carries file times, which a clone resets. The check now compares diff bodies, and every check exits on failure. That first run is otherwise reported in the commit after it: VERIFY004=SAME, CONTROLS004=PASS.
 - **MEASURED sharing.** Attempt 2 of the M-C rerun ran beside the first M-PY reruns, about 230 records. Their phase times shared the two cores. Both directional predictions held regardless.
 
 ## Do the published conclusions survive?
