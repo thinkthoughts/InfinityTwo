@@ -6,7 +6,7 @@ REPO is a clean clone at the commit under test. The fixture's replay is the seal
 applied, finished by the real writers: strict_verify.py (compare-strict.json), receipt.py (receipt.tsv, receipt.json)
 and reconcile.sh (the reconciliation report). The verification report is Correction 005's committed developer full
 report, written by verify005.sh, with its host fingerprint replaced. Only the acceptor's two files and the stage result
-tokens (written by accept.sh in a real replay) are written by hand. Fixture verdicts show the tool's logic only.
+tokens (written by accept.sh in a real replay) are written by hand; python.lock comes from accept.sh's own pylock. Fixture verdicts show the tool's logic only.
 Starts no measurement. Last line: CONTROLS006=PASS | FAIL.
 """
 import copy, hashlib, json, re, shutil, subprocess, sys, tempfile
@@ -52,6 +52,9 @@ def build_base():
     W(w / "py.jsonl", p)
     for s in STAGES:
         if s != "bookkeeping": (out / f"{s}.result").write_text("SAME\n")       # as accept.sh writes a stage that passed
+    # I-6: python.lock, written by accept.sh's own pylock function (its preflight writes it into every replay)
+    pyl = next(l for l in at("RLT-RL-ACCEPT-003A/accept.sh").decode().splitlines() if l.startswith("pylock() {"))
+    (out / "python.lock").write_text(subprocess.run(["sh", "-c", pyl + "\npylock"], capture_output=True, text=True, check=True).stdout)
     cs = subprocess.run([sys.executable, "-I", "-B", str(H / "strict_verify.py"), str(EV), str(w)], capture_output=True, text=True).stdout
     (out / "compare-strict.json").write_text(cs)
     subprocess.run([sys.executable, "-I", "-B", str(H / "receipt.py"), str(out), CAND, HEAD, *STAGES], capture_output=True, text=True, check=True)

@@ -44,7 +44,8 @@ d68ec2a474633123caf65d5c3d8a96cbb021994a40e0bfad33009674c51b3423  ./correction-0
 35aab19effe1fcfc44d34cbbdb6b8deb68082e27dcccd2dc28cfa0c814456cce  ./correction-005/tools/make_rosters.py
 7c171d319c91cc9d79a7453914e1331e38a947e1fef2c1aa813ace0c94255b84  ./correction-005/tools/verify005.py
 0a38eece5b63c645afbcb51493852db85609d461ce71341e189079fd0db46529  ./correction-005/verify005.sh
-94e0f4d9ed0bf7d018aee1b0880d6b016e816d6806f0faea3591520faeae2d40  ./correction-006/tools/gaps006.py
+b58e1c748c481d79224e35e6d5f0108a9b29cb4ee0c2831e044b168003e392d9  ./correction-006/evidence/controls006.attempt1.json
+abf88b0d00acb86b762abb647a006456e93bf7c92e621713ccd6e7e3dc88df1f  ./correction-006/tools/gaps006.py
 4d169441c271f7ae023a69b5b095470fba18ead94be6f88f2935f00c32f5cd09  ./errata/E-1-dpll-first.jsonl
 7afdac4d758e7cd156c5a1148313d7b9d77172e1683665147df05aab7a6f5d3d  ./errata/E-2-series-stop-reason.jsonl
 26e4bc2a99895c1435367d27428cb4fd7a63baa24c220c3f4eb8a25d3e65e8ff  ./errata/MANIFEST.json
