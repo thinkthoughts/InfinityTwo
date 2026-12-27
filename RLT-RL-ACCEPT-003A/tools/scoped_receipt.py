@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ACCEPTANCE-AMENDMENT-001, revision 2 (Correction 005 rules S-R1 ... S-R6): the scoped acceptance line.
+"""ACCEPTANCE-AMENDMENT-001, revision 3 (Correction 005 rules S-R1 ... S-R6; Correction 006 rules R6-1 ... R6-3).
 
 usage: scoped_receipt.py OUT RECON_REPORT_DIR VERIFY_REPORT DEST
   OUT               the strict replay's output folder, read only: receipt.tsv, receipt.json, compare-strict.json,
@@ -9,7 +9,7 @@ usage: scoped_receipt.py OUT RECON_REPORT_DIR VERIFY_REPORT DEST
   DEST              new folder (must not exist) for scoped-receipt.json and scoped-receipt.tsv
 The commit under acceptance is HEAD of the repository holding this script; every digest is taken at that commit.
 Last line: SCOPED_ACCEPTANCE=ACCEPTED_SCOPED | NOT_ACCEPTED_SCOPED | NOT_ADOPTED. The receipt is always written.
-Revision 1 of this tool is at commit 093bfdd; Correction 005's reproduction controls run it from there.
+Revision 1 of this tool is at commit 093bfdd and revision 2 at fa6d629; the reproduction controls run them from there.
 """
 import hashlib, json, re, subprocess, sys
 from pathlib import Path
@@ -23,6 +23,12 @@ CATS = {"E-1", "E-2", "MACHINE_DEPENDENT", "H-derived"}
 EXACT = {"E-1": 414, "E-2": 4, "UNEXPLAINED": 0}
 DATE = re.compile(r"\d{4}-\d{2}-\d{2}$")
 SHA = re.compile(r"[0-9a-f]{64}$")
+# R6-2: the row receipt.py writes (line 118) when the replay's certificates exist
+CORRECT_ROW = re.compile(r"(CERTIFIED|FAILURES)\tcertified (\d+)\tagreement-only (\d+)\tfailures (\d+)")
+# R6-3: the paths a full verification depends on; a report from an ancestor commit is reused when these are byte-identical
+VERIFY_PATHS = ["RLT-RL-003A", "RLT-RL-ACCEPT-003A/correction-004", "RLT-RL-ACCEPT-003A/correction-005/rosters",
+                "RLT-RL-ACCEPT-003A/correction-005/verify005.sh", "RLT-RL-ACCEPT-003A/correction-005/tools/verify005.py",
+                "RLT-RL-ACCEPT-003A/correction-005/evidence/developer-host.json"]
 
 HERE = Path(__file__).resolve().parent
 REPO = Path(subprocess.run(["git", "-C", str(HERE), "rev-parse", "--show-toplevel"], capture_output=True, text=True).stdout.strip())
@@ -122,7 +128,13 @@ def main(argv):
         counts, cats = r.get("counts"), r.get("categories")
         if not isinstance(counts, dict) or not isinstance(cats, dict): raise Bad("counts or categories missing")
         why = [f"unregistered category {k}" for k in counts if k not in CATS | {"UNEXPLAINED"}]
-        why += [f"category {k}: count {counts.get(k)} against {len(cats.get(k, []))} entries" for k in CATS if counts.get(k) != len(cats.get(k, []))]
+        why += [f"unregistered category {k} in categories" for k in cats if k not in CATS]
+        for k in sorted(CATS):                                # R6-1: {"count": n, "items": [...]}, as reconcile.py writes it
+            v = cats.get(k)
+            if not (isinstance(v, dict) and set(v) == {"count", "items"} and type(v["count"]) is int and isinstance(v["items"], list)):
+                why.append(f"category {k}: schema (expected an object with integer count and list items, found {type(v).__name__})"); continue
+            if not (v["count"] == len(v["items"]) == counts.get(k)):
+                why.append(f"category {k}: count {v['count']}, items {len(v['items'])}, counts {counts.get(k)}")
         if counts.get("UNEXPLAINED") != len(r.get("unexplained", [])): why.append("UNEXPLAINED count against its list")
         why += [f"{k}: {counts.get(k)}, registered {v}" for k, v in EXACT.items() if counts.get(k) != v]
         return why
@@ -132,10 +144,22 @@ def main(argv):
         if t.get("candidate") != CAND: raise Bad(f"strict receipt candidate {t.get('candidate')!r}")
         return t
 
-    def c3():
-        t = strict(); why = [] if t.get("ANSWER_CORRECTNESS") == "CERTIFIED" else [f"ANSWER_CORRECTNESS {t.get('ANSWER_CORRECTNESS')!r}"]
-        j = jload(OUT / "receipt.json")
-        if j.get("ANSWER_CORRECTNESS", {}).get("status") != t.get("ANSWER_CORRECTNESS"): why.append("receipt.json and receipt.tsv disagree on ANSWER_CORRECTNESS")
+    def c3():                                                # R6-2: parse the row and validate it against receipt.json
+        row = strict().get("ANSWER_CORRECTNESS", "")
+        m = CORRECT_ROW.fullmatch(row)
+        if not m:
+            return [f"ANSWER_CORRECTNESS row {row!r} matches no row receipt.py writes for a replay with certificates"]
+        status, cert, agree, fail = m.group(1), int(m.group(2)), int(m.group(3)), int(m.group(4))
+        why = [] if status == "CERTIFIED" else [f"ANSWER_CORRECTNESS {status}"]
+        if fail != 0: why.append(f"failures {fail}")
+        a = jload(OUT / "receipt.json").get("ANSWER_CORRECTNESS")
+        if not isinstance(a, dict): raise Bad("receipt.json ANSWER_CORRECTNESS missing")
+        jf = a.get("failures")
+        pairs = {"status": (status, a.get("status")), "certified": (cert, a.get("certified")),
+                 "agreement-only": (agree, a.get("agreement_only_not_certified")),
+                 "failures": (fail, sum(jf.values()) if isinstance(jf, dict) and all(type(x) is int for x in jf.values()) else None)}
+        why += [f"receipt.tsv {k} {x!r} against receipt.json {y!r}" for k, (x, y) in pairs.items() if x != y]
+        ctx["correctness"] = {"status": status, "certified": cert, "agreement_only": agree, "failures": fail}
         return why
 
     def c4():                                                # S-R4: the eight named Correction 004 controls, bound by digest
@@ -187,7 +211,15 @@ def main(argv):
         if full is None or v.get("roster_sha256") != sha_b(full): why.append("roster digest differs from the full roster at the commit under acceptance")
         if v.get("VERIFY005") != "SAME" or v.get("CONTROLS004") != "PASS" or v.get("VERIFY005_REPORT") != "SAME": why.append("verification verdicts are not SAME / PASS")
         if v.get("candidate") != CAND: why.append("verification candidate")
-        if v.get("acceptance_commit") != HEAD: why.append(f"verification ran at {v.get('acceptance_commit')}, acceptance is at {HEAD}")
+        vc = str(v.get("acceptance_commit", ""))
+        if vc == HEAD:
+            ctx["verification_binding"] = {"verification_commit": vc, "rule": "same commit"}
+        elif re.fullmatch(r"[0-9a-f]{40}", vc) and subprocess.run(["git", "-C", str(REPO), "merge-base", "--is-ancestor", vc, HEAD], capture_output=True).returncode == 0:
+            changed = [p for p in VERIFY_PATHS if subprocess.run(["git", "-C", str(REPO), "diff", "--quiet", vc, HEAD, "--", p], capture_output=True).returncode != 0]
+            ctx["verification_binding"] = {"verification_commit": vc, "rule": "R6-3 reuse", "verification_paths_changed": changed}
+            if changed: why.append(f"verification ran at {vc}; these verification paths differ at {HEAD}: {changed}")
+        else:
+            why.append(f"verification commit {vc!r} is neither {HEAD} nor an ancestor of it")
         if v.get("upstream_heads") != PINS: why.append("verification upstream heads differ from the pins")
         ch = v.get("checks")
         if not isinstance(ch, dict) or not ch or any(x != "OK" for x in ch.values()): why.append(f"verification checks {ch}")
@@ -210,13 +242,16 @@ def main(argv):
         st = strict()
     except Bad:
         st = {}
-    doc = {"amendment": "ACCEPTANCE-AMENDMENT-001 revision 2", "commit_under_acceptance": HEAD,
+    doc = {"amendment": "ACCEPTANCE-AMENDMENT-001 revision 3", "commit_under_acceptance": HEAD,
+           "verification_binding": ctx.get("verification_binding"), "answer_correctness_row": ctx.get("correctness"),
            "C-6 adoption": adoption, "conditions": cond,
            "strict_acceptance_unchanged": st.get("ACCEPTANCE"), "strict_reproduction_unchanged": st.get("REPRODUCTION"),
            "strict_receipt_sha256": sha_f(OUT / "receipt.tsv"), "bookkeeping_receipt_disagrees_with_file": ctx.get("book_receipt_mismatch"),
            "SCOPED_ACCEPTANCE": status}
     (DEST / "scoped-receipt.json").write_text(json.dumps(doc, indent=1) + "\n")
-    L = ["amendment\tACCEPTANCE-AMENDMENT-001 revision 2", f"commit under acceptance\t{HEAD}",
+    vb = ctx.get("verification_binding") or {}
+    L = ["amendment\tACCEPTANCE-AMENDMENT-001 revision 3", f"commit under acceptance\t{HEAD}",
+         f"verification commit\t{vb.get('verification_commit')}\t{vb.get('rule')}",
          f"ACCEPTANCE (strict, unchanged)\t{doc['strict_acceptance_unchanged']}", f"REPRODUCTION (strict, unchanged)\t{doc['strict_reproduction_unchanged']}", "",
          f"C-6 adoption\t{'HOLDS' if adoption['holds'] else 'FAILS'}"] + [f"  {r}" for r in adoption["reasons"]]
     for k, v in cond.items():

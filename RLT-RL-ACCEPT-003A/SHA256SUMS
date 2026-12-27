@@ -44,6 +44,7 @@ d68ec2a474633123caf65d5c3d8a96cbb021994a40e0bfad33009674c51b3423  ./correction-0
 35aab19effe1fcfc44d34cbbdb6b8deb68082e27dcccd2dc28cfa0c814456cce  ./correction-005/tools/make_rosters.py
 7c171d319c91cc9d79a7453914e1331e38a947e1fef2c1aa813ace0c94255b84  ./correction-005/tools/verify005.py
 0a38eece5b63c645afbcb51493852db85609d461ce71341e189079fd0db46529  ./correction-005/verify005.sh
+94e0f4d9ed0bf7d018aee1b0880d6b016e816d6806f0faea3591520faeae2d40  ./correction-006/tools/gaps006.py
 4d169441c271f7ae023a69b5b095470fba18ead94be6f88f2935f00c32f5cd09  ./errata/E-1-dpll-first.jsonl
 7afdac4d758e7cd156c5a1148313d7b9d77172e1683665147df05aab7a6f5d3d  ./errata/E-2-series-stop-reason.jsonl
 26e4bc2a99895c1435367d27428cb4fd7a63baa24c220c3f4eb8a25d3e65e8ff  ./errata/MANIFEST.json
@@ -56,7 +57,7 @@ d4eee502e30175e6aae68f472563b2df536d14ed4cac969e1de987d518b6d4b1  ./tools/receip
 6b13e834616d5729aa8985e69714403bf7b23f2c4e96e24c0fe293430b556592  ./tools/reconcile_tests.py
 0ebc961022f667bb8bba083d9c3582484cbe943578559c65e7effbae0ff4fc4b  ./tools/rederive_e1.py
 7727c8724785da04eecf9d8dc1c208f80061da62eb24ee48d0da783716aebbc9  ./tools/resume_check.py
-427b300251ac92e85d5ca4b74b61753e8c22304e1b61110a5612e1399bde0ae5  ./tools/scoped_receipt.py
+3aa8847d98863cc2fa0c56e0db6e0ae15182dc194f89fc9f5ff08ae952c72208  ./tools/scoped_receipt.py
 21cf518ff65365d1e78f0647caeed2a2eb138fa5641a05451a20c1a9c7cc57e9  ./tools/seal_check.py
 251159104daba6ab4a03bdb2e3d0b93cb1ad414dfecfcca85fe47e9b80373e5f  ./tools/seal_tests.py
 6dddef5e897eabfe4f9042a7039d3c05ebca9c219b1f1111ead9bce8a18df747  ./tools/strict_verify.py
