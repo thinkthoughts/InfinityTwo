@@ -56,3 +56,29 @@ All new files are under `RLT-RL-004A-ACCEPT/tools/`.
 | `accept-h001.sh` | §4 | the candidate's stages 2 to 8 unchanged, then the hardening tests, R-2 and the receipt |
 
 The candidate's own `verify.py` still performs roster verification. Its `compare.py` and `receipt.py` stay in place, sealed, and the tests read them for comparison.
+
+## 4. Fresh-clone verification
+
+The driver ran from a fresh GitHub clone of `719d4541635a60e5f86a8345db0ae5bfd247bcce` in quick mode. It reused the genuine dry-run replay records, with SHA-256 `ea007ef6…a5e92`, the same file written by the original dry run, so nothing was measured. Stages 0 to 10 passed:
+- candidate unchanged;
+- both seals PASS;
+- plan SAME;
+- roster verification PASS;
+- CERTIFIED 108;
+- controls COMPLETE;
+- tests 29 of 29;
+- REPRODUCTION SAME, with 2,132 EXACT, 0 EXECUTION_ERROR and 0 MACHINE_DEPENDENT.
+
+The receipt reads:
+
+| Section | Status |
+|---|---|
+| REPRODUCTION | SAME |
+| ANSWER_CORRECTNESS | CERTIFIED |
+| CONTROL_COMPLETENESS | COMPLETE |
+| COST_FINDINGS | SAME_VERDICTS |
+| AUTHOR_SPECIFICATIONS | OPEN |
+
+The stage record and receipt are in `evidence/fresh-clone-verify-stages.txt` and `evidence/fresh-clone-verify-receipt.json`.
+
+This ran on the developer machine, so it checks the procedure. Independent acceptance is the full VPS run.

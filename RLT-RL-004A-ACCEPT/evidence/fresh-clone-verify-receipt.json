@@ -1,0 +1,92 @@
+{
+ "ANSWER_CORRECTNESS": {
+  "certified": 108,
+  "disagree": [],
+  "extra": [],
+  "missing": [],
+  "not_certified": [],
+  "plan_cells": 108,
+  "status": "CERTIFIED",
+  "tally_consistent": true
+ },
+ "AUTHOR_SPECIFICATIONS": {
+  "items": [
+   "B-1",
+   "B-2",
+   "B-3",
+   "B-4",
+   "B-5",
+   "B-6",
+   "B-7",
+   "B-8",
+   "B-9",
+   "B-10",
+   "S-1",
+   "S-2",
+   "S-3",
+   "S-4",
+   "S-5",
+   "S-6",
+   "S-7",
+   "S-8",
+   "D-1",
+   "D-2",
+   "D-4"
+  ],
+  "status": "OPEN"
+ },
+ "CONTROL_COMPLETENESS": {
+  "extra": [],
+  "invalid": [],
+  "missing": [],
+  "present": 25,
+  "registered": 25,
+  "status": "COMPLETE"
+ },
+ "COST_FINDINGS": {
+  "differ": [],
+  "status": "SAME_VERDICTS",
+  "verdicts_replay": {
+   "H-0": "CONFIRMED",
+   "H-1": "CONFIRMED",
+   "H-10": "REFUTED",
+   "H-11": "REFUTED",
+   "H-12": "CONFIRMED",
+   "H-13": "CONFIRMED",
+   "H-14": "CONFIRMED",
+   "H-2": "CONFIRMED",
+   "H-3": "CONFIRMED",
+   "H-4": "CONFIRMED",
+   "H-5": "REFUTED",
+   "H-6": "CONFIRMED",
+   "H-7": "REFUTED",
+   "H-8": "CONFIRMED",
+   "H-9": "REFUTED",
+   "H-9'": "CONFIRMED"
+  }
+ },
+ "INPUTS": {
+  "agreement.json": "2cabc2c736d57e8ea5201b86a3b02ce78203d6edb23ec09c8a230ecf71345cd5",
+  "compare": "497584f23c4858109b287cbdea069f7475fd75e115ffaa02e6da081ec9396746",
+  "controls.json": "c2bb14d072640f67857ee3a6f7f61923fab75bdb03271a589b6d504b41138cec",
+  "developer_hypotheses": "730ac44d7b0440b1455cab344a4e7c2c9dbdd5c6e0f748aae9413dc4d8e50cc8",
+  "hypotheses.json": "730ac44d7b0440b1455cab344a4e7c2c9dbdd5c6e0f748aae9413dc4d8e50cc8",
+  "inputs.jsonl": "0e5675dfe31abd2a236fbbe38dd7101dc0a8ba81dc224ed38548284fb7d2a6fb",
+  "mode": "quick"
+ },
+ "REPRODUCTION": {
+  "categories": {
+   "DIFFERENT": 0,
+   "EXACT": 2132,
+   "EXECUTION_ERROR": 0,
+   "MACHINE_DEPENDENT": 0
+  },
+  "execution_error": [],
+  "machine_dependent": [],
+  "measured_band": {
+   "OUT_OF_BAND": 0,
+   "WITHIN_BAND": 1081
+  },
+  "status": "SAME"
+ }
+}
