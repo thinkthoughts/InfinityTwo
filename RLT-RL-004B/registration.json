@@ -61,6 +61,500 @@
    "predicted_catch": "**predicted accepted** by the published `read_heat`, which slices V[:M]; recorded as an observation about the published reading, and refused by R-INT's length check"
   }
  ],
+ "amendment_001": {
+  "acceptor_review": "scope and resource limits found acceptable; items A-1 to A-8 required before implementation approval",
+  "adversarial_controls": [
+   {
+    "fault": "sigma holds the tuple (M, k, Q, V)",
+    "id": "N-13",
+    "predicted_catch": "atomicity check and invariance check"
+   },
+   {
+    "fault": "sigma holds one integer encoding (M, k, Q, V) by a pairing function",
+    "id": "N-14",
+    "predicted_catch": "invariance check; predicted missed by the atomicity check"
+   },
+   {
+    "fault": "a task parameter supplied as a constant inside a rule rather than as a root",
+    "id": "N-15",
+    "predicted_catch": "schema check"
+   },
+   {
+    "fault": "one enumeration case forced to TIMEOUT",
+    "id": "N-16",
+    "predicted_catch": "G-2, verdict INCOMPLETE"
+   },
+   {
+    "fault": "enumeration truncated by one case, remaining statuses OK",
+    "id": "N-17",
+    "predicted_catch": "G-1, count and stream hash"
+   },
+   {
+    "fault": "O-3 coverage removed from one instance of a sufficiency domain",
+    "id": "N-18",
+    "predicted_catch": "G-4, verdict INCOMPLETE"
+   },
+   {
+    "fault": "one family member incomplete in a cell claimed minimal",
+    "id": "N-19",
+    "predicted_catch": "G-5, verdict INCOMPLETE"
+   }
+  ],
+  "amended_hypotheses": [
+   {
+    "amendment_items": [
+     "A-3"
+    ],
+    "amends": "H-7",
+    "evidence_class": "PROOF",
+    "experiments": [
+     "E-3"
+    ],
+    "hypothesis": "Lower bounds by code class: FL length >= ceil(log2 N); UD longest codeword >= ceil(log2 N) and mean (classes weighted by instance counts) >= entropy H, Huffman mean the exact UD minimum; ED longest >= ceil(log2(N+1)) - 1 with container_bits separate. R-RANK attains the FL bound in instance bits, with shared bits equal to its class table or unranking state",
+    "id": "H-7′",
+    "objectives": [
+     3
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds",
+    "refuted_if": "a counterexample is an error in the proof, recorded as such"
+   },
+   {
+    "amendment_items": [
+     "A-3",
+     "A-8"
+    ],
+    "amends": "H-8",
+    "evidence_class": "CERTIFIED-FINITE",
+    "experiments": [
+     "E-3"
+    ],
+    "hypothesis": "H-8 as written, subject to the completeness gate G-1 to G-6; any failed condition gives INCOMPLETE",
+    "id": "H-8′",
+    "objectives": [
+     3
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "as H-8",
+    "refuted_if": "as H-8, or a gate failure (INCOMPLETE)"
+   },
+   {
+    "amendment_items": [
+     "A-3"
+    ],
+    "amends": "H-9",
+    "evidence_class": "PROOF",
+    "experiments": [
+     "E-3"
+    ],
+    "hypothesis": "log2 N >= M*b - 2b holds for the longest codeword of every FL and UD code",
+    "id": "H-9′",
+    "objectives": [
+     3
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds",
+    "refuted_if": "as H-9"
+   },
+   {
+    "amendment_items": [
+     "A-3"
+    ],
+    "amends": "H-10",
+    "evidence_class": "CERTIFIED-FINITE",
+    "experiments": [
+     "E-4"
+    ],
+    "hypothesis": "Under E-PUB, instance_bits(R-PUB) - instance_bits(R-RED) = P component + 9 bits per site + domain-fixed fields, and those fields reappear in header_bits(R-RED)",
+    "id": "H-10′",
+    "objectives": [
+     3
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds, as two exact itemized counts",
+    "refuted_if": "either itemized count differs"
+   },
+   {
+    "amendment_items": [
+     "A-3",
+     "A-8"
+    ],
+    "amends": "H-11",
+    "evidence_class": "PROOF for the bound; CERTIFIED-FINITE for exact gaps",
+    "experiments": [
+     "E-3",
+     "E-4"
+    ],
+    "hypothesis": "Class FL, header excluded on both sides: instance_bits(R-INT) = M*b = ceil(log2 N) when 4 does not divide M; instance_bits(R-KER) - (M*b - 2b) = M - 2 when 4 | M; exact FL gap to ceil(log2 N) and UD gap to the Huffman mean reported per exhaustive cell, subject to the completeness gate G-1 to G-6; any failed condition gives INCOMPLETE",
+    "id": "H-11′",
+    "objectives": [
+     3
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds",
+    "refuted_if": "a larger gap in a registered cell"
+   },
+   {
+    "amendment_items": [
+     "A-4"
+    ],
+    "amends": "H-13",
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-5",
+     "E-6"
+    ],
+    "hypothesis": "Per (regime, MODEL tier): argmin sets over practical representations (pairs identified by representation label; R-ANS constructed by IT-N streaming) for size (E-SD, header+shared+instance for S and RR, header+shared+sum instance for PP), instantiation and total with computed discovery. STRICT_THREE if some cell has three singleton argmin sets naming three different representations; THREE_WITH_TIES if no strict cell but some cell admits three pairwise different representatives; REFUTED otherwise",
+    "id": "H-13′",
+    "objectives": [
+     4,
+     5,
+     6
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "STRICT_THREE in each regime under MODEL-UNIT, at the cells H-13 predicts",
+    "refuted_if": "REFUTED as defined; THREE_WITH_TIES is reported as its own verdict"
+   },
+   {
+    "amendment_items": [
+     "A-2"
+    ],
+    "amends": "H-15",
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-6"
+    ],
+    "hypothesis": "H-15 with break-even read as R_lt (first strictly lower count) and R_eq reported beside, located from records under the series rule",
+    "id": "H-15′",
+    "objectives": [
+     5,
+     6
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "R_lt <= 2 for R-W against RL under T-5; R_lt <= 4 for retaining iteration against every other pair under T-2",
+    "refuted_if": "either bound fails in a registered cell"
+   },
+   {
+    "amendment_items": [
+     "A-2"
+    ],
+    "amends": "H-16",
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-6"
+    ],
+    "hypothesis": "H-16 with N* read as N_lt and N_eq reported beside, located from per-instance prefix sums",
+    "id": "H-16′",
+    "objectives": [
+     5,
+     6
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "4 < N_lt <= 16 at M = 64, k = M, MODEL-UNIT",
+    "refuted_if": "N_lt <= 4 or N_lt > 16, or NOT_REACHED within N <= 64"
+   },
+   {
+    "amendment_items": [
+     "A-1"
+    ],
+    "amends": "H-18",
+    "evidence_class": "PROOF, target PROOF-KERNEL",
+    "experiments": [
+     "E-7"
+    ],
+    "hypothesis": "An acyclic derivation graph with deterministic rules total on the values reaching them over the domain assigns each node exactly one value per root assignment; an undefined rule application is reported UNDEFINED",
+    "id": "H-18′",
+    "objectives": [
+     7
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds",
+    "refuted_if": "a failed kernel check is PROOF_OPEN"
+   },
+   {
+    "amendment_items": [
+     "A-1"
+    ],
+    "amends": "H-19",
+    "evidence_class": "PROOF, with CERTIFIED-FINITE exact ranks for M <= 128 (O-6)",
+    "experiments": [
+     "E-7"
+    ],
+    "hypothesis": "Acyclicity is sufficient for uniqueness and cyclic specifications can be unique: C-U1 and C-U2 have exactly one solution, C-M1 and C-M2 a one-dimensional set, C-N1 none; the original H-19 is predicted REFUTED in its necessity clause with its example holding",
+    "id": "H-19′",
+    "objectives": [
+     7
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "as stated, for every registered M",
+    "refuted_if": "an exact rank or consistency computation gives another solution set"
+   },
+   {
+    "amendment_items": [
+     "A-5"
+    ],
+    "amends": "H-22",
+    "evidence_class": "PROOF, with CERTIFIED-FINITE invariance and ancestry checks",
+    "experiments": [
+     "E-7"
+    ],
+    "hypothesis": "Roots fixed by schema (sigma, atomic header roots, atomic instance roots); sigma-determined means sigma-only ancestry and identical value on every registered task and instance. (1) sigma-closure carries zero bits, so non-sigma roots carry >= ceil(log2 N) bits; (2) in the heat boundary the sigma-closure holds rule constants only, and M, P, V, Q, k each have a header or instance ancestor; (3) root counts 1 + |header| + |instance| reported per task",
+    "id": "H-22′",
+    "objectives": [
+     7
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "holds on every registered task",
+    "refuted_if": "a sigma-determined component value, or a component with no acyclic derivation from the schema roots"
+   },
+   {
+    "amendment_items": [
+     "A-2"
+    ],
+    "amends": "H-25",
+    "evidence_class": "PROOF (accounting identity); positions located from records",
+    "experiments": [
+     "E-8"
+    ],
+    "hypothesis": "T_a(R) - T_b(R) = dC - R*ds; R_eq = dC/ds when ds divides dC, R_lt = floor(dC/ds) + 1, with the cases TIE_ALL, NEVER, domination and reversed crossing; located from cumulative recorded totals, NOT_REACHED beyond the measured range, BAND_TIE and intervals in MEASURED",
+    "id": "H-25′",
+    "objectives": [
+     8
+    ],
+    "original_evaluated_as_written": true,
+    "prediction": "identity holds; located values printed beside the formula's",
+    "refuted_if": "a disagreement between located and formula values is a finding about non-constant per-reading charges, kept and explained"
+   }
+  ],
+  "axis_cells": 126,
+  "baseline_reproduction_cells": 108,
+  "baseline_reproduction_records": 972,
+  "code_classes": {
+   "ED": "reported only where a container exists",
+   "FL": [
+    "E-FIX",
+    "E-RANK"
+   ],
+   "UD": [
+    "E-SD"
+   ],
+   "descriptive": [
+    "E-PUB"
+   ]
+  },
+  "completeness_gate": {
+   "G-1": "exactly |D| cases, count from box sizes, stream hash equal",
+   "G-2": "every case status OK",
+   "G-3": "both O-5 counters complete and agree",
+   "G-4": "O-8 on every instance and O-3 coverage of every instance",
+   "G-5": "every applicable family member complete for a minimality statement",
+   "G-6": "Lean timeout or failure is PROOF_OPEN; dependent statements INCOMPLETE",
+   "enforced_by": "roster verifier, fail closed",
+   "partial_reports_allowed": [
+    "PARTIAL_LOWER_BOUND on N",
+    "witness pairs with both outputs confirmed by O-3"
+   ]
+  },
+  "cyclic_specifications": {
+   "C-M1": "x = y, y = x; a line",
+   "C-M2": "u = T u; constants",
+   "C-N1": "u = T u + c*1, c != 0; empty",
+   "C-U1": "x = y, y = 2 - x; unique",
+   "C-U2": "u = T u / 2 + V; unique for every M >= 3"
+  },
+  "date": "2026-12-28",
+  "file": "AMENDMENT-001.md",
+  "frozen": {
+   "plan/baseline_roster.json": "eefd1117990b1e92a406bc55bf870b3932d34137c8de79c0088494177394b659",
+   "plan/published_boundaries.json": "c8a3358a177017661783c699f0d803e29f3b274ef09fb5a22e531a8ce675fa8f",
+   "plan/transfer_inputs.jsonl.gz": "f68b465afc0d3b035572dd780a869e8e0e175bd27c52b960f743339c952dcfde",
+   "tools/freeze.py": "c4f834b6506ae37554ea0b8a5a5771cef7a3cf537bf3f5d8aeeb2fef9eda0b70"
+  },
+  "items": {
+   "A-1": "H-19: acyclicity sufficient, not necessary; cyclic unique, multiple and empty cases",
+   "A-2": "H-25: equality R_eq and strict R_lt kept apart; located from records; series prefix rule",
+   "A-3": "H-7 to H-11: FL, UD, ED code classes; header, shared and instance bits; R-RANK theoretical minimum reported apart",
+   "A-4": "H-13: argmin sets with ties; STRICT_THREE, THREE_WITH_TIES, REFUTED",
+   "A-5": "H-22: schema roots, sigma-determined by ancestry and invariance; packaging controls",
+   "A-6": "separate operational test H-30a to H-30c of the upstream-versus-downstream inequality, the study's reading, attributed to nobody else",
+   "A-7": "transfer-domain inputs and 004A baseline roster frozen",
+   "A-8": "completeness gate G-1 to G-6; INCOMPLETE verdicts"
+  },
+  "new_experiment": {
+   "controls": [],
+   "evidence_classes": [
+    "INSTRUMENTED"
+   ],
+   "hypotheses": [
+    "H-30a",
+    "H-30b",
+    "H-30c"
+   ],
+   "id": "E-10",
+   "inputs": "the E-5 and E-6 records; analysis only",
+   "objectives": [
+    8
+   ],
+   "title": "Operational upstream-versus-downstream inequality (the study's readings)"
+  },
+  "new_hypotheses": [
+   {
+    "amendment_items": [
+     "A-6"
+    ],
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-10"
+    ],
+    "hypothesis": "U <= D for every pair in every registered cell, U = computed discovery + preprocess + construct, D = sum instantiate",
+    "id": "H-30a",
+    "label": "the study's operational reading, attributed to nobody else",
+    "objectives": [
+     8
+    ],
+    "prediction": "refuted (R-ANS)",
+    "refuted_if": "no counterexample, then CONFIRMED_ON_REGISTERED_CELLS"
+   },
+   {
+    "amendment_items": [
+     "A-6"
+    ],
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-10"
+    ],
+    "hypothesis": "U >= D for every pair in every registered cell",
+    "id": "H-30b",
+    "label": "the study's operational reading, attributed to nobody else",
+    "objectives": [
+     8
+    ],
+    "prediction": "refuted (RL)",
+    "refuted_if": "no counterexample, then CONFIRMED_ON_REGISTERED_CELLS"
+   },
+   {
+    "amendment_items": [
+     "A-6"
+    ],
+    "evidence_class": "INSTRUMENTED",
+    "experiments": [
+     "E-10"
+    ],
+    "hypothesis": "within each regime both signs of U - D occur",
+    "id": "H-30c",
+    "label": "the study's operational reading, attributed to nobody else",
+    "objectives": [
+     8
+    ],
+    "prediction": "holds",
+    "refuted_if": "one sign throughout a regime"
+   }
+  ],
+  "new_representation_labels": {
+   "R-BIN": "R-INT with unfolded binomial weights (004A CD-B)",
+   "R-DENSE": "R-INT with the dense matrix power (004A CD-MD)"
+  },
+  "positive_controls": [
+   {
+    "control": "each smaller grid cell of an A-3 or A-4 series equals the prefix sum of the largest cell in the MODEL tiers",
+    "id": "P-9",
+    "required": "equal"
+   },
+   {
+    "control": "on every exhaustive cell the Huffman Kraft sum is 1 and H <= Huffman mean < H + 1",
+    "id": "P-10",
+    "required": "holds"
+   },
+   {
+    "control": "hand ranks for M = 4 (I - T/2 rank 4, T - I rank 3), written before O-6 runs",
+    "id": "P-11",
+    "required": "equal to O-6"
+   }
+  ],
+  "preserved": {
+   "REGISTRATION.md_sha256": "e3aabcbe7426adfe3ca322c83f6d4110b2b5d9845e67bc52d6c964ff865e29c6",
+   "original_registration_json_sha256": "9a4d6f38850537ed34af87a9d134f527b937c008140c76fe0508853336b714f9",
+   "registration_commit": "63c85eececf295773fa1c0f5d286e9c2271f7eef",
+   "rule": "every original key keeps its value except status; original hypotheses evaluated as written, primed versions evaluated beside them"
+  },
+  "r_ans_constructor": "IT-N:streaming",
+  "registered_before": "implementation, enumeration, proof attempts and measurement",
+  "reserved_seed": {
+   "seed": 20261230,
+   "use": "fresh inputs for the author's inequality once registered by amendment; generated by nothing before then"
+  },
+  "series_rule": "inputs of smaller R and N grid cells are prefixes of the largest cell of the series",
+  "size_fields": [
+   "header_bits",
+   "shared_bits",
+   "instance_bits",
+   "container_bits",
+   "decoder_program_bytes"
+  ],
+  "theoretical_block": [
+   "ceil(log2 N) (FL)",
+   "Huffman mean and entropy (UD)",
+   "ED bound"
+  ],
+  "transfer_cases": 34404,
+  "transfer_slices": [
+   {
+    "cases": 15228,
+    "domain": "D-HEAT",
+    "slice": "S1",
+    "stream_sha256": "5f51d93e6bbfd982e18a83c521cdd73bd090b179544cd1f5e32db053f82aa981"
+   },
+   {
+    "cases": 2106,
+    "domain": "D-VISC",
+    "slice": "S1",
+    "stream_sha256": "89fe757a37a75e1239db5668dd12c635d33696fbbdf5771fb28d44fa97979152"
+   },
+   {
+    "cases": 216,
+    "domain": "D-ADV",
+    "slice": "S1",
+    "stream_sha256": "867245da06109e1813cdcc412dc6914ebbc5126d5ffa5a9d0243f58712ea14db"
+   },
+   {
+    "cases": 432,
+    "domain": "D-ADV",
+    "slice": "S2",
+    "stream_sha256": "ffd3834b757f5b375242446ea1a64a7fa389b3595539a3a6e7739913405fbbf2"
+   },
+   {
+    "cases": 16128,
+    "domain": "D-WAVE",
+    "slice": "S1",
+    "stream_sha256": "5edb848bae5036b7f20e118f53a1c2404ce647f874ec149bf9d2c2b636865452"
+   },
+   {
+    "cases": 150,
+    "domain": "D-LAP",
+    "slice": "S1",
+    "stream_sha256": "b777cb6c64d5cf646c9a45950a6f194bb08951b213bf6222dde4e2a4f36a9abf"
+   },
+   {
+    "cases": 144,
+    "domain": "D-POIS",
+    "slice": "S1",
+    "stream_sha256": "d2ef368508ed0df04d157d7828581e6e801abccc6922d1d083c391206685b3e4"
+   }
+  ],
+  "verdicts_added": [
+   "INCOMPLETE",
+   "UNDEFINED",
+   "STRICT_THREE",
+   "THREE_WITH_TIES",
+   "CONFIRMED_ON_REGISTERED_CELLS",
+   "TIE_ALL",
+   "NEVER",
+   "NOT_REACHED",
+   "BAND_TIE",
+   "PARTIAL_LOWER_BOUND",
+   "POST-HOC"
+  ]
+ },
  "author_items": {
   "004B": [
    "C-1",
@@ -1053,7 +1547,7 @@
   "STOPPED"
  ],
  "seed": 20261229,
- "status": "REGISTERED_AWAITING_APPROVAL",
+ "status": "REGISTERED_AMENDED_AWAITING_FINAL_APPROVAL",
  "tasks": [
   "T-1",
   "T-2",
