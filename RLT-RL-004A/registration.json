@@ -1,0 +1,133 @@
+{
+ "adversarial_controls": [
+  "N-1",
+  "N-2",
+  "N-3",
+  "N-4",
+  "N-5",
+  "N-6",
+  "N-7",
+  "N-8",
+  "N-9",
+  "N-10",
+  "N-11"
+ ],
+ "author_items": [
+  "B-1",
+  "B-2",
+  "B-3",
+  "B-4",
+  "B-5",
+  "B-6",
+  "B-7",
+  "B-8",
+  "B-9",
+  "B-10"
+ ],
+ "axes": [
+  "A-1",
+  "A-2",
+  "A-3",
+  "A-4"
+ ],
+ "base": "cc0fdd2c8ae5e543f1db9ecf41d20b37396d1e94",
+ "date": "2026-12-28",
+ "dimensions": [
+  "D-1",
+  "D-2",
+  "D-3",
+  "D-4",
+  "D-5",
+  "D-6"
+ ],
+ "exclusions": [
+  "Paper III",
+  "P versus NP",
+  "Navier-Stokes regularity"
+ ],
+ "fixtures": [
+  "X-1",
+  "X-2",
+  "X-3",
+  "X-4"
+ ],
+ "hypotheses": [
+  "H-0",
+  "H-1",
+  "H-2",
+  "H-3",
+  "H-4",
+  "H-5",
+  "H-6",
+  "H-7",
+  "H-8",
+  "H-9",
+  "H-10",
+  "H-11",
+  "H-12",
+  "H-13",
+  "H-14"
+ ],
+ "id": "RLT-RL-004A",
+ "labels": [
+  "AUTHOR-CHARGED"
+ ],
+ "lessons": [
+  "L-1",
+  "L-2",
+  "L-3",
+  "L-4",
+  "L-5",
+  "L-6",
+  "L-7",
+  "L-8",
+  "L-9",
+  "L-10",
+  "L-11"
+ ],
+ "methods": [
+  "RL",
+  "RL-R",
+  "CD-B",
+  "CD-MD",
+  "CD-MC",
+  "IT-F:streaming",
+  "IT-F:retaining",
+  "IT-N:streaming",
+  "IT-N:retaining"
+ ],
+ "oracles": [
+  "O-1",
+  "O-2",
+  "O-3",
+  "O-4"
+ ],
+ "pins": {
+  "exchange_core_base_sha256": "e4cf0f2722904e12b7d1c48e5220462544bf497bf7acb219a8da7be4a8f992b2",
+  "exchange_core_upstream_sha256": "2dd8be5984e1e8e48d2b849f277979e26ecc09202f31f4846f9c063cc03fbadb",
+  "rlt_main": "6514e29a59e2805b7feded176763318afe05b1d5",
+  "rlt_rl_003a_candidate": "8a02d03d1263282fca0ff7a45af7e63d76fcbbb6",
+  "rlt_rl_accept_003a": "1ba4ca7ba746150ab390417fb77a0183fee1f4e0",
+  "rlt_rv_main": "8f463cfb180599a73777a16921a3428f5dd250fd",
+  "upstream": "b79c4275c2fe1aa81ced189aba3a7786e02d363b"
+ },
+ "positive_controls": [
+  "P-1",
+  "P-2",
+  "P-3",
+  "P-4",
+  "P-5",
+  "P-6",
+  "P-7",
+  "P-8",
+  "P-9"
+ ],
+ "seed": 20261228,
+ "status": "REGISTERED_AWAITING_APPROVAL",
+ "tiers": [
+  "MODEL-UNIT",
+  "MODEL-LOG",
+  "MODEL-WORD",
+  "MEASURED"
+ ]
+}
