@@ -1,0 +1,199 @@
+{
+ "baseline_methods": [
+  "CD-B",
+  "IT-F:streaming",
+  "IT-N:streaming",
+  "RL"
+ ],
+ "controls": [
+  "P-1",
+  "P-2",
+  "P-3",
+  "P-4",
+  "P-5",
+  "P-6",
+  "P-7",
+  "P-8",
+  "P-9",
+  "P-10",
+  "P-11",
+  "P-12",
+  "N-baseline",
+  "N-1",
+  "N-2",
+  "N-3",
+  "N-4",
+  "N-5",
+  "N-6",
+  "N-7",
+  "N-8",
+  "N-9",
+  "N-10",
+  "N-11",
+  "N-3b"
+ ],
+ "fixture_cells": [
+  "FX:X-1",
+  "FX:X-2",
+  "FX:X-3",
+  "FX:X-4"
+ ],
+ "hypotheses": [
+  "H-0",
+  "H-1",
+  "H-2",
+  "H-3",
+  "H-4",
+  "H-5",
+  "H-6",
+  "H-7",
+  "H-8",
+  "H-9",
+  "H-10",
+  "H-11",
+  "H-12",
+  "H-13",
+  "H-14",
+  "H-9'"
+ ],
+ "methods": [
+  "RL",
+  "RL-R",
+  "CD-B",
+  "CD-MD",
+  "CD-MC",
+  "IT-F:streaming",
+  "IT-F:retaining",
+  "IT-N:streaming",
+  "IT-N:retaining"
+ ],
+ "mutant_predictions": {
+  "N-1": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "N-2": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": true
+  },
+  "N-3": {
+   "O4": false,
+   "RND": false,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "N-3b": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "N-4": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "N-5": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": true,
+   "X3": true
+  },
+  "N-6": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  }
+ },
+ "mutant_targets": {
+  "N-1": "IT-F:streaming",
+  "N-2": "IT-F:streaming",
+  "N-3": "IT-F:streaming",
+  "N-3b": "IT-F:streaming",
+  "N-4": "CD-B",
+  "N-5": "RL",
+  "N-6": "IT-N:streaming"
+ },
+ "n10_cases": [
+  "intact",
+  "drop",
+  "duplicate",
+  "malformed",
+  "missing_field"
+ ],
+ "n11_predicted": {
+  "M<3": "REFUSED",
+  "base k=-1": "refused",
+  "k<0": "REFUSED",
+  "upstream M=2": "returned a value",
+  "upstream k=-1": "returned a value"
+ },
+ "output_checks": [
+  "X1",
+  "X2",
+  "X3",
+  "RND",
+  "O4"
+ ],
+ "p12_files": [
+  "exchange_core.upstream.py",
+  "exchange_core.base.py",
+  "A_withdrawal.upstream.py"
+ ],
+ "p5_first_written": {
+  "CD-B": {
+   "CACHE": 12,
+   "COLD": 0,
+   "INSTANTIATE": 180
+  },
+  "IT-N:streaming": {
+   "CACHE": 0,
+   "COLD": 0,
+   "INSTANTIATE": 144
+  }
+ },
+ "p5_recount": {
+  "CD-B": {
+   "CACHE": 12,
+   "COLD": 0,
+   "INSTANTIATE": 186
+  },
+  "IT-N:streaming": {
+   "CACHE": 0,
+   "COLD": 0,
+   "INSTANTIATE": 144
+  }
+ },
+ "p6": {
+  "int_add": [
+   1,
+   5,
+   1
+  ],
+  "rational_add": [
+   6,
+   20,
+   6
+  ]
+ },
+ "p8_kind": "approximation error (never EXACT)",
+ "source": "RLT-RL-004A/AMENDMENT-001.md \u00a75 and tools/controls.py at 6bb6878 (PRED and MUTANTS read by ast, not executed)",
+ "verdicts": [
+  "CONFIRMED",
+  "REFUTED",
+  "NOT_MEASURED"
+ ]
+}

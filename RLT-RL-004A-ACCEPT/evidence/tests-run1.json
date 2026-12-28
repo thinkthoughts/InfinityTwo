@@ -1,0 +1,409 @@
+{
+ "passed": 27,
+ "result": "FAIL",
+ "tests": {
+  "T-A1": {
+   "candidate": "CERTIFIED",
+   "hardened": "INCOMPLETE_COVERAGE",
+   "pass": true,
+   "predicted": "INCOMPLETE_COVERAGE"
+  },
+  "T-A10": {
+   "candidate": "DIFFERENT",
+   "hardened": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ],
+   "pass": true,
+   "predicted": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ]
+  },
+  "T-A11": {
+   "candidate": "DIFFERENT",
+   "hardened": [
+    "DIFFERENT",
+    1,
+    0
+   ],
+   "pass": true,
+   "predicted": [
+    "DIFFERENT",
+    1,
+    0
+   ]
+  },
+  "T-A12": {
+   "candidate": "DIFFERENT",
+   "hardened": [
+    "DIFFERENT",
+    1,
+    0
+   ],
+   "pass": true,
+   "predicted": [
+    "DIFFERENT",
+    1,
+    0
+   ]
+  },
+  "T-A13": {
+   "candidate": "DIFFERENT",
+   "hardened": [
+    "DIFFERENT",
+    1,
+    3
+   ],
+   "pass": false,
+   "predicted": [
+    "DIFFERENT",
+    1,
+    1
+   ]
+  },
+  "T-A14": {
+   "candidate": "NOT_COMPARED",
+   "hardened": "NOT_COMPARED",
+   "pass": true,
+   "predicted": "NOT_COMPARED"
+  },
+  "T-A15": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [],
+    "missing": [
+     "N-5"
+    ],
+    "present": 24,
+    "registered": 25,
+    "status": "INCOMPLETE"
+   },
+   "hardened": "INCOMPLETE",
+   "pass": true,
+   "predicted": "INCOMPLETE"
+  },
+  "T-A16": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "N-4",
+      "caught versus registered prediction"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A17": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "P-5",
+      "label 'FAIL', recomputed 'PASS'"
+     ],
+     [
+      "summary",
+      "differs from the recomputed summary"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A18": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [
+     "N-12"
+    ],
+    "invalid": [],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A19": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "P-8",
+      "label 'PASS', recomputed 'REPORTED'"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A2": {
+   "candidate": "CERTIFIED",
+   "hardened": "INCOMPLETE_COVERAGE",
+   "pass": true,
+   "predicted": "INCOMPLETE_COVERAGE"
+  },
+  "T-A20": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "P-2",
+      "methods"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A21": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "N-2",
+      "caught versus registered prediction"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A22": {
+   "candidate": "FINDINGS",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "summary",
+      "differs from the recomputed summary"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A23": {
+   "candidate": "COMPLETE",
+   "detail": {
+    "extra": [],
+    "invalid": [
+     [
+      "P-5",
+      "recount"
+     ]
+    ],
+    "missing": [],
+    "present": 25,
+    "registered": 25,
+    "status": "FAILED"
+   },
+   "hardened": "FAILED",
+   "pass": true,
+   "predicted": "FAILED"
+  },
+  "T-A24": {
+   "candidate": "VERDICTS_DIFFER",
+   "hardened": "INCOMPLETE",
+   "pass": true,
+   "predicted": "INCOMPLETE"
+  },
+  "T-A25": {
+   "candidate": "VERDICTS_DIFFER",
+   "hardened": "VERDICTS_DIFFER",
+   "pass": true,
+   "predicted": "VERDICTS_DIFFER"
+  },
+  "T-A3": {
+   "candidate": "CERTIFIED",
+   "hardened": "INCOMPLETE_COVERAGE",
+   "pass": true,
+   "predicted": "INCOMPLETE_COVERAGE"
+  },
+  "T-A4": {
+   "candidate": "CERTIFIED",
+   "hardened": "INCOMPLETE_COVERAGE",
+   "pass": true,
+   "predicted": "INCOMPLETE_COVERAGE"
+  },
+  "T-A5": {
+   "candidate": "FAILURES",
+   "hardened": "FAILURES",
+   "pass": true,
+   "predicted": "FAILURES"
+  },
+  "T-A6": {
+   "candidate": "SAME",
+   "hardened": [
+    "EXECUTION_ERRORS",
+    0,
+    3
+   ],
+   "pass": false,
+   "predicted": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ]
+  },
+  "T-A7": {
+   "candidate": "SAME",
+   "hardened": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ],
+   "pass": true,
+   "predicted": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ]
+  },
+  "T-A8": {
+   "candidate": "DIFFERENT",
+   "hardened": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ],
+   "pass": true,
+   "predicted": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ]
+  },
+  "T-A9": {
+   "candidate": "SAME",
+   "hardened": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ],
+   "pass": true,
+   "predicted": [
+    "EXECUTION_ERRORS",
+    0,
+    1
+   ]
+  },
+  "T-P1": {
+   "candidate": [
+    "SAME",
+    "CERTIFIED"
+   ],
+   "hardened": [
+    "SAME",
+    3887,
+    "CERTIFIED",
+    199,
+    "COMPLETE",
+    "SAME_VERDICTS"
+   ],
+   "pass": true,
+   "predicted": [
+    "SAME",
+    3887,
+    "CERTIFIED",
+    199,
+    "COMPLETE",
+    "SAME_VERDICTS"
+   ]
+  },
+  "T-P2": {
+   "candidate": [
+    "SAME",
+    "CERTIFIED"
+   ],
+   "hardened": [
+    "SAME",
+    2132,
+    "CERTIFIED",
+    108,
+    "COMPLETE",
+    "SAME_VERDICTS"
+   ],
+   "pass": true,
+   "predicted": [
+    "SAME",
+    2132,
+    "CERTIFIED",
+    108,
+    "COMPLETE",
+    "SAME_VERDICTS"
+   ]
+  },
+  "T-P3": {
+   "candidate": "SAME",
+   "hardened": [
+    "SAME",
+    2,
+    "CERTIFIED"
+   ],
+   "pass": true,
+   "predicted": [
+    "SAME",
+    2,
+    "CERTIFIED"
+   ]
+  },
+  "T-P4": {
+   "candidate": "SAME",
+   "hardened": [
+    "SAME",
+    true
+   ],
+   "machine_dependent": 2,
+   "pass": true,
+   "predicted": [
+    "SAME",
+    true
+   ]
+  }
+ },
+ "total": 29
+}

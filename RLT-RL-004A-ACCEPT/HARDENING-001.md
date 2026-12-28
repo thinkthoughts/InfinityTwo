@@ -139,3 +139,16 @@ An optional fourth argument names an existing replay output directory. With it, 
 Everything above `RLT-RL-004A-ACCEPT/`: the frozen candidate, its evidence and seal, all earlier RLT-RL folders, upstream, RLT and RLT-RV.
 
 Stop at independent acceptance.
+
+---
+
+## Addendum 1 (written after test run 1)
+
+Test run 1 is kept unchanged as [evidence/tests-run1.json](evidence/tests-run1.json). It passed 27 of 29 tests against the registered predictions.
+
+| Test | Registered prediction | Run 1 | Cause | Corrected prediction |
+|---|---|---|---|---|
+| T-A6 | EXECUTION_ERRORS, DIFFERENT 0, EXECUTION_ERROR 1 | EXECUTION_ERRORS, 0, **3** | In the developer evidence, A1:k=2M:M512 and M1024 (CD-MD, model) are STOPPED, with the reason "series stopped after A1:k=2M:M256: TIMEOUT". The fixture changes M256 to ERROR in the replay, so those two stops lose their stated cause in the replay file, and R-2's stop check counts them. The prediction counted only the changed record | EXECUTION_ERRORS, 0, 3 |
+| T-A13 | DIFFERENT, 1, EXECUTION_ERROR 1 | DIFFERENT, 1, **3** | the same fixture change | DIFFERENT, 1, 3 |
+
+The category of each outcome is as registered. Only the count prediction is corrected, and R-2 is unchanged. Each test reports `pass_registered` against the original prediction beside `pass` against this addendum.
