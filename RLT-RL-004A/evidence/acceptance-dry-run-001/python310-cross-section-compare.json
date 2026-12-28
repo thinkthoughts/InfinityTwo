@@ -1,0 +1,38 @@
+{
+ "REPRODUCTION": "SAME",
+ "categories": {
+  "DIFFERENT": 0,
+  "EXACT": 520,
+  "MACHINE_DEPENDENT": 3
+ },
+ "different": [],
+ "machine_dependent": [
+  [
+   "A1:k=3:M1024|CD-MD|measured",
+   "OK",
+   "TIMEOUT"
+  ],
+  [
+   "A1:k=3:M256|CD-MD|model",
+   "OK",
+   "TIMEOUT"
+  ],
+  [
+   "A1:k=3:M512|CD-MD|model",
+   "TIMEOUT",
+   "STOPPED"
+  ]
+ ],
+ "measured_band": {
+  "OUT_OF_BAND": 1,
+  "WITHIN_BAND": 259
+ },
+ "out_of_band": [
+  [
+   "A1:k=3:M64|CD-MC|measured",
+   4.066
+  ]
+ ],
+ "verify_dev": [],
+ "verify_replay": []
+}

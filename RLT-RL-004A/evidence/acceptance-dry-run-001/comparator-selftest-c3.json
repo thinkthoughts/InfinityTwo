@@ -1,0 +1,25 @@
+{
+ "REPRODUCTION": "DIFFERENT",
+ "categories": {
+  "DIFFERENT": 1,
+  "EXACT": 2131,
+  "MACHINE_DEPENDENT": 0
+ },
+ "different": [
+  [
+   "FX:X-2|IT-N:streaming|measured",
+   "fields",
+   [
+    "out_sha256"
+   ]
+  ]
+ ],
+ "machine_dependent": [],
+ "measured_band": {
+  "OUT_OF_BAND": 0,
+  "WITHIN_BAND": 1081
+ },
+ "out_of_band": [],
+ "verify_dev": [],
+ "verify_replay": []
+}

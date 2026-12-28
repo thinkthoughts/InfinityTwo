@@ -3,6 +3,16 @@
 e4fc446b7511cd4ccac1d68abc3fd551f5e20c499e7e4acfa49496f5166d608b  ./README.md
 5910909faca0be532060bbad2ddc38db7c4b08b6e8fc6087902ddbca85534a1f  ./REGISTRATION.md
 de72d93296a39213a99e5fcffd007c0fbaff3584100c9a4fadb6a9cc495d88f2  ./RESULTS.md
+74eb09a4f56771a2ce4b7c2d81b17de88dbe78994cd5b5e0de73a82ec81115d3  ./evidence/acceptance-dry-run-001/NOTE.md
+07a9ef456b5a376ce3f426d383c4f25c7cd6e18402db70a17992bd8777f0b06e  ./evidence/acceptance-dry-run-001/comparator-selftest-c1.json
+a2fc77ecbd817b95d3af5da565a4bec22985b3f47fab38cbc4017117f538fde8  ./evidence/acceptance-dry-run-001/comparator-selftest-c2.json
+7aa0ab281658245207fa724b01b24c8fc6ee2380da9e80fb3bf5e4c0568b2fe3  ./evidence/acceptance-dry-run-001/comparator-selftest-c3.json
+3b0358bb76f1cd4e5cd5e9df451adb16bfced27a246aed650276aa0d683009bb  ./evidence/acceptance-dry-run-001/compare.json
+b3ad5b9f9f7cd7f7caf4b3fa956c4cdd5bb1e9a34baffa4f2d50f89fe9076890  ./evidence/acceptance-dry-run-001/python310-cross-section-compare.json
+1bf3d4fab67e17b4e62fbbb5d5a8a9079677f4c5e8e7855c36a095933b2db7c5  ./evidence/acceptance-dry-run-001/python310-cross-section-roster.json
+0ff46dd39c4afd7beae02fb9b1a988ed01ac62e24f8ab300ee8f85e1ddb4139c  ./evidence/acceptance-dry-run-001/receipt.tsv
+1ed1bf1ba93dcb1160dee67dafb198dfefb4a45bfc20290b1271e68c1a0d8ae9  ./evidence/acceptance-dry-run-001/run.log.gz
+6e1847ae8e4eb3df771588fb6006cd6372fa63a3f78ca876d137169c3b2a43de  ./evidence/acceptance-dry-run-001/stages.txt
 511b0d84931534d33b57341b5d6a5e4f7e1001f2bac80c76fc642c25116f5e36  ./evidence/dev/agreement.json
 5949aaba04b49c368f011794a8baef837c3b7ad14bda259134739d2d1c4efe24  ./evidence/dev/controls.json
 59ef0e913f3cc22a8a24fad7c5bf0bd84db673aacdab8405b5b8117fe63b723f  ./evidence/dev/environment.txt

@@ -1,0 +1,17 @@
+{
+ "REPRODUCTION": "SAME",
+ "categories": {
+  "DIFFERENT": 0,
+  "EXACT": 2132,
+  "MACHINE_DEPENDENT": 0
+ },
+ "different": [],
+ "machine_dependent": [],
+ "measured_band": {
+  "OUT_OF_BAND": 0,
+  "WITHIN_BAND": 1081
+ },
+ "out_of_band": [],
+ "verify_dev": [],
+ "verify_replay": []
+}
