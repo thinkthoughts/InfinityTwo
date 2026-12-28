@@ -1,0 +1,10 @@
+5496641f0d28977c851f9a74ba761d881050c00f4c1f0b181395e7cfbfdb133d  ./HARDENING-001.md
+0d2771d7f007cc274560c76e0f405f48f3a6a325dca480bf6ad60406d88016e0  ./evidence/gaps-reproduced.json
+2cabc2c736d57e8ea5201b86a3b02ce78203d6edb23ec09c8a230ecf71345cd5  ./fixtures/dryrun-quick/agreement.json
+3b0358bb76f1cd4e5cd5e9df451adb16bfced27a246aed650276aa0d683009bb  ./fixtures/dryrun-quick/compare.json
+c2bb14d072640f67857ee3a6f7f61923fab75bdb03271a589b6d504b41138cec  ./fixtures/dryrun-quick/controls.json
+730ac44d7b0440b1455cab344a4e7c2c9dbdd5c6e0f748aae9413dc4d8e50cc8  ./fixtures/dryrun-quick/hypotheses.json
+0ff46dd39c4afd7beae02fb9b1a988ed01ac62e24f8ab300ee8f85e1ddb4139c  ./fixtures/dryrun-quick/receipt.tsv
+7804074ade4a66973f2a2104db417cc708aa7aba5225fb91c8257d527828f533  ./fixtures/dryrun-quick/runs.jsonl.gz
+3adb518d42b3a76cf94d61ba744b90f83c5986a92cc4ca2479a152d2bf4920cf  ./tools/reproduce_gaps.py
+eb1351bebba7f1e8c8c04aed10d7c385206b3d5a31a8a207fc8af61b5c45d57f  ./tools/reseal.sh

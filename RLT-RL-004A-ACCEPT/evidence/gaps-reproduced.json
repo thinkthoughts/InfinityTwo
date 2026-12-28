@@ -1,0 +1,108 @@
+{
+ "G-1a oracle lost on one cell (AGREEMENT_ONLY)": {
+  "agreement_tally": {
+   "AGREEMENT_ONLY": 1,
+   "CERTIFIED": 198
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ },
+ "G-1b every source of one cell incomplete (NO_OUTPUT)": {
+  "agreement_tally": {
+   "CERTIFIED": 198,
+   "NO_OUTPUT": 1
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ },
+ "G-1c one cell absent from agreement.json": {
+  "agreement_tally": {
+   "CERTIFIED": 199
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ },
+ "G-2a replay ERROR where developer TIMEOUT": {
+  "REPRODUCTION": "SAME",
+  "categories": {
+   "DIFFERENT": 0,
+   "EXACT": 3886,
+   "MACHINE_DEPENDENT": 1
+  }
+ },
+ "G-2b the same ERROR on both sides": {
+  "REPRODUCTION": "SAME",
+  "categories": {
+   "DIFFERENT": 0,
+   "EXACT": 3887,
+   "MACHINE_DEPENDENT": 0
+  }
+ },
+ "G-2c replay ERROR where developer OK": {
+  "REPRODUCTION": "DIFFERENT",
+  "categories": {
+   "DIFFERENT": 1,
+   "EXACT": 3886,
+   "MACHINE_DEPENDENT": 0
+  }
+ },
+ "G-2d replay STOPPED with no stop before it in its series": {
+  "REPRODUCTION": "SAME",
+  "categories": {
+   "DIFFERENT": 0,
+   "EXACT": 3886,
+   "MACHINE_DEPENDENT": 1
+  }
+ },
+ "G-3a a registered control absent": {
+  "agreement_tally": {
+   "CERTIFIED": 199
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ },
+ "G-3b an outcome contradicting its own result label": {
+  "agreement_tally": {
+   "CERTIFIED": 199
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ },
+ "G-3c a failing control with an empty summary": {
+  "agreement_tally": {
+   "CERTIFIED": 199
+  },
+  "receipt": {
+   "ANSWER_CORRECTNESS": "CERTIFIED",
+   "AUTHOR_SPECIFICATIONS": "OPEN",
+   "CONTROL_COMPLETENESS": "COMPLETE",
+   "COST_FINDINGS": "SAME_VERDICTS",
+   "REPRODUCTION": "SAME"
+  }
+ }
+}
