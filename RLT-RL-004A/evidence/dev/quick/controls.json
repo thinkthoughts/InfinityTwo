@@ -1,0 +1,721 @@
+{
+ "N-1": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "error": null,
+  "method": "IT-F:streaming",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-10": {
+  "cases": {
+   "drop": {
+    "as_predicted": true,
+    "reasons": [
+     "missing: FX:X-2|CD-B|measured"
+    ]
+   },
+   "duplicate": {
+    "as_predicted": true,
+    "reasons": [
+     "duplicate: FX:X-2|CD-B|measured"
+    ]
+   },
+   "intact": {
+    "as_predicted": true,
+    "reasons": []
+   },
+   "malformed": {
+    "as_predicted": true,
+    "reasons": [
+     "malformed line 22",
+     "missing: FX:X-2|RL-R|model"
+    ]
+   },
+   "missing_field": {
+    "as_predicted": true,
+    "reasons": [
+     "OK record without out_sha256: FX:X-2|CD-B|model"
+    ]
+   }
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-11": {
+  "outcomes": {
+   "M<3": "REFUSED",
+   "base k=-1": "refused: the stage is a count: k >= 0",
+   "k<0": "REFUSED",
+   "upstream M=2": "returned a value",
+   "upstream k=-1": "returned a value"
+  },
+  "predicted": {
+   "M<3": "REFUSED",
+   "base k=-1": "refused",
+   "k<0": "REFUSED",
+   "upstream M=2": "returned a value",
+   "upstream k=-1": "returned a value"
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-2": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": true
+  },
+  "error": null,
+  "method": "IT-F:streaming",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-3": {
+  "caught": {
+   "O4": false,
+   "RND": false,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "error": null,
+  "method": "IT-F:streaming",
+  "predicted": {
+   "O4": false,
+   "RND": false,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-3b": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "error": null,
+  "method": "IT-F:streaming",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-4": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "error": null,
+  "method": "CD-B",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": false,
+   "X3": false
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-5": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": true,
+   "X3": true
+  },
+  "error": null,
+  "method": "RL",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": false,
+   "X2": true,
+   "X3": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-6": {
+  "caught": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "error": null,
+  "method": "IT-N:streaming",
+  "predicted": {
+   "O4": true,
+   "RND": true,
+   "X1": true,
+   "X2": true,
+   "X3": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-7": {
+  "baseline_accounting_fail": 0,
+  "mutant_accounting_fail": 1,
+  "predicted": {
+   "C-ACC": true,
+   "outputs": false
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-8": {
+  "baseline": [
+   88,
+   88
+  ],
+  "mutant": [
+   0,
+   88
+  ],
+  "outputs_equal": true,
+  "predicted": {
+   "C-GCD": true,
+   "outputs": false
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-9": {
+  "outcome": "NONCANONICAL: request 0: a value of type tuple",
+  "predicted": {
+   "C-SER": true
+  },
+  "result": "AS_PREDICTED"
+ },
+ "N-baseline": {
+  "by_method": {
+   "CD-B": {
+    "O4": false,
+    "RND": false,
+    "X1": false,
+    "X2": false,
+    "X3": false,
+    "error": null
+   },
+   "IT-F:streaming": {
+    "O4": false,
+    "RND": false,
+    "X1": false,
+    "X2": false,
+    "X3": false,
+    "error": null
+   },
+   "IT-N:streaming": {
+    "O4": false,
+    "RND": false,
+    "X1": false,
+    "X2": false,
+    "X3": false,
+    "error": null
+   },
+   "RL": {
+    "O4": false,
+    "RND": false,
+    "X1": false,
+    "X2": false,
+    "X3": false,
+    "error": null
+   }
+  },
+  "result": "PASS"
+ },
+ "P-1": {
+  "cells": {
+   "FX:X-1": "CERTIFIED",
+   "FX:X-2": "CERTIFIED",
+   "FX:X-3": "CERTIFIED",
+   "FX:X-4": "CERTIFIED"
+  },
+  "result": "PASS"
+ },
+ "P-10": {
+  "findings": [],
+  "result": "PASS"
+ },
+ "P-11": {
+  "divergent_cells": [],
+  "result": "PASS"
+ },
+ "P-12": {
+  "files": {
+   "A_withdrawal.upstream.py": true,
+   "exchange_core.base.py": true,
+   "exchange_core.upstream.py": true
+  },
+  "result": "PASS"
+ },
+ "P-2": {
+  "by_method": {
+   "CD-B": true,
+   "CD-MC": true,
+   "CD-MD": true,
+   "IT-F:retaining": true,
+   "IT-F:streaming": true,
+   "IT-N:retaining": true,
+   "IT-N:streaming": true,
+   "RL": true,
+   "RL-R": true
+  },
+  "result": "PASS"
+ },
+ "P-3": {
+  "by_method": {
+   "CD-B": true,
+   "CD-MC": true,
+   "CD-MD": true,
+   "IT-F:retaining": true,
+   "IT-F:streaming": true,
+   "IT-N:retaining": true,
+   "IT-N:streaming": true,
+   "RL": true,
+   "RL-R": true
+  },
+  "result": "PASS"
+ },
+ "P-4": {
+  "by_method": {
+   "CD-B": true,
+   "CD-MC": true,
+   "CD-MD": true,
+   "IT-F:retaining": true,
+   "IT-F:streaming": true,
+   "IT-N:retaining": true,
+   "IT-N:streaming": true,
+   "RL": true,
+   "RL-R": true
+  },
+  "result": "PASS"
+ },
+ "P-5": {
+  "first_written_matches": false,
+  "hand_recount": {
+   "CD-B": {
+    "CACHE": 12,
+    "COLD": 0,
+    "INSTANTIATE": 186
+   },
+   "IT-N:streaming": {
+    "CACHE": 0,
+    "COLD": 0,
+    "INSTANTIATE": 144
+   }
+  },
+  "hand_recount_as_first_written": {
+   "CD-B": {
+    "CACHE": 12,
+    "COLD": 0,
+    "INSTANTIATE": 180
+   },
+   "IT-N:streaming": {
+    "CACHE": 0,
+    "COLD": 0,
+    "INSTANTIATE": 144
+   }
+  },
+  "meter": {
+   "CD-B": {
+    "CACHE": 12,
+    "COLD": 0,
+    "INSTANTIATE": 186
+   },
+   "IT-N:streaming": {
+    "CACHE": 0,
+    "COLD": 0,
+    "INSTANTIATE": 144
+   }
+  },
+  "result": "PASS"
+ },
+ "P-6": {
+  "expected": [
+   [
+    1,
+    5,
+    1
+   ],
+   [
+    6,
+    20,
+    6
+   ]
+  ],
+  "int_add": [
+   1,
+   5,
+   1
+  ],
+  "rational_add": [
+   6,
+   20,
+   6
+  ],
+  "result": "PASS"
+ },
+ "P-7": {
+  "mismatches": [],
+  "readings_checked": 616,
+  "result": "PASS"
+ },
+ "P-8": {
+  "kind": "approximation error (never EXACT)",
+  "max_float_rel_error": 5.35682609381638e-15,
+  "result": "REPORTED",
+  "rows": [
+   {
+    "cell": "A1:k=2M:M12",
+    "classical_departure": 0.4435586519060274,
+    "float_rel_error": 5.551115123125783e-17,
+    "k": 24
+   },
+   {
+    "cell": "A1:k=2M:M16",
+    "classical_departure": 0.3107246387783955,
+    "float_rel_error": 1.3183898417423734e-16,
+    "k": 32
+   },
+   {
+    "cell": "A1:k=2M:M3",
+    "classical_departure": 0.07811536429051191,
+    "float_rel_error": 0.0,
+    "k": 6
+   },
+   {
+    "cell": "A1:k=2M:M32",
+    "classical_departure": 1.6284534830554287,
+    "float_rel_error": 3.885780586188048e-16,
+    "k": 64
+   },
+   {
+    "cell": "A1:k=2M:M4",
+    "classical_departure": 2.0001810311517136,
+    "float_rel_error": 0.0,
+    "k": 8
+   },
+   {
+    "cell": "A1:k=2M:M5",
+    "classical_departure": 0.32329562490409947,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 10
+   },
+   {
+    "cell": "A1:k=2M:M6",
+    "classical_departure": 1.5038391252531333,
+    "float_rel_error": 0.0,
+    "k": 12
+   },
+   {
+    "cell": "A1:k=2M:M64",
+    "classical_departure": 1.4071657823827413,
+    "float_rel_error": 8.326672684688674e-16,
+    "k": 128
+   },
+   {
+    "cell": "A1:k=2M:M7",
+    "classical_departure": 0.4804628959836159,
+    "float_rel_error": 1.2688263138573217e-16,
+    "k": 14
+   },
+   {
+    "cell": "A1:k=2M:M8",
+    "classical_departure": 0.6423335467526939,
+    "float_rel_error": 1.3877787807814457e-17,
+    "k": 16
+   },
+   {
+    "cell": "A1:k=3:M12",
+    "classical_departure": 1.0363122453481322,
+    "float_rel_error": 5.921189464667501e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M16",
+    "classical_departure": 2.7269697958578445,
+    "float_rel_error": 7.389922007661198e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M3",
+    "classical_departure": 0.6319410768210938,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M32",
+    "classical_departure": 3.530882540831205,
+    "float_rel_error": 3.83026943495679e-15,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M4",
+    "classical_departure": 2.0864378107198096,
+    "float_rel_error": 0.0,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M5",
+    "classical_departure": 1.4849701221538711,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M6",
+    "classical_departure": 2.348965444230718,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M64",
+    "classical_departure": 4.554946243088077,
+    "float_rel_error": 5.35682609381638e-15,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M7",
+    "classical_departure": 1.582004281814681,
+    "float_rel_error": 1.2688263138573217e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=3:M8",
+    "classical_departure": 1.2984527649818944,
+    "float_rel_error": 2.498001805406602e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=M-1:M12",
+    "classical_departure": 0.559492826783329,
+    "float_rel_error": 2.590520390792032e-16,
+    "k": 11
+   },
+   {
+    "cell": "A1:k=M-1:M16",
+    "classical_departure": 0.8278419600706136,
+    "float_rel_error": 3.608224830031759e-16,
+    "k": 15
+   },
+   {
+    "cell": "A1:k=M-1:M3",
+    "classical_departure": 1.1877783912799744,
+    "float_rel_error": 5.551115123125783e-17,
+    "k": 2
+   },
+   {
+    "cell": "A1:k=M-1:M32",
+    "classical_departure": 2.0416003060605576,
+    "float_rel_error": 6.800116025829084e-16,
+    "k": 31
+   },
+   {
+    "cell": "A1:k=M-1:M4",
+    "classical_departure": 2.0864378107198096,
+    "float_rel_error": 0.0,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=M-1:M5",
+    "classical_departure": 1.124005220326613,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 4
+   },
+   {
+    "cell": "A1:k=M-1:M6",
+    "classical_departure": 1.7673948263447303,
+    "float_rel_error": 5.551115123125783e-17,
+    "k": 5
+   },
+   {
+    "cell": "A1:k=M-1:M64",
+    "classical_departure": 1.703087325482761,
+    "float_rel_error": 1.3530843112619095e-15,
+    "k": 63
+   },
+   {
+    "cell": "A1:k=M-1:M7",
+    "classical_departure": 1.1033665004139874,
+    "float_rel_error": 1.2688263138573217e-16,
+    "k": 6
+   },
+   {
+    "cell": "A1:k=M-1:M8",
+    "classical_departure": 0.8300702362804375,
+    "float_rel_error": 8.326672684688674e-17,
+    "k": 7
+   },
+   {
+    "cell": "A1:k=M:M12",
+    "classical_departure": 0.5581825649833572,
+    "float_rel_error": 2.220446049250313e-16,
+    "k": 12
+   },
+   {
+    "cell": "A1:k=M:M16",
+    "classical_departure": 0.7812821618515884,
+    "float_rel_error": 3.712308238590367e-16,
+    "k": 16
+   },
+   {
+    "cell": "A1:k=M:M3",
+    "classical_departure": 0.6319410768210938,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 3
+   },
+   {
+    "cell": "A1:k=M:M32",
+    "classical_departure": 2.006540448711215,
+    "float_rel_error": 6.661338147750939e-16,
+    "k": 32
+   },
+   {
+    "cell": "A1:k=M:M4",
+    "classical_departure": 2.0251715863948165,
+    "float_rel_error": 0.0,
+    "k": 4
+   },
+   {
+    "cell": "A1:k=M:M5",
+    "classical_departure": 0.9487245807926117,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 5
+   },
+   {
+    "cell": "A1:k=M:M6",
+    "classical_departure": 1.5909397415059199,
+    "float_rel_error": 5.551115123125783e-17,
+    "k": 6
+   },
+   {
+    "cell": "A1:k=M:M64",
+    "classical_departure": 1.690787007749704,
+    "float_rel_error": 1.4432899320127035e-15,
+    "k": 64
+   },
+   {
+    "cell": "A1:k=M:M7",
+    "classical_departure": 1.0222966314268285,
+    "float_rel_error": 1.2688263138573217e-16,
+    "k": 7
+   },
+   {
+    "cell": "A1:k=M:M8",
+    "classical_departure": 0.804851705025279,
+    "float_rel_error": 4.163336342344337e-17,
+    "k": 8
+   },
+   {
+    "cell": "FX:X-1",
+    "classical_departure": 4.440892098500626e-16,
+    "float_rel_error": 2.220446049250313e-16,
+    "k": 0
+   },
+   {
+    "cell": "FX:X-1",
+    "classical_departure": 1.0071918833558267,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 1
+   },
+   {
+    "cell": "FX:X-1",
+    "classical_departure": 0.9999482768137962,
+    "float_rel_error": 5.794568270410458e-17,
+    "k": 2
+   },
+   {
+    "cell": "FX:X-2",
+    "classical_departure": 1.924386576016938e-15,
+    "float_rel_error": 2.4054832200211723e-16,
+    "k": 0
+   },
+   {
+    "cell": "FX:X-2",
+    "classical_departure": 3.181533222446126,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 1
+   },
+   {
+    "cell": "FX:X-2",
+    "classical_departure": 1.7620015214078972,
+    "float_rel_error": 1.3877787807814457e-16,
+    "k": 2
+   },
+   {
+    "cell": "FX:X-2",
+    "classical_departure": 1.851769841327141,
+    "float_rel_error": 8.326672684688674e-17,
+    "k": 3
+   },
+   {
+    "cell": "FX:X-3",
+    "classical_departure": 2.4054832200211723e-16,
+    "float_rel_error": 2.4054832200211723e-16,
+    "k": 0
+   },
+   {
+    "cell": "FX:X-3",
+    "classical_departure": 0.39769165280576574,
+    "float_rel_error": 1.1102230246251565e-16,
+    "k": 1
+   },
+   {
+    "cell": "FX:X-3",
+    "classical_departure": 0.22025019017598715,
+    "float_rel_error": 1.3877787807814457e-16,
+    "k": 2
+   },
+   {
+    "cell": "FX:X-3",
+    "classical_departure": 0.23147123016589263,
+    "float_rel_error": 8.326672684688674e-17,
+    "k": 3
+   },
+   {
+    "cell": "FX:X-4",
+    "classical_departure": 1.851769841327141,
+    "float_rel_error": 8.326672684688674e-17,
+    "k": 3
+   }
+  ],
+  "within_1e-10": true
+ },
+ "P-9": {
+  "fail": [],
+  "result": "PASS",
+  "runs": 216
+ },
+ "summary": {
+  "adversarial_not_as_predicted": [],
+  "positive_not_passing": []
+ }
+}

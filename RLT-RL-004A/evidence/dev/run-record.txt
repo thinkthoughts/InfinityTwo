@@ -1,0 +1,4 @@
+start 2026-12-28T07:52:55-07:00
+end   2026-12-28T08:37:48-07:00
+candidate 4a4866f (implementation and Amendment 001), fresh local clone; runner run.py full mode
+9016fef230c193a209165a208f97a9a63aa8540b081e68d2262e231eb96af4c1  runs.jsonl (uncompressed)

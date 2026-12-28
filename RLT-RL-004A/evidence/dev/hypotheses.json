@@ -1,0 +1,3730 @@
+{
+ "excluded_cells": [],
+ "hypotheses": {
+  "H-0": {
+   "cells_compared": 199,
+   "differing": [],
+   "verdict": "CONFIRMED"
+  },
+  "H-1": {
+   "disagree_cells": [],
+   "tally": {
+    "CERTIFIED": 199
+   },
+   "verdict": "CONFIRMED"
+  },
+  "H-10": {
+   "rows": [
+    {
+     "cell": "A1:k=2M:M12",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 1001,
+      "CD-MD": 3276,
+      "IT-N:streaming": 563,
+      "RL": 1041
+     }
+    },
+    {
+     "cell": "A1:k=2M:M128",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 110371,
+      "CD-MD": 4102730,
+      "IT-N:streaming": 65020,
+      "RL": 96728
+     }
+    },
+    {
+     "cell": "A1:k=2M:M16",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 1483,
+      "CD-MD": 8079,
+      "IT-N:streaming": 964,
+      "RL": 1337
+     }
+    },
+    {
+     "cell": "A1:k=2M:M3",
+     "holds": false,
+     "peak_live_bits": {
+      "CD-B": 95,
+      "CD-MD": 133,
+      "IT-N:streaming": 63,
+      "RL": 153
+     }
+    },
+    {
+     "cell": "A1:k=2M:M32",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 6601,
+      "CD-MD": 63800,
+      "IT-N:streaming": 4144,
+      "RL": 5891
+     }
+    },
+    {
+     "cell": "A1:k=2M:M4",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 92,
+      "CD-MD": 189,
+      "IT-N:streaming": 86,
+      "RL": 117
+     }
+    },
+    {
+     "cell": "A1:k=2M:M5",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 202,
+      "CD-MD": 424,
+      "IT-N:streaming": 122,
+      "RL": 293
+     }
+    },
+    {
+     "cell": "A1:k=2M:M6",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 280,
+      "CD-MD": 473,
+      "IT-N:streaming": 184,
+      "RL": 354
+     }
+    },
+    {
+     "cell": "A1:k=2M:M64",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 27133,
+      "CD-MD": 511169,
+      "IT-N:streaming": 16353,
+      "RL": 23923
+     }
+    },
+    {
+     "cell": "A1:k=2M:M7",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 375,
+      "CD-MD": 1024,
+      "IT-N:streaming": 235,
+      "RL": 531
+     }
+    },
+    {
+     "cell": "A1:k=2M:M8",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 344,
+      "CD-MD": 1110,
+      "IT-N:streaming": 262,
+      "RL": 319
+     }
+    },
+    {
+     "cell": "A1:k=3:M3",
+     "holds": false,
+     "peak_live_bits": {
+      "CD-B": 54,
+      "CD-MD": 72,
+      "IT-N:streaming": 42,
+      "RL": 107
+     }
+    },
+    {
+     "cell": "A1:k=M:M12",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 408,
+      "CD-MD": 1530,
+      "IT-N:streaming": 281,
+      "RL": 598
+     }
+    },
+    {
+     "cell": "A1:k=M:M128",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 43466,
+      "CD-MD": 1947464,
+      "IT-N:streaming": 32356,
+      "RL": 48830
+     }
+    },
+    {
+     "cell": "A1:k=M:M16",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 575,
+      "CD-MD": 3949,
+      "IT-N:streaming": 474,
+      "RL": 778
+     }
+    },
+    {
+     "cell": "A1:k=M:M3",
+     "holds": false,
+     "peak_live_bits": {
+      "CD-B": 54,
+      "CD-MD": 72,
+      "IT-N:streaming": 42,
+      "RL": 107
+     }
+    },
+    {
+     "cell": "A1:k=M:M32",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 2615,
+      "CD-MD": 30454,
+      "IT-N:streaming": 2082,
+      "RL": 3176
+     }
+    },
+    {
+     "cell": "A1:k=M:M4",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 54,
+      "CD-MD": 123,
+      "IT-N:streaming": 52,
+      "RL": 103
+     }
+    },
+    {
+     "cell": "A1:k=M:M5",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 94,
+      "CD-MD": 196,
+      "IT-N:streaming": 68,
+      "RL": 182
+     }
+    },
+    {
+     "cell": "A1:k=M:M6",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 127,
+      "CD-MD": 260,
+      "IT-N:streaming": 110,
+      "RL": 231
+     }
+    },
+    {
+     "cell": "A1:k=M:M64",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 10700,
+      "CD-MD": 243135,
+      "IT-N:streaming": 8186,
+      "RL": 12325
+     }
+    },
+    {
+     "cell": "A1:k=M:M7",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 165,
+      "CD-MD": 402,
+      "IT-N:streaming": 138,
+      "RL": 311
+     }
+    },
+    {
+     "cell": "A1:k=M:M8",
+     "holds": true,
+     "peak_live_bits": {
+      "CD-B": 139,
+      "CD-MD": 596,
+      "IT-N:streaming": 130,
+      "RL": 228
+     }
+    }
+   ],
+   "verdict": "REFUTED"
+  },
+  "H-11": {
+   "log_subverdict": "REFUTED",
+   "series": {
+    "M64:k3:single:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0007,
+     "log_slope_per_bit": 22.001,
+     "unit_constant": true,
+     "unit_values": [
+      1938
+     ]
+    },
+    "M64:k3:single:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0001,
+     "log_slope_per_bit": 200.004,
+     "unit_constant": true,
+     "unit_values": [
+      66198
+     ]
+    },
+    "M64:k3:single:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0,
+     "log_slope_per_bit": 328.008,
+     "unit_constant": true,
+     "unit_values": [
+      1602257
+     ]
+    },
+    "M64:k3:single:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0003,
+     "log_slope_per_bit": 62.0,
+     "unit_constant": true,
+     "unit_values": [
+      5705
+     ]
+    },
+    "M64:k3:single:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0003,
+     "log_slope_per_bit": 62.0,
+     "unit_constant": true,
+     "unit_values": [
+      5698
+     ]
+    },
+    "M64:k3:single:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0003,
+     "log_slope_per_bit": 20.0,
+     "unit_constant": true,
+     "unit_values": [
+      1485
+     ]
+    },
+    "M64:k3:single:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0003,
+     "log_slope_per_bit": 20.0,
+     "unit_constant": true,
+     "unit_values": [
+      1478
+     ]
+    },
+    "M64:k3:single:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0007,
+     "log_slope_per_bit": 37.001,
+     "unit_constant": true,
+     "unit_values": [
+      3992
+     ]
+    },
+    "M64:k3:single:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0007,
+     "log_slope_per_bit": 37.001,
+     "unit_constant": true,
+     "unit_values": [
+      3992
+     ]
+    },
+    "M64:k3:uniform:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0968,
+     "log_slope_per_bit": 831.917,
+     "unit_constant": true,
+     "unit_values": [
+      1938
+     ]
+    },
+    "M64:k3:uniform:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0226,
+     "log_slope_per_bit": 8447.203,
+     "unit_constant": true,
+     "unit_values": [
+      66198
+     ]
+    },
+    "M64:k3:uniform:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.003,
+     "log_slope_per_bit": 6855.163,
+     "unit_constant": true,
+     "unit_values": [
+      1602257
+     ]
+    },
+    "M64:k3:uniform:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1575,
+     "log_slope_per_bit": 1867.878,
+     "unit_constant": false,
+     "unit_values": [
+      5919,
+      5921,
+      5933,
+      5941,
+      5949,
+      5953,
+      5981
+     ]
+    },
+    "M64:k3:uniform:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1577,
+     "log_slope_per_bit": 1867.878,
+     "unit_constant": false,
+     "unit_values": [
+      5912,
+      5914,
+      5926,
+      5934,
+      5942,
+      5946,
+      5974
+     ]
+    },
+    "M64:k3:uniform:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.071,
+     "log_slope_per_bit": 511.919,
+     "unit_constant": true,
+     "unit_values": [
+      1485
+     ]
+    },
+    "M64:k3:uniform:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0712,
+     "log_slope_per_bit": 511.919,
+     "unit_constant": true,
+     "unit_values": [
+      1478
+     ]
+    },
+    "M64:k3:uniform:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1089,
+     "log_slope_per_bit": 1477.03,
+     "unit_constant": false,
+     "unit_values": [
+      4032,
+      4092,
+      4094,
+      4102,
+      4112,
+      4116,
+      4126
+     ]
+    },
+    "M64:k3:uniform:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1089,
+     "log_slope_per_bit": 1477.03,
+     "unit_constant": false,
+     "unit_values": [
+      4032,
+      4092,
+      4094,
+      4102,
+      4112,
+      4116,
+      4126
+     ]
+    },
+    "M64:k64:single:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0026,
+     "log_slope_per_bit": 1746.102,
+     "unit_constant": true,
+     "unit_values": [
+      25615
+     ]
+    },
+    "M64:k64:single:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0005,
+     "log_slope_per_bit": 1184.072,
+     "unit_constant": true,
+     "unit_values": [
+      132024
+     ]
+    },
+    "M64:k64:single:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0,
+     "log_slope_per_bit": 2176.136,
+     "unit_constant": true,
+     "unit_values": [
+      3715827
+     ]
+    },
+    "M64:k64:single:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0067,
+     "log_slope_per_bit": 14544.863,
+     "unit_constant": true,
+     "unit_values": [
+      115295
+     ]
+    },
+    "M64:k64:single:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0067,
+     "log_slope_per_bit": 14544.863,
+     "unit_constant": true,
+     "unit_values": [
+      115166
+     ]
+    },
+    "M64:k64:single:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0087,
+     "log_slope_per_bit": 3168.187,
+     "unit_constant": true,
+     "unit_values": [
+      25040
+     ]
+    },
+    "M64:k64:single:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0087,
+     "log_slope_per_bit": 3168.187,
+     "unit_constant": true,
+     "unit_values": [
+      24911
+     ]
+    },
+    "M64:k64:single:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0008,
+     "log_slope_per_bit": 735.039,
+     "unit_constant": true,
+     "unit_values": [
+      26593
+     ]
+    },
+    "M64:k64:single:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0008,
+     "log_slope_per_bit": 735.039,
+     "unit_constant": true,
+     "unit_values": [
+      26593
+     ]
+    },
+    "M64:k64:uniform:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0902,
+     "log_slope_per_bit": 12548.237,
+     "unit_constant": true,
+     "unit_values": [
+      25615
+     ]
+    },
+    "M64:k64:uniform:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0236,
+     "log_slope_per_bit": 10306.906,
+     "unit_constant": true,
+     "unit_values": [
+      132024
+     ]
+    },
+    "M64:k64:uniform:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0012,
+     "log_slope_per_bit": 10274.616,
+     "unit_constant": true,
+     "unit_values": [
+      3715827
+     ]
+    },
+    "M64:k64:uniform:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0131,
+     "log_slope_per_bit": 38359.429,
+     "unit_constant": false,
+     "unit_values": [
+      121947,
+      121953,
+      121999,
+      122001,
+      122021,
+      122083
+     ]
+    },
+    "M64:k64:uniform:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0131,
+     "log_slope_per_bit": 38359.429,
+     "unit_constant": false,
+     "unit_values": [
+      121818,
+      121824,
+      121870,
+      121872,
+      121892,
+      121954
+     ]
+    },
+    "M64:k64:uniform:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0333,
+     "log_slope_per_bit": 8317.985,
+     "unit_constant": true,
+     "unit_values": [
+      25040
+     ]
+    },
+    "M64:k64:uniform:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0334,
+     "log_slope_per_bit": 8317.985,
+     "unit_constant": true,
+     "unit_values": [
+      24911
+     ]
+    },
+    "M64:k64:uniform:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0918,
+     "log_slope_per_bit": 12058.46,
+     "unit_constant": false,
+     "unit_values": [
+      28489,
+      29457,
+      29697,
+      29725,
+      29733,
+      29743,
+      29765
+     ]
+    },
+    "M64:k64:uniform:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0918,
+     "log_slope_per_bit": 12058.46,
+     "unit_constant": false,
+     "unit_values": [
+      28489,
+      29457,
+      29697,
+      29725,
+      29733,
+      29743,
+      29765
+     ]
+    },
+    "M6:k3:single:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0094,
+     "log_slope_per_bit": 20.001,
+     "unit_constant": true,
+     "unit_values": [
+      198
+     ]
+    },
+    "M6:k3:single:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0036,
+     "log_slope_per_bit": 21.001,
+     "unit_constant": true,
+     "unit_values": [
+      658
+     ]
+    },
+    "M6:k3:single:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0039,
+     "log_slope_per_bit": 30.001,
+     "unit_constant": true,
+     "unit_values": [
+      1631
+     ]
+    },
+    "M6:k3:single:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0031,
+     "log_slope_per_bit": 62.0,
+     "unit_constant": true,
+     "unit_values": [
+      549
+     ]
+    },
+    "M6:k3:single:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0032,
+     "log_slope_per_bit": 62.0,
+     "unit_constant": true,
+     "unit_values": [
+      542
+     ]
+    },
+    "M6:k3:single:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.006,
+     "log_slope_per_bit": 18.0,
+     "unit_constant": true,
+     "unit_values": [
+      151
+     ]
+    },
+    "M6:k3:single:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0062,
+     "log_slope_per_bit": 18.0,
+     "unit_constant": true,
+     "unit_values": [
+      144
+     ]
+    },
+    "M6:k3:single:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0057,
+     "log_slope_per_bit": 25.0,
+     "unit_constant": true,
+     "unit_values": [
+      374
+     ]
+    },
+    "M6:k3:single:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0057,
+     "log_slope_per_bit": 25.0,
+     "unit_constant": true,
+     "unit_values": [
+      374
+     ]
+    },
+    "M6:k3:uniform:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1248,
+     "log_slope_per_bit": 77.996,
+     "unit_constant": true,
+     "unit_values": [
+      198
+     ]
+    },
+    "M6:k3:uniform:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0446,
+     "log_slope_per_bit": 89.996,
+     "unit_constant": true,
+     "unit_values": [
+      658
+     ]
+    },
+    "M6:k3:uniform:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0304,
+     "log_slope_per_bit": 92.997,
+     "unit_constant": true,
+     "unit_values": [
+      1631
+     ]
+    },
+    "M6:k3:uniform:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.2881,
+     "log_slope_per_bit": 176.031,
+     "unit_constant": false,
+     "unit_values": [
+      553,
+      555,
+      557,
+      559,
+      561,
+      565,
+      595
+     ]
+    },
+    "M6:k3:uniform:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.2924,
+     "log_slope_per_bit": 176.031,
+     "unit_constant": false,
+     "unit_values": [
+      546,
+      548,
+      550,
+      552,
+      554,
+      558,
+      588
+     ]
+    },
+    "M6:k3:uniform:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0983,
+     "log_slope_per_bit": 47.995,
+     "unit_constant": true,
+     "unit_values": [
+      151
+     ]
+    },
+    "M6:k3:uniform:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.1027,
+     "log_slope_per_bit": 47.995,
+     "unit_constant": true,
+     "unit_values": [
+      144
+     ]
+    },
+    "M6:k3:uniform:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.3256,
+     "log_slope_per_bit": 109.985,
+     "unit_constant": false,
+     "unit_values": [
+      380,
+      382,
+      384,
+      390,
+      394,
+      396
+     ]
+    },
+    "M6:k3:uniform:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.3256,
+     "log_slope_per_bit": 109.985,
+     "unit_constant": false,
+     "unit_values": [
+      380,
+      382,
+      384,
+      390,
+      394,
+      396
+     ]
+    },
+    "M6:k64:single:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0036,
+     "log_slope_per_bit": 325.015,
+     "unit_constant": true,
+     "unit_values": [
+      2647
+     ]
+    },
+    "M6:k64:single:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.001,
+     "log_slope_per_bit": 24.001,
+     "unit_constant": true,
+     "unit_values": [
+      1292
+     ]
+    },
+    "M6:k64:single:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0004,
+     "log_slope_per_bit": 30.001,
+     "unit_constant": true,
+     "unit_values": [
+      3537
+     ]
+    },
+    "M6:k64:single:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0079,
+     "log_slope_per_bit": 1770.098,
+     "unit_constant": true,
+     "unit_values": [
+      11041
+     ]
+    },
+    "M6:k64:single:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0079,
+     "log_slope_per_bit": 1770.098,
+     "unit_constant": true,
+     "unit_values": [
+      10912
+     ]
+    },
+    "M6:k64:single:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0134,
+     "log_slope_per_bit": 384.021,
+     "unit_constant": true,
+     "unit_values": [
+      2478
+     ]
+    },
+    "M6:k64:single:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0141,
+     "log_slope_per_bit": 384.021,
+     "unit_constant": true,
+     "unit_values": [
+      2349
+     ]
+    },
+    "M6:k64:single:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0005,
+     "log_slope_per_bit": 25.001,
+     "unit_constant": true,
+     "unit_values": [
+      875
+     ]
+    },
+    "M6:k64:single:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0005,
+     "log_slope_per_bit": 25.001,
+     "unit_constant": true,
+     "unit_values": [
+      875
+     ]
+    },
+    "M6:k64:uniform:CD-B": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0319,
+     "log_slope_per_bit": 1176.402,
+     "unit_constant": true,
+     "unit_values": [
+      2647
+     ]
+    },
+    "M6:k64:uniform:CD-MC": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0324,
+     "log_slope_per_bit": 96.063,
+     "unit_constant": true,
+     "unit_values": [
+      1292
+     ]
+    },
+    "M6:k64:uniform:CD-MD": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0075,
+     "log_slope_per_bit": 93.081,
+     "unit_constant": true,
+     "unit_values": [
+      3537
+     ]
+    },
+    "M6:k64:uniform:IT-F:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.5424,
+     "log_slope_per_bit": 3606.754,
+     "unit_constant": false,
+     "unit_values": [
+      11509,
+      11535,
+      11537,
+      11539,
+      11541,
+      11553,
+      11809
+     ]
+    },
+    "M6:k64:uniform:IT-F:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.5459,
+     "log_slope_per_bit": 3606.754,
+     "unit_constant": false,
+     "unit_values": [
+      11380,
+      11406,
+      11408,
+      11410,
+      11412,
+      11424,
+      11680
+     ]
+    },
+    "M6:k64:uniform:IT-N:retaining": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.4734,
+     "log_slope_per_bit": 780.977,
+     "unit_constant": true,
+     "unit_values": [
+      2478
+     ]
+    },
+    "M6:k64:uniform:IT-N:streaming": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": false,
+     "log_max_rel_residual": 0.4995,
+     "log_slope_per_bit": 780.977,
+     "unit_constant": true,
+     "unit_values": [
+      2349
+     ]
+    },
+    "M6:k64:uniform:RL": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0466,
+     "log_slope_per_bit": 118.249,
+     "unit_constant": false,
+     "unit_values": [
+      887,
+      893,
+      897,
+      899,
+      901,
+      903
+     ]
+    },
+    "M6:k64:uniform:RL-R": {
+     "b_range": [
+      1,
+      4096
+     ],
+     "log_affine": true,
+     "log_max_rel_residual": 0.0466,
+     "log_slope_per_bit": 118.249,
+     "unit_constant": false,
+     "unit_values": [
+      887,
+      893,
+      897,
+      899,
+      901,
+      903
+     ]
+    }
+   },
+   "unit_constant_methods": [
+    "CD-B",
+    "CD-MC",
+    "CD-MD",
+    "IT-N:retaining",
+    "IT-N:streaming"
+   ],
+   "unit_subverdict": "REFUTED",
+   "verdict": "REFUTED"
+  },
+  "H-12": {
+   "flat_within_10pct": true,
+   "per_site_unit_k3": {
+    "1024": 63.211,
+    "12": 68.833,
+    "128": 63.781,
+    "16": 67.0,
+    "256": 63.586,
+    "32": 65.688,
+    "512": 63.535,
+    "64": 64.125,
+    "8": 69.5
+   },
+   "terms_bound_holds": true,
+   "terms_pairs_checked": 484,
+   "verdict": "CONFIRMED"
+  },
+  "H-13": {
+   "basis": "H-1; departure figures in controls.json P-8",
+   "max_classical_departure": 4.554946243088077,
+   "verdict": "CONFIRMED"
+  },
+  "H-14": {
+   "max_float_rel_error": 5.35682609381638e-15,
+   "reported_as": "approximation error (never EXACT)",
+   "verdict": "CONFIRMED"
+  },
+  "H-2": {
+   "not_certified": [],
+   "oracle_cells": 199,
+   "verdict": "CONFIRMED"
+  },
+  "H-3": {
+   "cells": 198,
+   "exceptions": [],
+   "verdict": "CONFIRMED"
+  },
+  "H-4": {
+   "affine": true,
+   "coefficients": [
+    "2",
+    "0"
+   ],
+   "cold_model_unit_by_M": {
+    "1024": [
+     2048
+    ],
+    "12": [
+     24
+    ],
+    "128": [
+     256
+    ],
+    "16": [
+     32
+    ],
+    "256": [
+     512
+    ],
+    "3": [
+     6
+    ],
+    "32": [
+     64
+    ],
+    "4": [
+     8
+    ],
+    "5": [
+     10
+    ],
+    "512": [
+     1024
+    ],
+    "6": [
+     12
+    ],
+    "64": [
+     128
+    ],
+    "7": [
+     14
+    ],
+    "8": [
+     16
+    ]
+   },
+   "positions_derivable": true,
+   "verdict": "CONFIRMED"
+  },
+  "H-5": {
+   "all_excess_positive": true,
+   "encoding": "registered: Boundary(M, P, V as Fractions, Q, k), bits per AMENDMENT-001 \u00a72.6",
+   "rows": [
+    {
+     "M": 1024,
+     "P_component": 18441,
+     "P_over_MlogM": 1.8009,
+     "cell": "A1:k=2M:M1024",
+     "excess_bits": 27657,
+     "remainder": 9216
+    },
+    {
+     "M": 12,
+     "P_component": 149,
+     "P_over_MlogM": 3.4635,
+     "cell": "A1:k=2M:M12",
+     "excess_bits": 257,
+     "remainder": 108
+    },
+    {
+     "M": 128,
+     "P_component": 1929,
+     "P_over_MlogM": 2.1529,
+     "cell": "A1:k=2M:M128",
+     "excess_bits": 3081,
+     "remainder": 1152
+    },
+    {
+     "M": 16,
+     "P_component": 201,
+     "P_over_MlogM": 3.1406,
+     "cell": "A1:k=2M:M16",
+     "excess_bits": 345,
+     "remainder": 144
+    },
+    {
+     "M": 256,
+     "P_component": 4105,
+     "P_over_MlogM": 2.0044,
+     "cell": "A1:k=2M:M256",
+     "excess_bits": 6409,
+     "remainder": 2304
+    },
+    {
+     "M": 3,
+     "P_component": 38,
+     "P_over_MlogM": 7.9918,
+     "cell": "A1:k=2M:M3",
+     "excess_bits": 65,
+     "remainder": 27
+    },
+    {
+     "M": 32,
+     "P_component": 425,
+     "P_over_MlogM": 2.6562,
+     "cell": "A1:k=2M:M32",
+     "excess_bits": 713,
+     "remainder": 288
+    },
+    {
+     "M": 4,
+     "P_component": 49,
+     "P_over_MlogM": 6.125,
+     "cell": "A1:k=2M:M4",
+     "excess_bits": 85,
+     "remainder": 36
+    },
+    {
+     "M": 5,
+     "P_component": 61,
+     "P_over_MlogM": 5.2543,
+     "cell": "A1:k=2M:M5",
+     "excess_bits": 106,
+     "remainder": 45
+    },
+    {
+     "M": 512,
+     "P_component": 8713,
+     "P_over_MlogM": 1.8908,
+     "cell": "A1:k=2M:M512",
+     "excess_bits": 13321,
+     "remainder": 4608
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A1:k=2M:M6",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A1:k=2M:M64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 7,
+     "P_component": 85,
+     "P_over_MlogM": 4.3254,
+     "cell": "A1:k=2M:M7",
+     "excess_bits": 148,
+     "remainder": 63
+    },
+    {
+     "M": 8,
+     "P_component": 97,
+     "P_over_MlogM": 4.0417,
+     "cell": "A1:k=2M:M8",
+     "excess_bits": 169,
+     "remainder": 72
+    },
+    {
+     "M": 1024,
+     "P_component": 18441,
+     "P_over_MlogM": 1.8009,
+     "cell": "A1:k=3:M1024",
+     "excess_bits": 27657,
+     "remainder": 9216
+    },
+    {
+     "M": 12,
+     "P_component": 149,
+     "P_over_MlogM": 3.4635,
+     "cell": "A1:k=3:M12",
+     "excess_bits": 257,
+     "remainder": 108
+    },
+    {
+     "M": 128,
+     "P_component": 1929,
+     "P_over_MlogM": 2.1529,
+     "cell": "A1:k=3:M128",
+     "excess_bits": 3081,
+     "remainder": 1152
+    },
+    {
+     "M": 16,
+     "P_component": 201,
+     "P_over_MlogM": 3.1406,
+     "cell": "A1:k=3:M16",
+     "excess_bits": 345,
+     "remainder": 144
+    },
+    {
+     "M": 256,
+     "P_component": 4105,
+     "P_over_MlogM": 2.0044,
+     "cell": "A1:k=3:M256",
+     "excess_bits": 6409,
+     "remainder": 2304
+    },
+    {
+     "M": 3,
+     "P_component": 38,
+     "P_over_MlogM": 7.9918,
+     "cell": "A1:k=3:M3",
+     "excess_bits": 65,
+     "remainder": 27
+    },
+    {
+     "M": 32,
+     "P_component": 425,
+     "P_over_MlogM": 2.6562,
+     "cell": "A1:k=3:M32",
+     "excess_bits": 713,
+     "remainder": 288
+    },
+    {
+     "M": 4,
+     "P_component": 49,
+     "P_over_MlogM": 6.125,
+     "cell": "A1:k=3:M4",
+     "excess_bits": 85,
+     "remainder": 36
+    },
+    {
+     "M": 5,
+     "P_component": 61,
+     "P_over_MlogM": 5.2543,
+     "cell": "A1:k=3:M5",
+     "excess_bits": 106,
+     "remainder": 45
+    },
+    {
+     "M": 512,
+     "P_component": 8713,
+     "P_over_MlogM": 1.8908,
+     "cell": "A1:k=3:M512",
+     "excess_bits": 13321,
+     "remainder": 4608
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A1:k=3:M6",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A1:k=3:M64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 7,
+     "P_component": 85,
+     "P_over_MlogM": 4.3254,
+     "cell": "A1:k=3:M7",
+     "excess_bits": 148,
+     "remainder": 63
+    },
+    {
+     "M": 8,
+     "P_component": 97,
+     "P_over_MlogM": 4.0417,
+     "cell": "A1:k=3:M8",
+     "excess_bits": 169,
+     "remainder": 72
+    },
+    {
+     "M": 1024,
+     "P_component": 18441,
+     "P_over_MlogM": 1.8009,
+     "cell": "A1:k=M-1:M1024",
+     "excess_bits": 27657,
+     "remainder": 9216
+    },
+    {
+     "M": 12,
+     "P_component": 149,
+     "P_over_MlogM": 3.4635,
+     "cell": "A1:k=M-1:M12",
+     "excess_bits": 257,
+     "remainder": 108
+    },
+    {
+     "M": 128,
+     "P_component": 1929,
+     "P_over_MlogM": 2.1529,
+     "cell": "A1:k=M-1:M128",
+     "excess_bits": 3081,
+     "remainder": 1152
+    },
+    {
+     "M": 16,
+     "P_component": 201,
+     "P_over_MlogM": 3.1406,
+     "cell": "A1:k=M-1:M16",
+     "excess_bits": 345,
+     "remainder": 144
+    },
+    {
+     "M": 256,
+     "P_component": 4105,
+     "P_over_MlogM": 2.0044,
+     "cell": "A1:k=M-1:M256",
+     "excess_bits": 6409,
+     "remainder": 2304
+    },
+    {
+     "M": 3,
+     "P_component": 38,
+     "P_over_MlogM": 7.9918,
+     "cell": "A1:k=M-1:M3",
+     "excess_bits": 65,
+     "remainder": 27
+    },
+    {
+     "M": 32,
+     "P_component": 425,
+     "P_over_MlogM": 2.6562,
+     "cell": "A1:k=M-1:M32",
+     "excess_bits": 713,
+     "remainder": 288
+    },
+    {
+     "M": 4,
+     "P_component": 49,
+     "P_over_MlogM": 6.125,
+     "cell": "A1:k=M-1:M4",
+     "excess_bits": 85,
+     "remainder": 36
+    },
+    {
+     "M": 5,
+     "P_component": 61,
+     "P_over_MlogM": 5.2543,
+     "cell": "A1:k=M-1:M5",
+     "excess_bits": 106,
+     "remainder": 45
+    },
+    {
+     "M": 512,
+     "P_component": 8713,
+     "P_over_MlogM": 1.8908,
+     "cell": "A1:k=M-1:M512",
+     "excess_bits": 13321,
+     "remainder": 4608
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A1:k=M-1:M6",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A1:k=M-1:M64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 7,
+     "P_component": 85,
+     "P_over_MlogM": 4.3254,
+     "cell": "A1:k=M-1:M7",
+     "excess_bits": 148,
+     "remainder": 63
+    },
+    {
+     "M": 8,
+     "P_component": 97,
+     "P_over_MlogM": 4.0417,
+     "cell": "A1:k=M-1:M8",
+     "excess_bits": 169,
+     "remainder": 72
+    },
+    {
+     "M": 1024,
+     "P_component": 18441,
+     "P_over_MlogM": 1.8009,
+     "cell": "A1:k=M:M1024",
+     "excess_bits": 27657,
+     "remainder": 9216
+    },
+    {
+     "M": 12,
+     "P_component": 149,
+     "P_over_MlogM": 3.4635,
+     "cell": "A1:k=M:M12",
+     "excess_bits": 257,
+     "remainder": 108
+    },
+    {
+     "M": 128,
+     "P_component": 1929,
+     "P_over_MlogM": 2.1529,
+     "cell": "A1:k=M:M128",
+     "excess_bits": 3081,
+     "remainder": 1152
+    },
+    {
+     "M": 16,
+     "P_component": 201,
+     "P_over_MlogM": 3.1406,
+     "cell": "A1:k=M:M16",
+     "excess_bits": 345,
+     "remainder": 144
+    },
+    {
+     "M": 256,
+     "P_component": 4105,
+     "P_over_MlogM": 2.0044,
+     "cell": "A1:k=M:M256",
+     "excess_bits": 6409,
+     "remainder": 2304
+    },
+    {
+     "M": 3,
+     "P_component": 38,
+     "P_over_MlogM": 7.9918,
+     "cell": "A1:k=M:M3",
+     "excess_bits": 65,
+     "remainder": 27
+    },
+    {
+     "M": 32,
+     "P_component": 425,
+     "P_over_MlogM": 2.6562,
+     "cell": "A1:k=M:M32",
+     "excess_bits": 713,
+     "remainder": 288
+    },
+    {
+     "M": 4,
+     "P_component": 49,
+     "P_over_MlogM": 6.125,
+     "cell": "A1:k=M:M4",
+     "excess_bits": 85,
+     "remainder": 36
+    },
+    {
+     "M": 5,
+     "P_component": 61,
+     "P_over_MlogM": 5.2543,
+     "cell": "A1:k=M:M5",
+     "excess_bits": 106,
+     "remainder": 45
+    },
+    {
+     "M": 512,
+     "P_component": 8713,
+     "P_over_MlogM": 1.8908,
+     "cell": "A1:k=M:M512",
+     "excess_bits": 13321,
+     "remainder": 4608
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A1:k=M:M6",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A1:k=M:M64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 7,
+     "P_component": 85,
+     "P_over_MlogM": 4.3254,
+     "cell": "A1:k=M:M7",
+     "excess_bits": 148,
+     "remainder": 63
+    },
+    {
+     "M": 8,
+     "P_component": 97,
+     "P_over_MlogM": 4.0417,
+     "cell": "A1:k=M:M8",
+     "excess_bits": 169,
+     "remainder": 72
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k0",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k10000",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k13",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k144",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k1597",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k2",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k21",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k233",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k2584",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k3",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k34",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k377",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k4181",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k5",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k55",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k610",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k6765",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k8",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k89",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A2:M64:k987",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k0",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k10000",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k100000",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k13",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k144",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k1597",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k2",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k21",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k233",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k2584",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k3",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k34",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k377",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k4181",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k5",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k55",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k610",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k6765",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k8",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k89",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A2:M6:k987",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A3:M64:a:R1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A3:M64:b:R1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A3:M64:c:R1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A3:M6:a:R1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A3:M6:b:R1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A3:M6:c:R1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b1024",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b16",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b256",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b4",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b4096",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:single:b64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b1024",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b16",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b256",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b4",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b4096",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k3:uniform:b64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b1024",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b16",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b256",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b4",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b4096",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:single:b64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b1",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b1024",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b16",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b256",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b4",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b4096",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 64,
+     "P_component": 905,
+     "P_over_MlogM": 2.3568,
+     "cell": "A4:M64:k64:uniform:b64",
+     "excess_bits": 1481,
+     "remainder": 576
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b1024",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b16",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b256",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b4",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b4096",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:single:b64",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b1024",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b16",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b256",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b4",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b4096",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k3:uniform:b64",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b1024",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b16",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b256",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b4",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b4096",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:single:b64",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b1",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b1024",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b16",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b256",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b4",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b4096",
+     "excess_bits": 127,
+     "remainder": 54
+    },
+    {
+     "M": 6,
+     "P_component": 73,
+     "P_over_MlogM": 4.7067,
+     "cell": "A4:M6:k64:uniform:b64",
+     "excess_bits": 127,
+     "remainder": 54
+    }
+   ],
+   "verdict": "REFUTED"
+  },
+  "H-6": {
+   "exceptions_log": [
+    "A1:k=3:M4",
+    "A1:k=M-1:M4",
+    "A2:M6:k3"
+   ],
+   "exceptions_unit": [],
+   "log_subverdict": "REFUTED",
+   "rows": [
+    {
+     "M": 1024,
+     "cell": "A1:k=3:M1024",
+     "k": 3,
+     "log": [
+      350498,
+      471201
+     ],
+     "margin_log": 1.3444,
+     "margin_unit": 1.4677,
+     "unit": [
+      64728,
+      95000
+     ]
+    },
+    {
+     "M": 12,
+     "cell": "A1:k=3:M12",
+     "k": 3,
+     "log": [
+      3112,
+      3788
+     ],
+     "margin_log": 1.2172,
+     "margin_unit": 1.339,
+     "unit": [
+      826,
+      1106
+     ]
+    },
+    {
+     "M": 128,
+     "cell": "A1:k=3:M128",
+     "k": 3,
+     "log": [
+      38389,
+      51522
+     ],
+     "margin_log": 1.3421,
+     "margin_unit": 1.4542,
+     "unit": [
+      8164,
+      11872
+     ]
+    },
+    {
+     "M": 16,
+     "cell": "A1:k=3:M16",
+     "k": 3,
+     "log": [
+      4234,
+      5584
+     ],
+     "margin_log": 1.3188,
+     "margin_unit": 1.3843,
+     "unit": [
+      1072,
+      1484
+     ]
+    },
+    {
+     "M": 256,
+     "cell": "A1:k=3:M256",
+     "k": 3,
+     "log": [
+      81037,
+      108579
+     ],
+     "margin_log": 1.3399,
+     "margin_unit": 1.4578,
+     "unit": [
+      16278,
+      23730
+     ]
+    },
+    {
+     "M": 32,
+     "cell": "A1:k=3:M32",
+     "k": 3,
+     "log": [
+      8966,
+      11874
+     ],
+     "margin_log": 1.3243,
+     "margin_unit": 1.4139,
+     "unit": [
+      2102,
+      2972
+     ]
+    },
+    {
+     "M": 4,
+     "cell": "A1:k=3:M4",
+     "k": 3,
+     "log": [
+      612,
+      1366
+     ],
+     "margin_log": 2.232,
+     "margin_unit": 1.9592,
+     "unit": [
+      196,
+      384
+     ]
+    },
+    {
+     "M": 5,
+     "cell": "A1:k=3:M5",
+     "k": 3,
+     "log": [
+      1374,
+      1553
+     ],
+     "margin_log": 1.1303,
+     "margin_unit": 1.2387,
+     "unit": [
+      377,
+      467
+     ]
+    },
+    {
+     "M": 512,
+     "cell": "A1:k=3:M512",
+     "k": 3,
+     "log": [
+      168637,
+      226090
+     ],
+     "margin_log": 1.3407,
+     "margin_unit": 1.4589,
+     "unit": [
+      32530,
+      47458
+     ]
+    },
+    {
+     "M": 6,
+     "cell": "A1:k=3:M6",
+     "k": 3,
+     "log": [
+      1387,
+      1824
+     ],
+     "margin_log": 1.3151,
+     "margin_unit": 1.4241,
+     "unit": [
+      382,
+      544
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A1:k=3:M64",
+     "k": 3,
+     "log": [
+      18466,
+      24987
+     ],
+     "margin_log": 1.3531,
+     "margin_unit": 1.4454,
+     "unit": [
+      4104,
+      5932
+     ]
+    },
+    {
+     "M": 7,
+     "cell": "A1:k=3:M7",
+     "k": 3,
+     "log": [
+      1976,
+      2419
+     ],
+     "margin_log": 1.2242,
+     "margin_unit": 1.29,
+     "unit": [
+      500,
+      645
+     ]
+    },
+    {
+     "M": 8,
+     "cell": "A1:k=3:M8",
+     "k": 3,
+     "log": [
+      2038,
+      2369
+     ],
+     "margin_log": 1.1624,
+     "margin_unit": 1.295,
+     "unit": [
+      556,
+      720
+     ]
+    },
+    {
+     "M": 1024,
+     "cell": "A1:k=M-1:M1024",
+     "k": 1023,
+     "log": [
+      4984469481,
+      13288049703
+     ],
+     "margin_log": 2.6659,
+     "margin_unit": 4.3095,
+     "unit": [
+      7212494,
+      31082210
+     ]
+    },
+    {
+     "M": 12,
+     "cell": "A1:k=M-1:M12",
+     "k": 11,
+     "log": [
+      9879,
+      25343
+     ],
+     "margin_log": 2.5653,
+     "margin_unit": 3.1867,
+     "unit": [
+      1237,
+      3942
+     ]
+    },
+    {
+     "M": 128,
+     "cell": "A1:k=M-1:M128",
+     "k": 127,
+     "log": [
+      9773966,
+      26241352
+     ],
+     "margin_log": 2.6848,
+     "margin_unit": 4.2117,
+     "unit": [
+      114649,
+      482864
+     ]
+    },
+    {
+     "M": 16,
+     "cell": "A1:k=M-1:M16",
+     "k": 15,
+     "log": [
+      19979,
+      54069
+     ],
+     "margin_log": 2.7063,
+     "margin_unit": 3.4855,
+     "unit": [
+      2068,
+      7208
+     ]
+    },
+    {
+     "M": 256,
+     "cell": "A1:k=M-1:M256",
+     "k": 255,
+     "log": [
+      78417403,
+      209556729
+     ],
+     "margin_log": 2.6723,
+     "margin_unit": 4.2602,
+     "unit": [
+      454754,
+      1937364
+     ]
+    },
+    {
+     "M": 32,
+     "cell": "A1:k=M-1:M32",
+     "k": 31,
+     "log": [
+      159830,
+      434321
+     ],
+     "margin_log": 2.7174,
+     "margin_unit": 3.8404,
+     "unit": [
+      7705,
+      29590
+     ]
+    },
+    {
+     "M": 4,
+     "cell": "A1:k=M-1:M4",
+     "k": 3,
+     "log": [
+      612,
+      1366
+     ],
+     "margin_log": 2.232,
+     "margin_unit": 1.9592,
+     "unit": [
+      196,
+      384
+     ]
+    },
+    {
+     "M": 5,
+     "cell": "A1:k=M-1:M5",
+     "k": 4,
+     "log": [
+      1957,
+      2141
+     ],
+     "margin_log": 1.094,
+     "margin_unit": 1.2547,
+     "unit": [
+      483,
+      606
+     ]
+    },
+    {
+     "M": 512,
+     "cell": "A1:k=M-1:M512",
+     "k": 511,
+     "log": [
+      624751803,
+      1666002544
+     ],
+     "margin_log": 2.6667,
+     "margin_unit": 4.2927,
+     "unit": [
+      1808803,
+      7764660
+     ]
+    },
+    {
+     "M": 6,
+     "cell": "A1:k=M-1:M6",
+     "k": 5,
+     "log": [
+      1963,
+      3707
+     ],
+     "margin_log": 1.8884,
+     "margin_unit": 2.1845,
+     "unit": [
+      412,
+      900
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A1:k=M-1:M64",
+     "k": 63,
+     "log": [
+      1234320,
+      3359173
+     ],
+     "margin_log": 2.7215,
+     "margin_unit": 4.0923,
+     "unit": [
+      29296,
+      119888
+     ]
+    },
+    {
+     "M": 7,
+     "cell": "A1:k=M-1:M7",
+     "k": 6,
+     "log": [
+      4782,
+      6392
+     ],
+     "margin_log": 1.3367,
+     "margin_unit": 1.4448,
+     "unit": [
+      879,
+      1270
+     ]
+    },
+    {
+     "M": 8,
+     "cell": "A1:k=M-1:M8",
+     "k": 7,
+     "log": [
+      2845,
+      7019
+     ],
+     "margin_log": 2.4671,
+     "margin_unit": 2.7846,
+     "unit": [
+      599,
+      1668
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k13",
+     "k": 13,
+     "log": [
+      134032,
+      196803
+     ],
+     "margin_log": 1.4683,
+     "margin_unit": 1.9148,
+     "unit": [
+      13001,
+      24894
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k21",
+     "k": 21,
+     "log": [
+      302216,
+      444556
+     ],
+     "margin_log": 1.471,
+     "margin_unit": 1.9973,
+     "unit": [
+      20067,
+      40080
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k3",
+     "k": 3,
+     "log": [
+      18556,
+      25009
+     ],
+     "margin_log": 1.3478,
+     "margin_unit": 1.4526,
+     "unit": [
+      4110,
+      5970
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k34",
+     "k": 34,
+     "log": [
+      679948,
+      1065961
+     ],
+     "margin_log": 1.5677,
+     "margin_unit": 2.208,
+     "unit": [
+      29340,
+      64782
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k5",
+     "k": 5,
+     "log": [
+      32150,
+      47186
+     ],
+     "margin_log": 1.4677,
+     "margin_unit": 1.6499,
+     "unit": [
+      5890,
+      9718
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k55",
+     "k": 55,
+     "log": [
+      1068499,
+      2591865
+     ],
+     "margin_log": 2.4257,
+     "margin_unit": 3.5983,
+     "unit": [
+      29099,
+      104708
+     ]
+    },
+    {
+     "M": 64,
+     "cell": "A2:M64:k8",
+     "k": 8,
+     "log": [
+      60481,
+      92010
+     ],
+     "margin_log": 1.5213,
+     "margin_unit": 1.7422,
+     "unit": [
+      8836,
+      15394
+     ]
+    },
+    {
+     "M": 6,
+     "cell": "A2:M6:k3",
+     "k": 3,
+     "log": [
+      1393,
+      2076
+     ],
+     "margin_log": 1.4903,
+     "margin_unit": 1.4684,
+     "unit": [
+      380,
+      558
+     ]
+    },
+    {
+     "M": 6,
+     "cell": "A2:M6:k5",
+     "k": 5,
+     "log": [
+      1942,
+      4124
+     ],
+     "margin_log": 2.1236,
+     "margin_unit": 2.2736,
+     "unit": [
+      402,
+      914
+     ]
+    }
+   ],
+   "verdict": "CONFIRMED"
+  },
+  "H-7": {
+   "k_star": 233,
+   "log_ordering": "reported, not judged",
+   "rows": [
+    {
+     "CDMC_log": 689,
+     "CDMC_unit": 193,
+     "RL_log": 477,
+     "RL_unit": 189,
+     "k": 0
+    },
+    {
+     "CDMC_log": 1245,
+     "CDMC_unit": 350,
+     "RL_log": 730,
+     "RL_unit": 252,
+     "k": 1
+    },
+    {
+     "CDMC_log": 1885,
+     "CDMC_unit": 507,
+     "RL_log": 1222,
+     "RL_unit": 375,
+     "k": 2
+    },
+    {
+     "CDMC_log": 2451,
+     "CDMC_unit": 658,
+     "RL_log": 1393,
+     "RL_unit": 380,
+     "k": 3
+    },
+    {
+     "CDMC_log": 3275,
+     "CDMC_unit": 815,
+     "RL_log": 1942,
+     "RL_unit": 402,
+     "k": 5
+    },
+    {
+     "CDMC_log": 3974,
+     "CDMC_unit": 821,
+     "RL_log": 2817,
+     "RL_unit": 431,
+     "k": 8
+    },
+    {
+     "CDMC_log": 5630,
+     "CDMC_unit": 1123,
+     "RL_log": 4260,
+     "RL_unit": 469,
+     "k": 13
+    },
+    {
+     "CDMC_log": 7775,
+     "CDMC_unit": 1280,
+     "RL_log": 6953,
+     "RL_unit": 535,
+     "k": 21
+    },
+    {
+     "CDMC_log": 11042,
+     "CDMC_unit": 1286,
+     "RL_log": 12080,
+     "RL_unit": 644,
+     "k": 34
+    },
+    {
+     "CDMC_log": 15974,
+     "CDMC_unit": 1739,
+     "RL_log": 21666,
+     "RL_unit": 811,
+     "k": 55
+    },
+    {
+     "CDMC_log": 23352,
+     "CDMC_unit": 1745,
+     "RL_log": 41828,
+     "RL_unit": 1084,
+     "k": 89
+    },
+    {
+     "CDMC_log": 36399,
+     "CDMC_unit": 1600,
+     "RL_log": 85539,
+     "RL_unit": 1528,
+     "k": 144
+    },
+    {
+     "CDMC_log": 53880,
+     "CDMC_unit": 2053,
+     "RL_log": 183405,
+     "RL_unit": 2239,
+     "k": 233
+    },
+    {
+     "CDMC_log": 87356,
+     "CDMC_unit": 2361,
+     "RL_log": 416650,
+     "RL_unit": 3394,
+     "k": 377
+    },
+    {
+     "CDMC_log": 143204,
+     "CDMC_unit": 2216,
+     "RL_log": 986215,
+     "RL_unit": 5262,
+     "k": 610
+    },
+    {
+     "CDMC_log": 217423,
+     "CDMC_unit": 2820,
+     "RL_log": 2403111,
+     "RL_unit": 8278,
+     "k": 987
+    },
+    {
+     "CDMC_log": 338029,
+     "CDMC_unit": 2826,
+     "RL_log": 6007856,
+     "RL_unit": 13159,
+     "k": 1597
+    },
+    {
+     "CDMC_log": 578957,
+     "CDMC_unit": 2530,
+     "RL_log": 15261166,
+     "RL_unit": 21058,
+     "k": 2584
+    },
+    {
+     "CDMC_log": 928365,
+     "CDMC_unit": 2838,
+     "RL_log": 39166368,
+     "RL_unit": 33833,
+     "k": 4181
+    },
+    {
+     "CDMC_log": 1412310,
+     "CDMC_unit": 3291,
+     "RL_log": 101230215,
+     "RL_unit": 54508,
+     "k": 6765
+    },
+    {
+     "CDMC_log": 2275784,
+     "CDMC_unit": 2995,
+     "RL_log": 219721102,
+     "RL_unit": 80391,
+     "k": 10000
+    },
+    {
+     "CDMC_log": 21637076,
+     "CDMC_unit": 3617,
+     "RL_log": 21676460056,
+     "RL_unit": 800398,
+     "k": 100000
+    }
+   ],
+   "verdict": "CONFIRMED"
+  },
+  "H-8": {
+   "series": {
+    "M64:IT-F:retaining": {
+     "R_star": 1,
+     "holds": true,
+     "rows": [
+      {
+       "R": 1,
+       "RL_unit": 1784,
+       "iter_unit": 513
+      },
+      {
+       "R": 2,
+       "RL_unit": 4147,
+       "iter_unit": 2760
+      },
+      {
+       "R": 4,
+       "RL_unit": 11735,
+       "iter_unit": 7464
+      },
+      {
+       "R": 16,
+       "RL_unit": 132261,
+       "iter_unit": 36364
+      },
+      {
+       "R": 64,
+       "RL_unit": 1425227,
+       "iter_unit": 152374
+      },
+      {
+       "R": 256,
+       "RL_unit": 7214475,
+       "iter_unit": 616360
+      }
+     ]
+    },
+    "M64:IT-N:retaining": {
+     "R_star": 1,
+     "holds": true,
+     "rows": [
+      {
+       "R": 1,
+       "RL_unit": 1784,
+       "iter_unit": 322
+      },
+      {
+       "R": 2,
+       "RL_unit": 4147,
+       "iter_unit": 1032
+      },
+      {
+       "R": 4,
+       "RL_unit": 11735,
+       "iter_unit": 2457
+      },
+      {
+       "R": 16,
+       "RL_unit": 132261,
+       "iter_unit": 11057
+      },
+      {
+       "R": 64,
+       "RL_unit": 1425227,
+       "iter_unit": 45697
+      },
+      {
+       "R": 256,
+       "RL_unit": 7214475,
+       "iter_unit": 185217
+      }
+     ]
+    },
+    "M6:IT-F:retaining": {
+     "R_star": 1,
+     "holds": true,
+     "rows": [
+      {
+       "R": 1,
+       "RL_unit": 189,
+       "iter_unit": 49
+      },
+      {
+       "R": 2,
+       "RL_unit": 441,
+       "iter_unit": 258
+      },
+      {
+       "R": 4,
+       "RL_unit": 1200,
+       "iter_unit": 720
+      },
+      {
+       "R": 16,
+       "RL_unit": 6492,
+       "iter_unit": 3454
+      },
+      {
+       "R": 64,
+       "RL_unit": 39216,
+       "iter_unit": 14092
+      },
+      {
+       "R": 256,
+       "RL_unit": 358600,
+       "iter_unit": 58416
+      }
+     ]
+    },
+    "M6:IT-N:retaining": {
+     "R_star": 1,
+     "holds": true,
+     "rows": [
+      {
+       "R": 1,
+       "RL_unit": 189,
+       "iter_unit": 32
+      },
+      {
+       "R": 2,
+       "RL_unit": 441,
+       "iter_unit": 104
+      },
+      {
+       "R": 4,
+       "RL_unit": 1200,
+       "iter_unit": 253
+      },
+      {
+       "R": 16,
+       "RL_unit": 6492,
+       "iter_unit": 1197
+      },
+      {
+       "R": 64,
+       "RL_unit": 39216,
+       "iter_unit": 5213
+      },
+      {
+       "R": 256,
+       "RL_unit": 358600,
+       "iter_unit": 22237
+      }
+     ]
+    }
+   },
+   "verdict": "CONFIRMED"
+  },
+  "H-9": {
+   "rows": [
+    {
+     "R": 1,
+     "amortized_unit": {
+      "CD-B": 320.0,
+      "CD-MC": 815.0,
+      "CD-MD": 2106.0,
+      "RL": 422.0,
+      "RL-R": 422.0
+     },
+     "cell": "A3:M6:a:R1",
+     "total_unit": {
+      "CD-B": 320,
+      "CD-MC": 815,
+      "CD-MD": 2106,
+      "RL": 422,
+      "RL-R": 422
+     }
+    },
+    {
+     "R": 2,
+     "amortized_unit": {
+      "CD-B": 308.0,
+      "CD-MC": 498.5,
+      "CD-MD": 1108.0,
+      "RL": 427.0,
+      "RL-R": 427.0
+     },
+     "cell": "A3:M6:a:R2",
+     "total_unit": {
+      "CD-B": 616,
+      "CD-MC": 997,
+      "CD-MD": 2216,
+      "RL": 854,
+      "RL-R": 854
+     }
+    },
+    {
+     "R": 4,
+     "amortized_unit": {
+      "CD-B": 302.0,
+      "CD-MC": 340.25,
+      "CD-MD": 609.0,
+      "RL": 419.5,
+      "RL-R": 419.5
+     },
+     "cell": "A3:M6:a:R4",
+     "total_unit": {
+      "CD-B": 1208,
+      "CD-MC": 1361,
+      "CD-MD": 2436,
+      "RL": 1678,
+      "RL-R": 1678
+     }
+    },
+    {
+     "R": 16,
+     "amortized_unit": {
+      "CD-B": 297.5,
+      "CD-MC": 221.5625,
+      "CD-MD": 234.75,
+      "RL": 419.125,
+      "RL-R": 419.125
+     },
+     "cell": "A3:M6:a:R16",
+     "total_unit": {
+      "CD-B": 4760,
+      "CD-MC": 3545,
+      "CD-MD": 3756,
+      "RL": 6706,
+      "RL-R": 6706
+     }
+    },
+    {
+     "R": 64,
+     "amortized_unit": {
+      "CD-B": 296.375,
+      "CD-MC": 191.890625,
+      "CD-MD": 141.1875,
+      "RL": 420.5625,
+      "RL-R": 420.5625
+     },
+     "cell": "A3:M6:a:R64",
+     "total_unit": {
+      "CD-B": 18968,
+      "CD-MC": 12281,
+      "CD-MD": 9036,
+      "RL": 26916,
+      "RL-R": 26916
+     }
+    },
+    {
+     "R": 256,
+     "amortized_unit": {
+      "CD-B": 296.09375,
+      "CD-MC": 184.47265625,
+      "CD-MD": 117.796875,
+      "RL": 420.6796875,
+      "RL-R": 420.6796875
+     },
+     "cell": "A3:M6:a:R256",
+     "total_unit": {
+      "CD-B": 75800,
+      "CD-MC": 47225,
+      "CD-MD": 30156,
+      "RL": 107694,
+      "RL-R": 107694
+     }
+    },
+    {
+     "R": 1,
+     "amortized_unit": {
+      "CD-B": 25615.0,
+      "CD-MC": 132024.0,
+      "CD-MD": 3715827.0,
+      "RL": 29451.0,
+      "RL-R": 29451.0
+     },
+     "cell": "A3:M64:a:R1",
+     "total_unit": {
+      "CD-B": 25615,
+      "CD-MC": 132024,
+      "CD-MD": 3715827,
+      "RL": 29451,
+      "RL-R": 29451
+     }
+    },
+    {
+     "R": 2,
+     "amortized_unit": {
+      "CD-B": 25487.0,
+      "CD-MC": 74371.5,
+      "CD-MD": 1862177.0,
+      "RL": 29424.0,
+      "RL-R": 29424.0
+     },
+     "cell": "A3:M64:a:R2",
+     "total_unit": {
+      "CD-B": 50974,
+      "CD-MC": 148743,
+      "CD-MD": 3724354,
+      "RL": 58848,
+      "RL-R": 58848
+     }
+    },
+    {
+     "R": 4,
+     "amortized_unit": {
+      "CD-B": 25423.0,
+      "CD-MC": 45545.25,
+      "CD-MD": 935352.0,
+      "RL": 29450.0,
+      "RL-R": 29450.0
+     },
+     "cell": "A3:M64:a:R4",
+     "total_unit": {
+      "CD-B": 101692,
+      "CD-MC": 182181,
+      "CD-MD": 3741408,
+      "RL": 117800,
+      "RL-R": 117800
+     }
+    },
+    {
+     "R": 16,
+     "amortized_unit": {
+      "CD-B": 25375.0,
+      "CD-MC": 23925.5625,
+      "CD-MD": 240233.25,
+      "RL": 29482.5,
+      "RL-R": 29482.5
+     },
+     "cell": "A3:M64:a:R16",
+     "total_unit": {
+      "CD-B": 406000,
+      "CD-MC": 382809,
+      "CD-MD": 3843732,
+      "RL": 471720,
+      "RL-R": 471720
+     }
+    },
+    {
+     "R": 64,
+     "amortized_unit": {
+      "CD-B": 25363.0,
+      "CD-MC": 18520.640625,
+      "CD-MD": 66453.5625,
+      "RL": 29494.5625,
+      "RL-R": 29494.5625
+     },
+     "cell": "A3:M64:a:R64",
+     "total_unit": {
+      "CD-B": 1623232,
+      "CD-MC": 1185321,
+      "CD-MD": 4253028,
+      "RL": 1887652,
+      "RL-R": 1887652
+     }
+    }
+   ],
+   "verdict": "REFUTED"
+  },
+  "H-9'": {
+   "verdict": "CONFIRMED"
+  }
+ }
+}
