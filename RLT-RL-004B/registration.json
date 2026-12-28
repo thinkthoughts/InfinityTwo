@@ -1,0 +1,1097 @@
+{
+ "adversarial_controls": [
+  {
+   "fault": "a scheme that drops an indispensable component (V₀ with 4 ∤ M)",
+   "id": "N-1",
+   "predicted_catch": "O-8, with a witness pair reported"
+  },
+  {
+   "fault": "a lossy scheme correct on every sampled input and wrong on some enumerated one (quotient by (1, −1, 0, …), outside the kernel)",
+   "id": "N-2",
+   "predicted_catch": "O-8 on the exhaustive domain; **predicted missed** by the sampled AGREEMENT-ONLY check, which is why sampling never certifies sufficiency"
+  },
+  {
+   "fault": "R-ANS reported with zero construction charge",
+   "id": "N-3",
+   "predicted_catch": "L-12: the roster verifier requires construct ≥ the charge of computing the answer"
+  },
+  {
+   "fault": "a derivation graph with a cycle (P computed from M, M from P)",
+   "id": "N-4",
+   "predicted_catch": "the acyclicity checker rejects it"
+  },
+  {
+   "fault": "a derivable component counted as free in both storage and reconstruction",
+   "id": "N-5",
+   "predicted_catch": "L-12 and the reconstruction-cost field"
+  },
+  {
+   "fault": "a size figure computed under E-SD and labeled E-FIX",
+   "id": "N-6",
+   "predicted_catch": "L-13 and a recount under each convention"
+  },
+  {
+   "fault": "a sampled class count reported as an exact N",
+   "id": "N-7",
+   "predicted_catch": "the roster requires `CERTIFIED-FINITE` N to come from a complete enumeration record"
+  },
+  {
+   "fault": "preprocessing reused across instances and charged to none of them",
+   "id": "N-8",
+   "predicted_catch": "the PP accounting check: preprocess is recorded once and appears in every PP total"
+  },
+  {
+   "fault": "R-KER applied when 4 ∤ M",
+   "id": "N-9",
+   "predicted_catch": "the kernel computation returns {0}; the scheme stores M coordinates, and its size equals R-INT's"
+  },
+  {
+   "fault": "a roster record dropped or duplicated",
+   "id": "N-10",
+   "predicted_catch": "the verifier, as 004A L-9"
+  },
+  {
+   "fault": "an earlier sealed file altered in the working tree",
+   "id": "N-11",
+   "predicted_catch": "P-1"
+  },
+  {
+   "fault": "a published-form heat boundary with len(V) = M + 1",
+   "id": "N-12",
+   "predicted_catch": "**predicted accepted** by the published `read_heat`, which slices V[:M]; recorded as an observation about the published reading, and refused by R-INT's length check"
+  }
+ ],
+ "author_items": {
+  "004B": [
+   "C-1",
+   "C-2",
+   "C-3",
+   "C-4",
+   "C-5",
+   "C-6",
+   "C-7"
+  ],
+  "contact": "awaits acceptor authorization",
+  "open_from_003A": [
+   "S-1",
+   "S-2",
+   "S-3",
+   "S-4",
+   "S-5",
+   "S-6",
+   "S-7",
+   "S-8"
+  ],
+  "open_from_004A": [
+   "B-1",
+   "B-2",
+   "B-3",
+   "B-4",
+   "B-5",
+   "B-6",
+   "B-7",
+   "B-8",
+   "B-9",
+   "B-10"
+  ],
+  "status": "NOT_REGISTERED"
+ },
+ "axes": {
+  "A-1": {
+   "M": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    16,
+    32,
+    64,
+    128
+   ],
+   "b": 4,
+   "k": [
+    "1",
+    "3",
+    "M",
+    "2M"
+   ]
+  },
+  "A-2": {
+   "M": [
+    6,
+    8,
+    64
+   ],
+   "k": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    21,
+    64,
+    233,
+    1024
+   ],
+   "k_M6_only": [
+    10000
+   ]
+  },
+  "A-3": {
+   "M": [
+    6,
+    64
+   ],
+   "R": [
+    1,
+    2,
+    4,
+    16,
+    64
+   ],
+   "k_for_T5": "M",
+   "shapes": [
+    "T-2",
+    "T-5"
+   ]
+  },
+  "A-4": {
+   "M": [
+    6,
+    64
+   ],
+   "N": [
+    1,
+    2,
+    4,
+    16,
+    64
+   ],
+   "k": "M"
+  },
+  "A-5": {
+   "M": [
+    6,
+    8,
+    64
+   ],
+   "b": [
+    1,
+    4,
+    16,
+    64
+   ],
+   "k": [
+    3,
+    64
+   ]
+  }
+ },
+ "base": "154b03662948aa7af94952a0f4930b409d94a7a8",
+ "baseline_methods": [
+  "RL",
+  "RL-R",
+  "CD-B",
+  "CD-MD",
+  "CD-MC",
+  "IT-F:streaming",
+  "IT-F:retaining",
+  "IT-N:streaming",
+  "IT-N:retaining"
+ ],
+ "carried_conditions": [
+  "AC-3",
+  "AC-4",
+  "AC-5",
+  "AC-6"
+ ],
+ "component_classes": {
+  "derivable": [],
+  "indispensable": [],
+  "reducible": [],
+  "redundant": [
+   "UNREAD",
+   "CHECK-ONLY",
+   "DOMAIN-FIXED"
+  ]
+ },
+ "date": "2026-12-28",
+ "encoding_conventions": [
+  "E-PUB",
+  "E-FIX",
+  "E-SD",
+  "E-RANK"
+ ],
+ "evidence_classes": [
+  "PROOF",
+  "PROOF-KERNEL",
+  "CERTIFIED-FINITE",
+  "INSTRUMENTED",
+  "MEASURED"
+ ],
+ "exclusions": [
+  "Paper III as a prerequisite",
+  "general complexity results",
+  "continuum results",
+  "P versus NP",
+  "Navier-Stokes regularity"
+ ],
+ "exhaustive_domains": {
+  "X-A": "M in 3..8, V in {0,1,2}^M, k in {0,1,2,3,M}",
+  "X-B": "M = 12, V in {0,1}^12, k in {0,1,3}",
+  "X-C": "M in {4,8}, V in {-2..1}^M, k in {1,2}",
+  "X-D": "T-6, the 001D X-1 domain",
+  "X-E": "transfer domains on their smallest registered box",
+  "max_cases_per_cell": 16777216
+ },
+ "experiments": [
+  {
+   "controls": [
+    "P-1",
+    "P-2",
+    "P-8",
+    "N-11"
+   ],
+   "evidence_classes": [
+    "CERTIFIED-FINITE",
+    "INSTRUMENTED"
+   ],
+   "hypotheses": [
+    "H-17"
+   ],
+   "id": "E-0",
+   "inputs": "every earlier manifest; a registered subset of 004A cells",
+   "objectives": [
+    4
+   ],
+   "title": "Baseline preservation and reproduction"
+  },
+  {
+   "controls": [
+    "P-7",
+    "N-12"
+   ],
+   "evidence_classes": [
+    "PROOF",
+    "CERTIFIED-FINITE"
+   ],
+   "hypotheses": [
+    "H-1",
+    "H-2"
+   ],
+   "id": "E-1",
+   "inputs": "D-HEAT to D-POIS on their exhaustive domains",
+   "objectives": [
+    1,
+    2
+   ],
+   "title": "Component inventory and consumption records for the published boundaries"
+  },
+  {
+   "controls": [
+    "N-1",
+    "N-2",
+    "N-5",
+    "N-9"
+   ],
+   "evidence_classes": [
+    "PROOF",
+    "CERTIFIED-FINITE"
+   ],
+   "hypotheses": [
+    "H-1",
+    "H-2",
+    "H-3",
+    "H-4",
+    "H-5",
+    "H-6"
+   ],
+   "id": "E-2",
+   "inputs": "T-1 to T-6; X-A to X-D",
+   "objectives": [
+    1,
+    2
+   ],
+   "title": "Sufficiency, witness pairs and classification per task"
+  },
+  {
+   "controls": [
+    "P-4",
+    "P-5",
+    "N-7"
+   ],
+   "evidence_classes": [
+    "PROOF",
+    "CERTIFIED-FINITE"
+   ],
+   "hypotheses": [
+    "H-7",
+    "H-8",
+    "H-9",
+    "H-11"
+   ],
+   "id": "E-3",
+   "inputs": "X-A to X-E",
+   "objectives": [
+    3
+   ],
+   "oracles": [
+    "O-5",
+    "O-6"
+   ],
+   "title": "Output-class counting and lower bounds"
+  },
+  {
+   "controls": [
+    "P-5",
+    "N-6"
+   ],
+   "evidence_classes": [
+    "CERTIFIED-FINITE"
+   ],
+   "hypotheses": [
+    "H-10",
+    "H-11"
+   ],
+   "id": "E-4",
+   "inputs": "every representation on every registered cell",
+   "objectives": [
+    3
+   ],
+   "title": "Representation sizes under each encoding convention"
+  },
+  {
+   "controls": [
+    "P-3",
+    "N-3",
+    "N-5"
+   ],
+   "evidence_classes": [
+    "INSTRUMENTED",
+    "MEASURED"
+   ],
+   "hypotheses": [
+    "H-12",
+    "H-13",
+    "H-14"
+   ],
+   "id": "E-5",
+   "inputs": "axes A-1, A-2, A-5",
+   "objectives": [
+    4,
+    5
+   ],
+   "title": "Representations against the 004A methods, every phase charged"
+  },
+  {
+   "controls": [
+    "N-8"
+   ],
+   "evidence_classes": [
+    "INSTRUMENTED",
+    "MEASURED"
+   ],
+   "hypotheses": [
+    "H-13",
+    "H-15",
+    "H-16"
+   ],
+   "id": "E-6",
+   "inputs": "axes A-3, A-4",
+   "objectives": [
+    5,
+    6
+   ],
+   "title": "Single readings, repeated readings and reusable preprocessing"
+  },
+  {
+   "controls": [
+    "P-6",
+    "N-4"
+   ],
+   "evidence_classes": [
+    "PROOF",
+    "PROOF-KERNEL",
+    "CERTIFIED-FINITE",
+    "INSTRUMENTED"
+   ],
+   "hypotheses": [
+    "H-18",
+    "H-19",
+    "H-20",
+    "H-21",
+    "H-22"
+   ],
+   "id": "E-7",
+   "inputs": "derivation graphs extracted from RL, CD-B, CD-MC, IT-N; the cyclic specification u = T u",
+   "objectives": [
+    7
+   ],
+   "oracles": [
+    "O-7"
+   ],
+   "title": "Acyclic derivation: uniqueness and efficiency"
+  },
+  {
+   "controls": [],
+   "evidence_classes": [
+    "PROOF",
+    "INSTRUMENTED"
+   ],
+   "hypotheses": [
+    "H-23",
+    "H-24",
+    "H-25"
+   ],
+   "id": "E-8",
+   "inputs": "the E-5 and E-6 records; analysis only",
+   "objectives": [
+    8
+   ],
+   "title": "Construction cost against evaluation cost"
+  },
+  {
+   "controls": [
+    "P-8"
+   ],
+   "evidence_classes": [
+    "PROOF",
+    "CERTIFIED-FINITE",
+    "INSTRUMENTED"
+   ],
+   "hypotheses": [
+    "H-26",
+    "H-27",
+    "H-28",
+    "H-29"
+   ],
+   "id": "E-9",
+   "inputs": "D-HEAT, D-VISC, D-ADV, D-WAVE, D-LAP, D-POIS; RLT-RL-003A accepted scope as citation",
+   "objectives": [
+    9
+   ],
+   "title": "Transfer across the six published boundaries"
+  }
+ ],
+ "foundational_commitments": [
+  "F-1",
+  "F-2",
+  "F-3",
+  "F-4",
+  "F-5",
+  "F-6"
+ ],
+ "hypotheses": [
+  {
+   "evidence_class": "PROOF; CERTIFIED-FINITE for the `used` records",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "In the heat boundary {M, P, V, Q, k}, P = [2i + 1] is derivable from M, and the reading consumes P only in the length test",
+   "id": "H-1",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "P is DERIVABLE and CHECK-ONLY for T-1 to T-6",
+   "refuted_if": "a run where replacing P by another list of length M changes the output, or a P not equal to [2i + 1] in a published boundary"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "On boundaries built by the registered constructor, M = len(V): M is derivable under E-PUB and E-SD, and DOMAIN-FIXED under E-FIX",
+   "id": "H-2",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "holds. The published reading takes V[:M], so it consumes M as a value and accepts a longer V by truncation; that behaviour is probed by N-12",
+   "refuted_if": "the constructor yields len(V) ≠ M"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "The output depends on (V, Q) only through V/Q. Q is DOMAIN-FIXED for T-1, T-2, T-3, T-5 and indispensable for T-4 (witness V = e₀, Q ∈ {1, 2}), and under T-4 the pair (V, Q) is reducible to (V/g, Q/g), g = gcd(V₀, …, V_{M−1}, Q)",
+   "id": "H-3",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "holds",
+   "refuted_if": "two instances with equal V/Q and different outputs, or a failure of the reduced scheme on an exhaustive domain"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "k is DOMAIN-FIXED for T-1, T-3, T-4, T-5 and indispensable for T-2 and T-6, with witness V = e₀, k ∈ {0, 1}",
+   "id": "H-4",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "holds",
+   "refuted_if": "the witness pair is output-equivalent"
+  },
+  {
+   "evidence_class": "PROOF, with CERTIFIED-FINITE rank checks for M ≤ 128",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "For k ≥ 1, ker Tᵏ = ker T, which is {0} when 4 ∤ M and is spanned by (1, 0, −1, 0, …) and (0, 1, 0, −1, …) when 4 | M. Hence for T-1 with k ≥ 1, V is indispensable when 4 ∤ M and reducible when 4 | M, to its class in ℤᴹ / (ker T ∩ ℤᴹ), a free group of rank M − 2. For k = 0, V is indispensable for every M",
+   "id": "H-5",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "holds",
+   "refuted_if": "an exact rank computation contradicting the stated kernel for some M ≤ 128, or a failure of the quotient scheme on an exhaustive domain"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-1",
+    "E-2"
+   ],
+   "hypothesis": "For T-5 the requested values themselves are a sufficient representation of size |I| values, and for a single fixed request no scheme needs more than that",
+   "id": "H-6",
+   "objectives": [
+    1,
+    2
+   ],
+   "prediction": "holds; this is the answer table R-ANS of §7, registered to show that size can be moved into construction",
+   "refuted_if": "— (a definitional consequence; reported as such)"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-3"
+   ],
+   "hypothesis": "Let N = |𝒪(𝒟)|, the number of output-equivalence classes. Every sufficient uniquely decodable scheme has some codeword of length ≥ ⌈log₂ N⌉ bits (Kraft–McMillan), and E-RANK attains it",
+   "id": "H-7",
+   "objectives": [
+    3
+   ],
+   "prediction": "holds",
+   "refuted_if": "— (a theorem; a counterexample would be an error in the proof, recorded as such)"
+  },
+  {
+   "evidence_class": "CERTIFIED-FINITE",
+   "experiments": [
+    "E-3"
+   ],
+   "hypothesis": "On every exhaustive domain of §6.2, N = |𝒟| when 4 ∤ M or k = 0, and N < |𝒟| when 4 | M and k ≥ 1, the two counters of O-5 agreeing exactly",
+   "id": "H-8",
+   "objectives": [
+    3
+   ],
+   "prediction": "holds",
+   "refuted_if": "a counted N contradicting this, or disagreement between the counters (recorded as a DISAGREE, never resolved by choosing one)"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-3"
+   ],
+   "hypothesis": "For T-1 with 4 | M, k ≥ 1 and V ∈ B(M, b), log₂ N ≥ M·b − 2b, since each output class meets the box in at most 2²ᵇ points",
+   "id": "H-9",
+   "objectives": [
+    3
+   ],
+   "prediction": "holds; H-8 cells report N beside this bound",
+   "refuted_if": "a class meeting the box in more than 2²ᵇ points"
+  },
+  {
+   "evidence_class": "CERTIFIED-FINITE",
+   "experiments": [
+    "E-4"
+   ],
+   "hypothesis": "Under E-PUB, R-PUB exceeds R-RED by exactly the P component, the Fraction denominators (9 bits per site, as 004A found) and the domain-fixed fields",
+   "id": "H-10",
+   "objectives": [
+    3
+   ],
+   "prediction": "holds, as an exact bit count per cell",
+   "refuted_if": "any cell where the measured difference differs from the itemized one"
+  },
+  {
+   "evidence_class": "PROOF for the bound; CERTIFIED-FINITE for exact gaps",
+   "experiments": [
+    "E-3",
+    "E-4"
+   ],
+   "hypothesis": "Under E-FIX on T-1, the gap between the representation family's smallest size and ⌈log₂ N⌉ is zero when 4 ∤ M (R-INT stores M·b bits and N = 2ᴹᵇ), and at most M − 2 bits when 4 | M (R-KER stores M − 2 coordinates of b + 1 bits, against the bound M·b − 2b of H-9)",
+   "id": "H-11",
+   "objectives": [
+    3
+   ],
+   "prediction": "holds",
+   "refuted_if": "a cell with a larger gap; the exact gap against the counted N is reported for every exhaustive cell"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-5"
+   ],
+   "hypothesis": "R-INT (P dropped, V as integers) has a smaller construction charge than R-PUB and an instantiation charge no greater, in every MODEL tier",
+   "id": "H-12",
+   "objectives": [
+    4,
+    5
+   ],
+   "prediction": "holds; construction differs by the P assembly and the Fraction wrapping, and instantiation by the Fraction operations L-6 charges on V",
+   "refuted_if": "any cell where R-INT's construction charge is not smaller or its instantiation charge is greater"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-5",
+    "E-6"
+   ],
+   "hypothesis": "**Size and cost separate.** In at least one registered cell of each regime (S, RR, PP), the smallest representation (E-SD), the lowest instantiation charge and the lowest total charge belong to three different representations",
+   "id": "H-13",
+   "objectives": [
+    4,
+    5,
+    6
+   ],
+   "prediction": "holds; predicted cells: R-KER smallest, R-ANS lowest instantiation, an iterative or 004A direct method lowest total",
+   "refuted_if": "the same representation wins all three in every cell of a regime"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-5"
+   ],
+   "hypothesis": "R-KER's total charge (forming the representative, then reading the M-site vector it stands for) exceeds R-RED's in MODEL-UNIT on every registered T-1 cell with 4 | M: the smaller representation costs more to use",
+   "id": "H-14",
+   "objectives": [
+    4,
+    5
+   ],
+   "prediction": "holds",
+   "refuted_if": "a cell where R-KER is not costlier"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-6"
+   ],
+   "hypothesis": "**Repeated readings, one input.** Under T-5 (one k, R site sets), R-W (cached folded weights) charges less in total than RL from R = 2; under T-2 (R distinct k), retaining iteration has the lowest total for R ≥ 4, as 004A H-8 found",
+   "id": "H-15",
+   "objectives": [
+    5,
+    6
+   ],
+   "prediction": "holds within the registered R",
+   "refuted_if": "either ordering fails in a registered cell"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-6"
+   ],
+   "hypothesis": "**Reusable preprocessing.** Under T-3, input-independent preprocessing (weights, circulant power) shared across N inputs overtakes the lowest method without preprocessing at a break-even N* with 4 < N* ≤ 16, at M = 64, k = M, in MODEL-UNIT, as 004A's A-3 shape (a) cells indicate",
+   "id": "H-16",
+   "objectives": [
+    5,
+    6
+   ],
+   "prediction": "holds",
+   "refuted_if": "N* ≤ 4 or N* > 16, or no break-even within N ≤ 64"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-0"
+   ],
+   "hypothesis": "**Baseline reproduction.** Re-executing the frozen 004A tools on a registered subset of 004A cells gives the sealed MODEL charges exactly",
+   "id": "H-17",
+   "objectives": [
+    4
+   ],
+   "prediction": "holds",
+   "refuted_if": "any differing MODEL figure (an instrument discrepancy, investigated before any 004B cost result is reported)"
+  },
+  {
+   "evidence_class": "PROOF, target PROOF-KERNEL",
+   "experiments": [
+    "E-7"
+   ],
+   "hypothesis": "In an acyclic derivation graph whose non-root nodes are deterministic rules, the roots determine every node's value uniquely (well-founded recursion on a topological order)",
+   "id": "H-18",
+   "objectives": [
+    7
+   ],
+   "prediction": "holds",
+   "refuted_if": "— (a theorem); a failed kernel check is `PROOF_OPEN`"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-7"
+   ],
+   "hypothesis": "Acyclicity is needed for that conclusion: the cyclic specification u = T u has as its solution set the constant vectors, a line, so it fixes no unique value",
+   "id": "H-19",
+   "objectives": [
+    7
+   ],
+   "prediction": "holds",
+   "refuted_if": "another solution, or a unique solution"
+  },
+  {
+   "evidence_class": "CERTIFIED-FINITE",
+   "experiments": [
+    "E-7"
+   ],
+   "hypothesis": "**Uniqueness of value, not of representation or derivation.** At least four acyclic derivation graphs (RL, CD-B, CD-MC, IT-N streaming), from the same roots, give byte-identical outputs on every registered cell, with different node counts",
+   "id": "H-20",
+   "objectives": [
+    7
+   ],
+   "prediction": "holds",
+   "refuted_if": "two of them disagree on a cell (a DISAGREE), or their graphs coincide"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-7"
+   ],
+   "hypothesis": "**Acyclicity, efficiency: independent.** Among acyclic derivations of the same output, MODEL-UNIT totals differ by more than a factor of 10 at M = 6, k = 10⁴ (RL against CD-MC), and RL exceeds CD-MC at M = 6 for every registered k ≥ 233, as in 004A H-7",
+   "id": "H-21",
+   "objectives": [
+    7
+   ],
+   "prediction": "holds",
+   "refuted_if": "the factor is 10 or less, or RL ≤ CD-MC at some registered k ≥ 233"
+  },
+  {
+   "evidence_class": "PROOF and CERTIFIED-FINITE",
+   "experiments": [
+    "E-7"
+   ],
+   "hypothesis": "Every component of the published heat boundary can be derived acyclically from one starting node plus the instance's counts: M from len(V), P from M, with k and Q as instance or domain parameters",
+   "id": "H-22",
+   "objectives": [
+    7
+   ],
+   "prediction": "holds, with the derivation graph recorded",
+   "refuted_if": "a component with no acyclic derivation from those roots"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-8"
+   ],
+   "hypothesis": "F-1, monotone trade-off: across the representations sufficient for one task, ordering by construction charge orders instantiation charge in reverse (no representation costlier in both)",
+   "id": "H-23",
+   "objectives": [
+    8
+   ],
+   "prediction": "**refuted**: dominated representations exist, for example R-PUB against R-INT (H-12)",
+   "refuted_if": "no dominated pair in any registered cell, in which case F-1 is CONFIRMED in those cells"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-8"
+   ],
+   "hypothesis": "F-2, conservation: construction plus instantiation is constant within ±10% across the family, per cell and tier",
+   "id": "H-24",
+   "objectives": [
+    8
+   ],
+   "prediction": "**refuted**",
+   "refuted_if": "every registered cell within ±10%"
+  },
+  {
+   "evidence_class": "PROOF",
+   "experiments": [
+    "E-8"
+   ],
+   "hypothesis": "F-3, amortization: a representation with extra construction ΔC and per-reading saving Δs > 0 has lower total from R* = ⌈ΔC / Δs⌉ readings on",
+   "id": "H-25",
+   "objectives": [
+    8
+   ],
+   "prediction": "an accounting identity, reported as an identity; R* is reported per cell within the measured range",
+   "refuted_if": "—"
+  },
+  {
+   "evidence_class": "PROOF and CERTIFIED-FINITE",
+   "experiments": [
+    "E-9"
+   ],
+   "hypothesis": "**Representation-level properties transfer.** In all six boundaries the position list P is derivable from the site count (M or N), and each boundary carries no information beyond its given counts and parameters",
+   "id": "H-26",
+   "objectives": [
+    9
+   ],
+   "prediction": "holds in all six",
+   "refuted_if": "a published boundary whose P is not a function of its site count, or a component not a function of the given data"
+  },
+  {
+   "evidence_class": "CERTIFIED-FINITE",
+   "experiments": [
+    "E-9"
+   ],
+   "hypothesis": "**Reducibility depends on the reading.** Exhaustive class counts show: heat reducible in V exactly when 4 | M and k ≥ 1; viscous reducible in φ for every M, since φ and cφ give the same output; advection not reducible in V with C and Q fixed (and reducible in (V, C, Q) under common scaling); Poisson not reducible in G with N, A, B, Q fixed. Wave and Laplace are measured without prediction",
+   "id": "H-27",
+   "objectives": [
+    9
+   ],
+   "prediction": "holds for the four predicted",
+   "refuted_if": "any predicted count fails"
+  },
+  {
+   "evidence_class": "INSTRUMENTED",
+   "experiments": [
+    "E-9"
+   ],
+   "hypothesis": "**Cost orderings do not transfer.** The method with the lowest total in a matched cell of one domain differs from the lowest in a matched cell of another",
+   "id": "H-28",
+   "objectives": [
+    9
+   ],
+   "prediction": "holds",
+   "refuted_if": "the same representation lowest in matched cells of every domain"
+  },
+  {
+   "evidence_class": "cross-reference only",
+   "experiments": [
+    "E-9"
+   ],
+   "hypothesis": "RLT-RL-003A found the 3SAT boundary to be a re-encoding of its input; H-26 is consistent with that finding",
+   "id": "H-29",
+   "objectives": [
+    9
+   ],
+   "prediction": "reported as a citation of 003A's accepted scope; nothing in 003A is re-measured",
+   "refuted_if": "—"
+  }
+ ],
+ "id": "RLT-RL-004B",
+ "labels": [
+  "AUTHOR-CHARGED",
+  "EXTERNAL",
+  "AGREEMENT-ONLY"
+ ],
+ "lessons": [
+  "L-1",
+  "L-2",
+  "L-3",
+  "L-4",
+  "L-5",
+  "L-6",
+  "L-7",
+  "L-8",
+  "L-9",
+  "L-10",
+  "L-11",
+  "L-12",
+  "L-13"
+ ],
+ "limits": {
+  "developer_wall_h": 6,
+  "evidence_gb": 2,
+  "exhaustive_budget_h": 2,
+  "exhaustive_cases_per_cell": 16777216,
+  "lean_build_min": 30,
+  "network": false,
+  "per_run_address_space_gib": 2,
+  "per_run_cpu_s": 120,
+  "quick_replay_min": 30,
+  "status": "PROPOSED_FOR_APPROVAL",
+  "write_root": "RLT-RL-004B/work/"
+ },
+ "objectives": {
+  "1": "boundary sufficiency relative to an explicit input domain and required output",
+  "2": "redundant, derivable and indispensable boundary components",
+  "3": "representation-size upper and lower bounds under explicit encoding conventions",
+  "4": "alternative representations against the 004A classical direct, iterative and RL methods",
+  "5": "discovery, construction, persistent storage, preprocessing, instantiation, peak intermediate storage and total cost, separately",
+  "6": "single readings, repeated readings and reusable preprocessing",
+  "7": "whether acyclic derivation establishes uniqueness, efficiency, both or neither",
+  "8": "the proposed relationship between upstream construction cost and downstream evaluation cost, tested and assumed by none of the forms",
+  "9": "properties that transfer across problem domains and properties specific to a representation"
+ },
+ "oracles": [
+  "O-1",
+  "O-2",
+  "O-3",
+  "O-4",
+  "O-5",
+  "O-6",
+  "O-7",
+  "O-8"
+ ],
+ "phases": [
+  "discover",
+  "preprocess",
+  "construct",
+  "persist_bits",
+  "instantiate",
+  "peak_live_bits",
+  "cum_alloc_bits",
+  "total"
+ ],
+ "pins": {
+  "a_withdrawal_sha256": "ab2820bbc0b951c88d99017191e30e69d4433125f5e3a0594dbd02c6114301d2",
+  "elliptic_core_sha256": "f6dfa2f62f24e696b5cdce3489410d871aac820418ba4ac3b0b29b254d9c18ff",
+  "exchange_core_base_sha256": "e4cf0f2722904e12b7d1c48e5220462544bf497bf7acb219a8da7be4a8f992b2",
+  "exchange_core_upstream_sha256": "2dd8be5984e1e8e48d2b849f277979e26ecc09202f31f4846f9c063cc03fbadb",
+  "lean_toolchain": "leanprover/lean4:v4.37.0-rc1",
+  "rlt_rl_004a_acceptance_archive_sha256": "f5f7ec5f6817bbe7280edf249afc21a327211ea72f654820cac47a844d96a3a8",
+  "rlt_rl_004a_acceptance_md_sha256": "8f98a38395d27f2a815017953ea3932eb9411f8bf7976794d3a54ae82096b7b9",
+  "rlt_rl_004a_acceptance_record": "600ca99ccaea4157d729388c086fb7788a5f0343",
+  "rlt_rl_004a_candidate": "6bb6878dcc60962349ab2d1ff564fb0a0687b9b4",
+  "rlt_rl_004a_hardening": "65094abe00a4295dbe2618b9420c870300585a32",
+  "rlt_rl_004a_hardening_manifest_sha256": "fb3809a2d524e2764c40a323bf0d81f51774d6f2cdb4085df12e05e2bbdb3567",
+  "rlt_rl_004a_manifest_sha256": "b6f447eb500141cc33e0218717a8741a51159873a9adb7ab9bbdfca1df4ff915",
+  "rlt_rl_004a_methods_sha256": "95678529454a10dfdb8dbbe86e14ed10a87e1b1a9c57e493d86c460eaaa0d880",
+  "rlt_rl_004a_receipt_tsv_sha256": "0ff46dd39c4afd7beae02fb9b1a988ed01ac62e24f8ab300ee8f85e1ddb4139c",
+  "upstream": "b79c4275c2fe1aa81ced189aba3a7786e02d363b",
+  "wave_core_base_sha256": "0e002ccbc84ad21759dd40a39ceb46ae20089e4a31357265bb1ae1288e09af25",
+  "wave_core_upstream_sha256": "6366b32e2e4ce143556f6233f87f2e144431ada5901cef71e7ff23782c326ef5"
+ },
+ "positive_controls": [
+  {
+   "control": "every earlier manifest (001A through 004A, both 004A acceptance folders) verifies from a fresh clone of the branch",
+   "id": "P-1",
+   "required": "all pass"
+  },
+  {
+   "control": "the 004A subset of H-17 reproduces its sealed MODEL charges",
+   "id": "P-2",
+   "required": "equal"
+  },
+  {
+   "control": "R-PUB's outputs equal 004A RL's on every shared cell",
+   "id": "P-3",
+   "required": "equal"
+  },
+  {
+   "control": "a hand count of N for M = 4, V ∈ {0, 1}⁴, k = 1, written before the counters run",
+   "id": "P-4",
+   "required": "equal to O-5"
+  },
+  {
+   "control": "the Kraft sum of every registered E-SD and E-RANK code is ≤ 1",
+   "id": "P-5",
+   "required": "holds"
+  },
+  {
+   "control": "the acyclicity checker accepts the registered acyclic graphs of H-20",
+   "id": "P-6",
+   "required": "accepts"
+  },
+  {
+   "control": "the `Boundary.used` instrument records exactly the consumed keys on a crafted boundary",
+   "id": "P-7",
+   "required": "equal"
+  },
+  {
+   "control": "the upstream and base copies of `exchange_core.py` and `wave_core.py` agree in output on every registered input they both accept",
+   "id": "P-8",
+   "required": "equal"
+  }
+ ],
+ "preserved": [
+  "RLT-RL-001A through RLT-RL-004A sealed folders, manifests, receipts and archives",
+  "RLT-RL-004A-ACCEPT",
+  "RLT-RL-004A-ACCEPTANCE-ADDENDUM",
+  "Scripts/",
+  "Experiment Logs/",
+  "upstream",
+  "RLT",
+  "RLT-RV"
+ ],
+ "receipt_sections": [
+  "REPRODUCTION",
+  "ANSWER_CORRECTNESS",
+  "SUFFICIENCY_AND_BOUNDS",
+  "CONTROL_COMPLETENESS",
+  "COST_FINDINGS",
+  "AUTHOR_SPECIFICATIONS"
+ ],
+ "regimes": [
+  "S",
+  "RR",
+  "PP"
+ ],
+ "representations": [
+  "R-PUB",
+  "R-INT",
+  "R-RED",
+  "R-KER",
+  "R-W",
+  "R-CIRC",
+  "R-STG",
+  "R-ANS",
+  "R-RANK"
+ ],
+ "run_statuses": [
+  "OK",
+  "TIMEOUT",
+  "OOM",
+  "DISAGREE",
+  "ERROR",
+  "REFUSED",
+  "STOPPED"
+ ],
+ "seed": 20261229,
+ "status": "REGISTERED_AWAITING_APPROVAL",
+ "tasks": [
+  "T-1",
+  "T-2",
+  "T-3",
+  "T-4",
+  "T-5",
+  "T-6"
+ ],
+ "tiers": [
+  "MODEL-UNIT",
+  "MODEL-LOG",
+  "MODEL-WORD",
+  "MEASURED"
+ ],
+ "title": "Boundary optimization and minimal representation",
+ "transfer_domains": [
+  "D-HEAT",
+  "D-VISC",
+  "D-ADV",
+  "D-WAVE",
+  "D-LAP",
+  "D-POIS"
+ ],
+ "unresolved_assumptions": [
+  "U-1",
+  "U-2",
+  "U-3",
+  "U-4",
+  "U-5",
+  "U-6",
+  "U-7"
+ ],
+ "verdicts": [
+  "CONFIRMED",
+  "REFUTED",
+  "PROVED",
+  "PROOF_OPEN",
+  "NOT_MEASURED",
+  "BLOCKED"
+ ]
+}
