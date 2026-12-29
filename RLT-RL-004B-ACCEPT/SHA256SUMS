@@ -1,6 +1,8 @@
 5ea68d09ce4eac0c9cf48b9512c0816cba8ca1ff48e1645d581ab126f89152a6  ./HARDENING-001.md
 5798b55f4efb72cd82398f25f2f38be24ee090b671b8c624fd9672acc0b1927e  ./RESULTS-H001.md
 2fe799c8fcb6bad62aa5ac7e58453334683124e7e3fe035bc9805435fe9b4e60  ./evidence/compare-dryrun-quick.json
+7bef5c9966789e4ab0610f71b6f663ca4baccf0ee670676016cd971c105f9282  ./evidence/fresh-clone-verify/stages.txt
+0978e55990aa71028bde9337a10f289e3e8ce498ff5438bfadf05c4313d48e3e  ./evidence/fresh-clone-verify/tests.txt
 4475855c4b7e6a0b98794cbfbc5d120512123ddd13ede91b8c3968bcd466c6b7  ./evidence/gaps-reproduced.json
 9e230a7c35b619216ccc7b8235e4c728761d92364b94b3e956790920fb7c2b6b  ./evidence/receipt-dev-full/hypotheses_h.json
 b4a330679c01974c66d5fa9c7fa34a7755fd8407a8c88b8133ab5681fe02e12e  ./evidence/receipt-dev-full/receipt_h.json
