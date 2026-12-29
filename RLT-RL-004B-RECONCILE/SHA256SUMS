@@ -1,1 +1,6 @@
 c9316d441e117a738e70347beb363e086e473ec1e78db97c1f7e0ed6052ef439  ./ADDENDUM-001.md
+e4a4de449947b4b4752af4a02fd91246e179cc3439253805a8e13ede45272699  ./tools/reconcile-r001.sh
+11254204fd0acb2ff5a167062b5df398ceacd0c994ba2ddee644de9ad05fdb8f  ./tools/reconcile_r001.py
+afde965f5b425d5fdf0d49d2dae78e16e9f60b6546dd09eb2ab120af1bbf16bc  ./tools/simulate_archive.py
+20c624b06efdb785ba4b1ae9f5f5a92c4c0d8addf85f33bb49d1b28ff8281358  ./tools/tests_r001.py
+3dd4bc4cb98aba3f88bb2fb83a5c6b4a02844949f152ca49a1dd6183f431940c  ./tools/verify-r001.sh
