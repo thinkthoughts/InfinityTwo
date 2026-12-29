@@ -1,0 +1,14 @@
+PASS candidate tree at reconciliation = candidate
+PASS candidate tree at HEAD = candidate
+PASS hardening tree at reconciliation = c9706bb
+PASS hardening tree at HEAD = c9706bb
+PASS reconciliation tree at HEAD = b70b75c
+PASS RLT-RL-004B manifest hash
+PASS RLT-RL-004B manifest entries
+PASS RLT-RL-004B-ACCEPT manifest hash
+PASS RLT-RL-004B-ACCEPT manifest entries
+PASS RLT-RL-004B-RECONCILE manifest hash
+PASS RLT-RL-004B-RECONCILE manifest entries
+PASS paths outside the four 004B folders changed since base
+PASS worktree clean outside the addendum
+RESULT INTACT
