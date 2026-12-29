@@ -1,0 +1,204 @@
+{
+ "all_as_predicted": false,
+ "archive": "SIMULATED",
+ "otherwise": [
+  "RC-15"
+ ],
+ "simulated_archive_sha256": "7b11337311b4c8fc94bbbe2e89e7984a9803525f52ea3c6e3d19c20dc8346c17",
+ "tests": {
+  "RC-1": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-5@0430d71"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-5 fails"
+  },
+  "RC-10": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1",
+     "Q-2"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-1 and Q-2 fail"
+  },
+  "RC-11": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-1 fails"
+  },
+  "RC-12": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1",
+     "Q-2"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-2 fails"
+  },
+  "RC-13": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1",
+     "Q-2"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-2 fails"
+  },
+  "RC-14": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-3 fails"
+  },
+  "RC-15": {
+   "as_predicted": false,
+   "observed": {
+    "failing": [
+     "Q-3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-1 or Q-2 fails"
+  },
+  "RC-16": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-0",
+     "Q-1",
+     "Q-2",
+     "Q-3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-0 fails (unsafe member)"
+  },
+  "RC-2": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-5@a85b4f3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-5 fails"
+  },
+  "RC-3": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-4@2256188"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-4 fails"
+  },
+  "RC-4": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1",
+     "Q-2",
+     "Q-3",
+     "Q-6@2000842"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-6 fails (pinned manifest hash)"
+  },
+  "RC-5": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-1",
+     "Q-2",
+     "Q-3",
+     "Q-6@d9e7e5a"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-6 fails"
+  },
+  "RC-6": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-5@40c1f57"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-5 fails"
+  },
+  "RC-7": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-5@6a1649e"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-5 fails"
+  },
+  "RC-8": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-0",
+     "Q-1",
+     "Q-2",
+     "Q-3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-0 fails"
+  },
+  "RC-9": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [
+     "Q-0",
+     "Q-1",
+     "Q-2",
+     "Q-3"
+    ],
+    "verdict": "NOT_RECONCILED"
+   },
+   "predicted": "Q-0 fails"
+  },
+  "RC-P1": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [],
+    "verdict": "RECONCILED"
+   },
+   "predicted": "RECONCILED; preserved verdict NOT_REPRODUCED and the failed P-1 record reported"
+  },
+  "RC-P2": {
+   "as_predicted": true,
+   "observed": {
+    "failing": [],
+    "verdict": "RECONCILED"
+   },
+   "predicted": "two runs give identical records"
+  }
+ }
+}

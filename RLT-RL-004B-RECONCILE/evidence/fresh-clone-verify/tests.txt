@@ -1,0 +1,18 @@
+RC-1   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-5@0430d71"]}
+RC-2   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-5@a85b4f3"]}
+RC-3   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-4@2256188"]}
+RC-4   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1", "Q-2", "Q-3", "Q-6@2000842"]}
+RC-5   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1", "Q-2", "Q-3", "Q-6@d9e7e5a"]}
+RC-6   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-5@40c1f57"]}
+RC-7   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-5@6a1649e"]}
+RC-8   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-0", "Q-1", "Q-2", "Q-3"]}
+RC-9   AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-0", "Q-1", "Q-2", "Q-3"]}
+RC-10  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1", "Q-2"]}
+RC-11  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1"]}
+RC-12  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1", "Q-2"]}
+RC-13  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-1", "Q-2"]}
+RC-14  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-3"]}
+RC-15  OTHERWISE  {"verdict": "NOT_RECONCILED", "failing": ["Q-3"]}
+RC-16  AS PREDICTED  {"verdict": "NOT_RECONCILED", "failing": ["Q-0", "Q-1", "Q-2", "Q-3"]}
+RC-P1  AS PREDICTED  {"verdict": "RECONCILED", "failing": []}
+RC-P2  AS PREDICTED  {"verdict": "RECONCILED", "failing": []}

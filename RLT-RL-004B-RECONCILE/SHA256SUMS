@@ -1,4 +1,8 @@
 c9316d441e117a738e70347beb363e086e473ec1e78db97c1f7e0ed6052ef439  ./ADDENDUM-001.md
+b63b55334a207ff01df1601d7a6e5550df975c7e2cea175fb4cb7314daaff115  ./RESULTS-R001.md
+84cfafe876a5c472e6747b8182fa6ae0069c4f46765a6475ab6a1b46e64ef32f  ./evidence/fresh-clone-verify/stages.txt
+09a67bc720616932b02f8b57032ee313799be33714d289d75c68a8568c512d97  ./evidence/fresh-clone-verify/tests.json
+3f0ecd10b621ee82e122b6daa4f299eb10da2479168fe7100752f40c81b5eade  ./evidence/fresh-clone-verify/tests.txt
 e4a4de449947b4b4752af4a02fd91246e179cc3439253805a8e13ede45272699  ./tools/reconcile-r001.sh
 11254204fd0acb2ff5a167062b5df398ceacd0c994ba2ddee644de9ad05fdb8f  ./tools/reconcile_r001.py
 afde965f5b425d5fdf0d49d2dae78e16e9f60b6546dd09eb2ab120af1bbf16bc  ./tools/simulate_archive.py
