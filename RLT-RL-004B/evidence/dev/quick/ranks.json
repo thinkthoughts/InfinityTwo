@@ -1,0 +1,300 @@
+{
+"H-19p": {
+"12": {
+"C-M2_line": true,
+"C-M2_rank": 11,
+"C-N1_empty": true,
+"C-N1_rank_aug": 12,
+"C-U2_rank": 12,
+"C-U2_unique": true
+},
+"16": {
+"C-M2_line": true,
+"C-M2_rank": 15,
+"C-N1_empty": true,
+"C-N1_rank_aug": 16,
+"C-U2_rank": 16,
+"C-U2_unique": true
+},
+"3": {
+"C-M2_line": true,
+"C-M2_rank": 2,
+"C-N1_empty": true,
+"C-N1_rank_aug": 3,
+"C-U2_rank": 3,
+"C-U2_unique": true
+},
+"32": {
+"C-M2_line": true,
+"C-M2_rank": 31,
+"C-N1_empty": true,
+"C-N1_rank_aug": 32,
+"C-U2_rank": 32,
+"C-U2_unique": true
+},
+"4": {
+"C-M2_line": true,
+"C-M2_rank": 3,
+"C-N1_empty": true,
+"C-N1_rank_aug": 4,
+"C-U2_rank": 4,
+"C-U2_unique": true
+},
+"5": {
+"C-M2_line": true,
+"C-M2_rank": 4,
+"C-N1_empty": true,
+"C-N1_rank_aug": 5,
+"C-U2_rank": 5,
+"C-U2_unique": true
+},
+"6": {
+"C-M2_line": true,
+"C-M2_rank": 5,
+"C-N1_empty": true,
+"C-N1_rank_aug": 6,
+"C-U2_rank": 6,
+"C-U2_unique": true
+},
+"7": {
+"C-M2_line": true,
+"C-M2_rank": 6,
+"C-N1_empty": true,
+"C-N1_rank_aug": 7,
+"C-U2_rank": 7,
+"C-U2_unique": true
+},
+"8": {
+"C-M2_line": true,
+"C-M2_rank": 7,
+"C-N1_empty": true,
+"C-N1_rank_aug": 8,
+"C-U2_rank": 8,
+"C-U2_unique": true
+},
+"C-M1": {
+"line": true,
+"rank": 1
+},
+"C-U1": {
+"rank": 2,
+"unique": true
+}
+},
+"H-5": {
+"10": {
+"holds": true,
+"predicted_rank_T": 10,
+"rank_T": 10,
+"rank_T2": 10
+},
+"11": {
+"holds": true,
+"predicted_rank_T": 11,
+"rank_T": 11,
+"rank_T2": 11
+},
+"12": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 10,
+"q_in_kernel": true,
+"rank_T": 10,
+"rank_T2": 10
+},
+"13": {
+"holds": true,
+"predicted_rank_T": 13,
+"rank_T": 13,
+"rank_T2": 13
+},
+"14": {
+"holds": true,
+"predicted_rank_T": 14,
+"rank_T": 14,
+"rank_T2": 14
+},
+"15": {
+"holds": true,
+"predicted_rank_T": 15,
+"rank_T": 15,
+"rank_T2": 15
+},
+"16": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 14,
+"q_in_kernel": true,
+"rank_T": 14,
+"rank_T2": 14
+},
+"17": {
+"holds": true,
+"predicted_rank_T": 17,
+"rank_T": 17,
+"rank_T2": 17
+},
+"18": {
+"holds": true,
+"predicted_rank_T": 18,
+"rank_T": 18,
+"rank_T2": 18
+},
+"19": {
+"holds": true,
+"predicted_rank_T": 19,
+"rank_T": 19,
+"rank_T2": 19
+},
+"20": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 18,
+"q_in_kernel": true,
+"rank_T": 18,
+"rank_T2": 18
+},
+"21": {
+"holds": true,
+"predicted_rank_T": 21,
+"rank_T": 21,
+"rank_T2": 21
+},
+"22": {
+"holds": true,
+"predicted_rank_T": 22,
+"rank_T": 22,
+"rank_T2": 22
+},
+"23": {
+"holds": true,
+"predicted_rank_T": 23,
+"rank_T": 23,
+"rank_T2": 23
+},
+"24": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 22,
+"q_in_kernel": true,
+"rank_T": 22,
+"rank_T2": 22
+},
+"25": {
+"holds": true,
+"predicted_rank_T": 25,
+"rank_T": 25,
+"rank_T2": 25
+},
+"26": {
+"holds": true,
+"predicted_rank_T": 26,
+"rank_T": 26,
+"rank_T2": 26
+},
+"27": {
+"holds": true,
+"predicted_rank_T": 27,
+"rank_T": 27,
+"rank_T2": 27
+},
+"28": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 26,
+"q_in_kernel": true,
+"rank_T": 26,
+"rank_T2": 26
+},
+"29": {
+"holds": true,
+"predicted_rank_T": 29,
+"rank_T": 29,
+"rank_T2": 29
+},
+"3": {
+"holds": true,
+"predicted_rank_T": 3,
+"rank_T": 3,
+"rank_T2": 3
+},
+"30": {
+"holds": true,
+"predicted_rank_T": 30,
+"rank_T": 30,
+"rank_T2": 30
+},
+"31": {
+"holds": true,
+"predicted_rank_T": 31,
+"rank_T": 31,
+"rank_T2": 31
+},
+"32": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 30,
+"q_in_kernel": true,
+"rank_T": 30,
+"rank_T2": 30
+},
+"4": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 2,
+"q_in_kernel": true,
+"rank_T": 2,
+"rank_T2": 2
+},
+"5": {
+"holds": true,
+"predicted_rank_T": 5,
+"rank_T": 5,
+"rank_T2": 5
+},
+"6": {
+"holds": true,
+"predicted_rank_T": 6,
+"rank_T": 6,
+"rank_T2": 6
+},
+"7": {
+"holds": true,
+"predicted_rank_T": 7,
+"rank_T": 7,
+"rank_T2": 7
+},
+"8": {
+"holds": true,
+"p_in_kernel": true,
+"predicted_rank_T": 6,
+"q_in_kernel": true,
+"rank_T": 6,
+"rank_T2": 6
+},
+"9": {
+"holds": true,
+"predicted_rank_T": 9,
+"rank_T": 9,
+"rank_T2": 9
+}
+},
+"N-9": {
+"M": 5,
+"caught": true,
+"kernel_dimension": 0,
+"stored_coordinates": 5
+},
+"P-11": {
+"O-6": {
+"I-T/2": 4,
+"T-I": 3
+},
+"hand": {
+"I-T/2": 4,
+"T-I": 3
+},
+"pass": true
+},
+"seconds": 0.0
+}

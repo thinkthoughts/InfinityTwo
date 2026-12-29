@@ -1,0 +1,439 @@
+{
+"all_as_predicted": false,
+"controls": {
+"N-1": {
+"as_predicted": true,
+"observed": {
+"enumerated_mismatches": 162,
+"first": [
+81,
+82,
+83
+],
+"sample": [
+2,
+68,
+69,
+170,
+184,
+204,
+220,
+242
+],
+"sample_mismatches": 5
+},
+"predicted": "dropping V0 (4 does not divide M) is caught by O-8, with a witness pair"
+},
+"N-10": {
+"as_predicted": true,
+"observed": [
+1,
+1
+],
+"predicted": "a dropped or duplicated record is caught by the roster verifier"
+},
+"N-11": {
+"as_predicted": true,
+"observed": {
+"caught": true,
+"failing": [
+"./RESULTS.md"
+]
+},
+"predicted": "an altered earlier sealed file is caught by P-1"
+},
+"N-12": {
+"as_predicted": true,
+"observed": {
+"R-INT": "refused: counts and sites disagree",
+"published_read_heat": {
+"accepted": true,
+"equals_first_M": true,
+"values": 6
+}
+},
+"predicted": "len(V) = M + 1 accepted by the published read_heat (truncation) and refused by R-INT"
+},
+"N-13": {
+"as_predicted": true,
+"observed": {
+"atomicity_passes": false,
+"caught": true,
+"invariance_passes": false
+},
+"predicted": "sigma holding the tuple (M, k, Q, V) is caught by atomicity and invariance"
+},
+"N-14": {
+"as_predicted": true,
+"observed": {
+"atomicity_passes": true,
+"caught": true,
+"caught_by": "invariance",
+"invariance_passes": false
+},
+"predicted": "sigma holding one integer encoding is caught by invariance and missed by atomicity"
+},
+"N-15": {
+"as_predicted": true,
+"observed": {
+"caught": true,
+"schema_ok": false
+},
+"predicted": "a task parameter hidden in a rule is caught by the schema check"
+},
+"N-16": {
+"as_predicted": true,
+"observed": false,
+"predicted": "one case forced to TIMEOUT gives INCOMPLETE (G-2)"
+},
+"N-17": {
+"as_predicted": true,
+"observed": false,
+"predicted": "an enumeration truncated by one case fails G-1 (count)"
+},
+"N-18": {
+"as_predicted": true,
+"observed": false,
+"predicted": "O-3 coverage removed from one instance gives INCOMPLETE (G-4)"
+},
+"N-19": {
+"as_predicted": true,
+"note": "the same function decides every H-13 and H-13' cell",
+"observed": [
+"INCOMPLETE",
+"CERTIFIABLE"
+],
+"predicted": "one family member incomplete in a cell claimed minimal gives INCOMPLETE (G-5)"
+},
+"N-2": {
+"as_predicted": false,
+"note": "registered prediction kept as written; a sampled catch is a finding",
+"observed": {
+"enumerated_mismatches": 162,
+"first": [
+81,
+82,
+83
+],
+"sample": [
+2,
+68,
+69,
+170,
+184,
+204,
+220,
+242
+],
+"sample_mismatches": 5
+},
+"predicted": "the quotient by (1,-1,0,...) is caught by O-8 and missed by the sampled check"
+},
+"N-20": {
+"as_predicted": false,
+"observed": {
+"enumerated_mismatches": 1,
+"first": [
+242
+],
+"sample": [
+2,
+68,
+69,
+170,
+184,
+204,
+220,
+242
+],
+"sample_mismatches": 1
+},
+"predicted": "a scheme wrong on exactly one instance is caught by O-8 (one mismatch) and missed by the sampled check"
+},
+"N-3": {
+"as_predicted": true,
+"observed": "B4:M64:N1|R-ANS|model",
+"predicted": "R-ANS reported with zero construction charge is rejected by L-12"
+},
+"N-4": {
+"as_predicted": true,
+"observed": {
+"cycle_nodes": [
+0,
+1
+],
+"rejected": true
+},
+"predicted": "a cyclic derivation graph is rejected"
+},
+"N-5": {
+"as_predicted": true,
+"observed": "doctored size record",
+"predicted": "a derivable component counted free in storage and reconstruction is rejected"
+},
+"N-6": {
+"as_predicted": true,
+"observed": [
+40,
+10
+],
+"predicted": "a size computed under E-SD and labeled E-FIX is caught by recounting under each convention"
+},
+"N-7": {
+"as_predicted": true,
+"observed": false,
+"predicted": "a sampled class count (half the cases) reported as exact fails G-1"
+},
+"N-8": {
+"as_predicted": true,
+"observed": "B4:M64:N1|CD-MC|model",
+"predicted": "preprocessing charged to no instance is rejected by the PP accounting check"
+},
+"N-9": {
+"as_predicted": true,
+"observed": {
+"M": 5,
+"caught": true,
+"kernel_dimension": 0,
+"stored_coordinates": 5
+},
+"predicted": "R-KER with 4 not dividing M: kernel {0}, the scheme stores M coordinates"
+},
+"P-1": {
+"as_predicted": true,
+"detail": {
+"manifests": {
+"RLT-RL-001A/SHA256SUMS": {
+"entries": 105,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-001BD-ACCEPTANCE/SHA256SUMS": {
+"entries": 55,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-001E/SHA256SUMS": {
+"entries": 41,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-002/SHA256SUMS": {
+"entries": 187,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-003A/SHA256SUMS": {
+"entries": 39,
+"failing": [],
+"known_documented": [
+"./tools/__pycache__/pvnp_prim.cpython-313.pyc"
+]
+},
+"RLT-RL-004A-ACCEPT/SHA256SUMS": {
+"entries": 20,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-004A-ACCEPTANCE-ADDENDUM/SHA256SUMS": {
+"entries": 1,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-004A/SHA256SUMS": {
+"entries": 55,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-ACCEPT-002/SHA256SUMS": {
+"entries": 11,
+"failing": [],
+"known_documented": []
+},
+"RLT-RL-ACCEPT-003A/SHA256SUMS": {
+"entries": 67,
+"failing": [],
+"known_documented": []
+}
+},
+"outside_004B_unchanged_since_base": true,
+"pass": true,
+"source_pin": {
+"against": "b79c4275c2fe1aa81ced189aba3a7786e02d363b",
+"entries": 25,
+"failing": []
+},
+"worktree_outside_004B": ""
+},
+"observed": "see manifests",
+"predicted": "every earlier manifest verifies; nothing outside RLT-RL-004B changed"
+},
+"P-10": {
+"as_predicted": true,
+"observed": {
+"X-A:M3:k0": true,
+"X-A:M3:k1": true,
+"X-A:M3:k2": true,
+"X-A:M3:k3": true,
+"X-A:M4:k0": true,
+"X-A:M4:k1": true,
+"X-A:M4:k2": true,
+"X-A:M4:k3": true,
+"X-A:M4:k4": true,
+"X-A:M5:k0": true,
+"X-A:M5:k1": true,
+"X-A:M5:k2": true,
+"X-A:M5:k3": true,
+"X-A:M5:k5": true,
+"X-A:M6:k0": true,
+"X-A:M6:k1": true,
+"X-A:M6:k2": true,
+"X-A:M6:k3": true,
+"X-A:M6:k6": true,
+"X-A:M7:k0": true,
+"X-A:M7:k1": true,
+"X-A:M7:k2": true,
+"X-A:M7:k3": true,
+"X-A:M7:k7": true,
+"X-A:M8:k0": true,
+"X-A:M8:k1": true,
+"X-A:M8:k2": true,
+"X-A:M8:k3": true,
+"X-A:M8:k8": true,
+"X-B:M12:k0": true,
+"X-B:M12:k1": true,
+"X-B:M12:k3": true,
+"X-C:M4:k1": true,
+"X-C:M4:k2": true,
+"X-C:M8:k1": true,
+"X-C:M8:k2": true,
+"X-D:M6:kall": true,
+"X-F:M3:k1": true,
+"X-F:M3:k2": true,
+"X-F:M4:k1": true,
+"X-F:M4:k2": true,
+"X-P4:M4:k1": true
+},
+"predicted": "Huffman Kraft sum 1 and H <= mean < H + 1 on every exhaustive cell"
+},
+"P-11": {
+"as_predicted": true,
+"observed": {
+"O-6": {
+"I-T/2": 4,
+"T-I": 3
+},
+"hand": {
+"I-T/2": 4,
+"T-I": 3
+},
+"pass": true
+},
+"predicted": "hand ranks for M = 4 equal O-6"
+},
+"P-2": {
+"as_predicted": true,
+"observed": [],
+"predicted": "the 972 frozen 004A MODEL records reproduce exactly"
+},
+"P-3": {
+"as_predicted": true,
+"observed": [],
+"predicted": "R-PUB (RL in the 004B harness) equals 004A RL on the 108 cells"
+},
+"P-4": {
+"as_predicted": true,
+"observed": [
+9,
+9
+],
+"predicted": "hand count N = 9 for M = 4, V in {0,1}^4, k = 1 (registered in Amendment 002 before the counters ran)"
+},
+"P-5": {
+"as_predicted": true,
+"observed": {
+"X-A:M3:k0": true,
+"X-A:M3:k1": true,
+"X-A:M3:k2": true,
+"X-A:M3:k3": true,
+"X-A:M4:k0": true,
+"X-A:M4:k1": true,
+"X-A:M4:k2": true,
+"X-A:M4:k3": true,
+"X-A:M4:k4": true,
+"X-A:M5:k0": true,
+"X-A:M5:k1": true,
+"X-A:M5:k2": true,
+"X-A:M5:k3": true,
+"X-A:M5:k5": true,
+"X-A:M6:k0": true,
+"X-A:M6:k1": true,
+"X-A:M6:k2": true,
+"X-A:M6:k3": true,
+"X-A:M6:k6": true,
+"X-A:M7:k0": true,
+"X-A:M7:k1": true,
+"X-A:M7:k2": true,
+"X-A:M7:k3": true,
+"X-A:M7:k7": true,
+"X-A:M8:k0": true,
+"X-A:M8:k1": true,
+"X-A:M8:k2": true,
+"X-A:M8:k3": true,
+"X-A:M8:k8": true,
+"X-B:M12:k0": true,
+"X-B:M12:k1": true,
+"X-B:M12:k3": true,
+"X-C:M4:k1": true,
+"X-C:M4:k2": true,
+"X-C:M8:k1": true,
+"X-C:M8:k2": true,
+"X-D:M6:kall": true,
+"X-F:M3:k1": true,
+"X-F:M3:k2": true,
+"X-F:M4:k1": true,
+"X-F:M4:k2": true,
+"X-P4:M4:k1": true
+},
+"predicted": "every E-SD and E-RANK Kraft sum <= 1 on every exhaustive cell"
+},
+"P-6": {
+"as_predicted": true,
+"observed": 384,
+"predicted": "the acyclicity checker accepts every H-20 graph"
+},
+"P-7": {
+"as_predicted": true,
+"observed": [
+"M",
+"P",
+"Q",
+"V",
+"k"
+],
+"predicted": "Boundary.used records exactly M, P, Q, V, k on a crafted boundary carrying an extra key"
+},
+"P-8": {
+"as_predicted": true,
+"observed": {
+"D-ADV/S1": 0,
+"D-ADV/S2": 0,
+"D-HEAT/S1": 0,
+"D-LAP/S1": 0,
+"D-POIS/S1": 0,
+"D-VISC/S1": 0,
+"D-WAVE/S1": 0
+},
+"predicted": "upstream and base cores agree on every frozen transfer case"
+},
+"P-9": {
+"as_predicted": true,
+"observed": [],
+"predicted": "every smaller grid cell equals the prefix of the largest cell of its series (MODEL tiers)"
+}
+},
+"otherwise_than_predicted": [
+"N-2",
+"N-20"
+]
+}

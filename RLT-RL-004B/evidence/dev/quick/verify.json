@@ -1,0 +1,23 @@
+{
+"L-12_violations": [],
+"PP_accounting_violations": [],
+"agreement": {
+"agree": 1978,
+"disagree": [],
+"without_oracle": 0
+},
+"jobs": 2175,
+"pass": true,
+"records": 2175,
+"roster_defects": [],
+"status_counts": {
+"ERROR": 0,
+"NONCANONICAL": 0,
+"NOT_APPLICABLE": 122,
+"OK": 2053,
+"OOM": 0,
+"REFUSED": 0,
+"STOPPED": 0,
+"TIMEOUT": 0
+}
+}

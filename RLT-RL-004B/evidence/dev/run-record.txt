@@ -1,0 +1,5 @@
+start 2026-12-28T17:54:52-07:00
+CHECKOUT=CLEAN
+end 2026-12-28T18:09:04-07:00
+candidate fb9519ef07e3487da39bd0c8801340458898e5ba, fresh clone; pipeline4b.sh full, then quick-mode analysis
+431f1b1a4b46d22713809dcafa281c90a7b2ed4b647de1d09bf771d4a49df9bb  runs.jsonl
