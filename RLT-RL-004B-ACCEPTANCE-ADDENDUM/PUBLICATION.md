@@ -23,7 +23,7 @@ evaluation trade off in both directions.
 | Transfer cases | 34,404 across six boundary domains, each equal to its own independent exact oracle |
 | Kernel-checked theorems | 9, core Lean 4.37.0-rc1 (`propext`, `Classical.choice`, `Quot.sound` where axioms appear) |
 | Hypotheses | 49 registered entries; 8 hypotheses refuted and kept with their registered wording, 4 of them refuted as predicted (H-23, H-24, H-30a, H-30b) |
-| Acceptance | strict comparison NOT_REPRODUCED (one control, P-1, reporting the acceptance layer itself) · reconciliation RECONCILED |
+| Acceptance | strict comparison NOT_REPRODUCED (one control, P-1, reporting the acceptance layer itself) · reconciliation RECONCILED · VPS archive SHA-256 `f17ac86f…fabe97` |
 
 Evidence classes: PROOF (written proof), PROOF-KERNEL (Lean-checked), CERTIFIED-FINITE (exhaustive over a stated
 domain, with independent oracles), INSTRUMENTED (counted operations under a registered cost model), MEASURED (timing).

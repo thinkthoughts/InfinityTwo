@@ -1,6 +1,6 @@
 # RLT-RL-004B — Independent acceptance
 
-**Decision:** accepted within the registered finite boundary-optimization scope, by Dan Hawkley on December 29, 2026,
+**Decision:** scoped acceptance, confirmed by Dan Hawkley on December 29, 2026: accepted within the registered finite boundary-optimization scope,
 following the independent VPS replay at the hardened acceptance commit and the independent VPS reconciliation at
 `b70b75c`. This is an experimental acceptance of the registered study. David Swanagon's own formulations remain author
 items, recorded in §5 and in `PUBLICATION.md` §7.
@@ -12,7 +12,9 @@ items, recorded in §5 and in `PUBLICATION.md` §7.
 | Frozen candidate | [`5909125c80a85c9c082522ce3399cabeed8158fb`](https://github.com/thinkthoughts/InfinityTwo/tree/5909125c80a85c9c082522ce3399cabeed8158fb/RLT-RL-004B); manifest SHA-256 `04e248ff5441b65d347b84a0a2d47ecb563bcfec37619031c90e70f364f7bdcb` |
 | Acceptance hardening 001 | [`c9706bb05ccf7c7a79deaa88c5f00225bd0ee5b9`](https://github.com/thinkthoughts/InfinityTwo/tree/c9706bb05ccf7c7a79deaa88c5f00225bd0ee5b9/RLT-RL-004B-ACCEPT); manifest SHA-256 `191872fd2bb41613d5460128e29ea4a25adb6d2c4cbbe24fcc11a7223c052d96` |
 | Reconciliation 001 | [`b70b75c674c8071251e70d15bd6c55ff4d44c571`](https://github.com/thinkthoughts/InfinityTwo/tree/b70b75c674c8071251e70d15bd6c55ff4d44c571/RLT-RL-004B-RECONCILE); manifest SHA-256 `24c10e9403d94a4f9b7849c3396339f925b76399280e2fe93d3a308159cb8153` |
-| VPS acceptance archive and reconciliation record | held by the independent acceptor; their SHA-256 digests are recorded in this folder when the acceptor supplies them, by a separate commit |
+| VPS acceptance archive `acceptance-h001.tar.gz` | SHA-256 `f17ac86feefdaab71e99a73ef1744ee207b91ed82a4c1525dcb6756d44fabe97` (independently obtained by the acceptor) |
+| VPS reconciliation record `reconciliation.json` | SHA-256 `0d12d01cd7cedb687a8dd4ece928450b76dfd6f5df50d59a8f96efaf5341cb49` |
+| VPS reconciliation record `reconciliation.tsv` | SHA-256 `93657c3de83679d39c670e9fb95448b934a4900d0b7620a304c793568a047470` |
 
 ## 1. Two verdicts, side by side
 
@@ -20,7 +22,7 @@ items, recorded in §5 and in `PUBLICATION.md` §7.
 |---|---|---|
 | Hardened comparison (`compare_h.py`, rules R-1 and R-2), preserved | **NOT_REPRODUCED** | all 3,654 axis records EXACT; every experiment file and hardened hypothesis the same; the controls differ in one key, P-1 |
 | Failed P-1 record, preserved | P-1 FAIL in the replay, PASS in the developer evidence | its single failing condition is the change outside `RLT-RL-004B/` since the base, which is the hardening folder `RLT-RL-004B-ACCEPT/` |
-| Reconciliation 001 (Q-0 to Q-7), independent VPS run at `b70b75c` | **RECONCILED** | the archive verified; the unchanged comparator reproduced the preserved verdict; the discrepancy localized to P-1; P-1's cause is exactly the hardening folder; the candidate, the hardening folder and all earlier evidence unchanged |
+| Reconciliation 001 (Q-0 to Q-7), independent VPS run at `b70b75c` on the archive above | **RECONCILED** | the archive verified; the unchanged comparator reproduced the preserved verdict; the discrepancy localized to P-1; P-1's cause is exactly the hardening folder; the candidate, the hardening folder and all earlier evidence unchanged |
 
 NOT_REPRODUCED stays the strict reproduction verdict of record. RECONCILED is a separate verdict: every experiment
 record reproduced exactly, and the single discrepancy is P-1 correctly reporting the registered hardening layer. The
@@ -76,4 +78,4 @@ distinction (C-1), admitted derivation rules (C-2), the sense of minimal (C-3), 
 [RESULTS-R001.md](https://github.com/thinkthoughts/InfinityTwo/blob/b70b75c674c8071251e70d15bd6c55ff4d44c571/RLT-RL-004B-RECONCILE/RESULTS-R001.md)
 remain as sealed.
 
-Publication and author outreach follow separate approval.
+The three digests above were supplied by the acceptor from the VPS run's own output; the archive and records stay with the acceptor, and anyone holding them can check them with `sha256sum`. This completion (December 29, 2026) adds the confirmation to the decision line, the three digests to the pin table, a reference to the archive in the reconciliation row of §1, and this paragraph; both verdicts of §1 stand as first recorded. Author outreach follows separate approval.
