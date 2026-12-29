@@ -1,0 +1,281 @@
+{
+"mode": "full",
+"rosters_complete": true,
+"sections": [
+{
+"expected": 3654,
+"present": 3654,
+"problem_count": 0,
+"problems": [],
+"section": "RUNS_ROSTER",
+"status": "COMPLETE"
+},
+{
+"agree": 3345,
+"disagree": 0,
+"problems": [],
+"section": "ANSWER_CORRECTNESS",
+"status": "COMPLETE",
+"without_oracle": 0
+},
+{
+"experiments": [
+"E-0",
+"E-1",
+"E-10",
+"E-2",
+"E-3",
+"E-4",
+"E-5",
+"E-6",
+"E-7",
+"E-8",
+"E-9"
+],
+"problems": [],
+"section": "EXPERIMENTS_ROSTER",
+"status": "COMPLETE"
+},
+{
+"expected": 49,
+"present": 49,
+"problems": [],
+"section": "HYPOTHESES_ROSTER",
+"status": "COMPLETE"
+},
+{
+"expected": 31,
+"present": 31,
+"problems": [],
+"section": "CONTROLS_ROSTER",
+"status": "COMPLETE"
+},
+{
+"file_summary": {
+"all_as_predicted": false,
+"otherwise_than_predicted": [
+"N-2",
+"N-20"
+]
+},
+"file_summary_consistent": true,
+"findings_recomputed": [
+"N-2",
+"N-20"
+],
+"section": "CONTROL_COMPLETENESS",
+"status": "FINDINGS"
+},
+{
+"section": "REPRODUCTION",
+"status": "NOT_RUN"
+},
+{
+"section": "VERDICTS",
+"status": "LISTED",
+"verdicts": {
+"H-1": [
+"CONFIRMED",
+"PROOF; CERTIFIED-FINITE for the `used` records"
+],
+"H-10": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-10′": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-11": [
+"CONFIRMED",
+"PROOF for the bound; CERTIFIED-FINITE for exact gaps"
+],
+"H-11′": [
+"CONFIRMED",
+"PROOF for the bound; CERTIFIED-FINITE for exact gaps"
+],
+"H-12": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-13": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-13′": [
+"THREE_WITH_TIES",
+"INSTRUMENTED"
+],
+"H-14": [
+"REFUTED",
+"INSTRUMENTED"
+],
+"H-15": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-15′": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-16": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-16′": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-17": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-18": [
+"PROVED",
+"PROOF-KERNEL"
+],
+"H-18′": [
+"PROVED",
+"PROOF-KERNEL"
+],
+"H-19": [
+"REFUTED",
+"PROOF"
+],
+"H-19′": [
+"PROVED",
+"PROOF, with CERTIFIED-FINITE exact ranks for M <= 128 (O-6)"
+],
+"H-2": [
+"CONFIRMED",
+"PROOF"
+],
+"H-20": [
+"REFUTED",
+"CERTIFIED-FINITE"
+],
+"H-20 (B-16 rule)": [
+"REFUTED",
+"CERTIFIED-FINITE"
+],
+"H-20 (as-written criteria)": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-21": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-22": [
+"CONFIRMED",
+"PROOF and CERTIFIED-FINITE"
+],
+"H-22′": [
+"CONFIRMED",
+"PROOF, with CERTIFIED-FINITE invariance and ancestry checks"
+],
+"H-23": [
+"REFUTED",
+"INSTRUMENTED"
+],
+"H-24": [
+"REFUTED",
+"INSTRUMENTED"
+],
+"H-25": [
+"PROVED",
+"PROOF"
+],
+"H-25 (as written)": [
+"REFUTED",
+"PROOF (counterexample); CERTIFIED-FINITE (observed pairs)"
+],
+"H-25 (identity)": [
+"PROVED",
+"PROOF"
+],
+"H-25′": [
+"PROVED",
+"PROOF (accounting identity); positions located from records"
+],
+"H-25″": [
+"PROVED",
+"PROOF (accounting identity); positions located from records"
+],
+"H-26": [
+"CONFIRMED",
+"PROOF and CERTIFIED-FINITE"
+],
+"H-27": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-28": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-29": [
+"CONFIRMED",
+"cross-reference only"
+],
+"H-3": [
+"PROVED",
+"PROOF"
+],
+"H-30a": [
+"REFUTED",
+"INSTRUMENTED"
+],
+"H-30b": [
+"REFUTED",
+"INSTRUMENTED"
+],
+"H-30c": [
+"CONFIRMED",
+"INSTRUMENTED"
+],
+"H-4": [
+"PROVED",
+"PROOF"
+],
+"H-5": [
+"PROVED",
+"PROOF, with CERTIFIED-FINITE rank checks for M ≤ 128"
+],
+"H-6": [
+"PROVED",
+"PROOF"
+],
+"H-7": [
+"PROVED",
+"PROOF"
+],
+"H-7′": [
+"PROVED",
+"PROOF"
+],
+"H-8": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-8′": [
+"CONFIRMED",
+"CERTIFIED-FINITE"
+],
+"H-9": [
+"PROVED",
+"PROOF"
+],
+"H-9′": [
+"PROVED",
+"PROOF"
+]
+}
+},
+{
+"items": "C-1 to C-7; 004A B-1 to B-10; 003A S-1 to S-8",
+"section": "AUTHOR_SPECIFICATIONS",
+"status": "NOT_REGISTERED"
+}
+]
+}

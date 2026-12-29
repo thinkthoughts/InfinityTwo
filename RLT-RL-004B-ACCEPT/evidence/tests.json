@@ -1,0 +1,194 @@
+{
+ "all_as_predicted": true,
+ "otherwise": [],
+ "tests": {
+  "AH-1": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, the key MISSING"
+  },
+  "AH-10": {
+   "as_predicted": true,
+   "observed": [
+    "missing: N-12"
+   ],
+   "predicted": "controls roster FAIL, N-12 named"
+  },
+  "AH-11": {
+   "as_predicted": true,
+   "observed": [
+    "FINDINGS",
+    [
+     "N-12",
+     "N-2",
+     "N-20",
+     "P-5"
+    ],
+    false
+   ],
+   "predicted": "recomputed findings list both; FINDINGS"
+  },
+  "AH-12": {
+   "as_predicted": true,
+   "observed": [
+    "H-12: verdict 'PROBABLY' outside the registered vocabulary"
+   ],
+   "predicted": "hypotheses roster FAIL"
+  },
+  "AH-13": {
+   "as_predicted": true,
+   "observed": [
+    "E-2..E-4: exhaustive cell X-A:M3:k0 absent"
+   ],
+   "predicted": "experiments roster FAIL"
+  },
+  "AH-14": {
+   "as_predicted": true,
+   "observed": [
+    "E-9: slice D-WAVE/S1 absent or not OK"
+   ],
+   "predicted": "experiments roster FAIL"
+  },
+  "AH-15": {
+   "as_predicted": true,
+   "observed": [
+    "missing: H-20 (as-written criteria)",
+    "missing: H-20 (B-16 rule)",
+    "H-20: reported with fewer than its two criteria"
+   ],
+   "predicted": "hypotheses roster FAIL (H-20 collapsed)"
+  },
+  "AH-16": {
+   "as_predicted": true,
+   "observed": [
+    "missing: H-25 (as written)",
+    "H-25: reported with fewer than its two criteria"
+   ],
+   "predicted": "hypotheses roster FAIL (H-25 as-written entry removed)"
+  },
+  "AH-17": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    [
+     "X-A:M3:k0"
+    ]
+   ],
+   "predicted": "experiment comparison FAIL, DUPLICATE"
+  },
+  "AH-2": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, DUPLICATE"
+  },
+  "AH-3": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, DUPLICATE (developer side)"
+  },
+  "AH-4": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, EXTRA"
+  },
+  "AH-5": {
+   "as_predicted": true,
+   "observed": [
+    "REPRODUCED_WITH_MACHINE_DEPENDENT_OUTCOMES",
+    1
+   ],
+   "predicted": "REPRODUCED_WITH_MACHINE_DEPENDENT_OUTCOMES, never EXACT"
+  },
+  "AH-6": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, MISMATCH (ERROR against TIMEOUT)"
+  },
+  "AH-7": {
+   "as_predicted": true,
+   "observed": [
+    "NOT_REPRODUCED",
+    1
+   ],
+   "predicted": "NOT_REPRODUCED, MISMATCH (unjustified STOPPED)"
+  },
+  "AH-8": {
+   "as_predicted": true,
+   "observed": [
+    "REPRODUCED_WITH_MACHINE_DEPENDENT_OUTCOMES",
+    2,
+    0
+   ],
+   "predicted": "MACHINE_DEPENDENT for both keys"
+  },
+  "AH-9": {
+   "as_predicted": true,
+   "observed": [
+    "E-5: hypothesis H-12 absent",
+    "missing: H-12"
+   ],
+   "predicted": "hypotheses roster FAIL, H-12 named"
+  },
+  "AH-P1": {
+   "as_predicted": true,
+   "observed": [
+    "EXACT_REPRODUCTION",
+    {
+     "DUPLICATE": 0,
+     "EXACT": 2175,
+     "EXTRA": 0,
+     "MACHINE_DEPENDENT": 0,
+     "MISMATCH": 0,
+     "MISSING": 0
+    }
+   ],
+   "predicted": "EXACT_REPRODUCTION (quick)"
+  },
+  "AH-P2": {
+   "as_predicted": true,
+   "observed": [
+    "EXACT_REPRODUCTION",
+    {
+     "DUPLICATE": 0,
+     "EXACT": 3654,
+     "EXTRA": 0,
+     "MACHINE_DEPENDENT": 0,
+     "MISMATCH": 0,
+     "MISSING": 0
+    }
+   ],
+   "predicted": "EXACT_REPRODUCTION (full)"
+  },
+  "AH-P3": {
+   "as_predicted": true,
+   "observed": [
+    true,
+    [
+     "N-2",
+     "N-20"
+    ],
+    true,
+    [
+     "N-2",
+     "N-20"
+    ]
+   ],
+   "predicted": "every roster complete; N-2 and N-20 reported as FINDINGS"
+  }
+ }
+}

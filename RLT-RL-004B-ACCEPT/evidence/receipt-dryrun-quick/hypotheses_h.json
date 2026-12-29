@@ -1,0 +1,3791 @@
+{
+"H-1": {
+"classification": "P: DERIVABLE (rule 2i+1 from M) and CHECK-ONLY",
+"evidence": {
+"p_replaced_mismatches": 0,
+"published_P_rule": true,
+"used": [
+"['M', 'P', 'Q', 'V', 'k']"
+]
+},
+"evidence_class": "PROOF; CERTIFIED-FINITE for the `used` records",
+"id": "H-1",
+"reason": "P equals [2i+1] in the published heat boundary; the reading consumes P (Boundary.used) and its output is unchanged with P replaced by another list of length M on every case of every exhaustive heat domain and of D-HEAT",
+"verdict": "CONFIRMED"
+},
+"H-10": {
+"evidence": {
+"X-F_observation_outside_the_hypothesis": {
+"failing": 100,
+"failing_with_g_gt_1": 100,
+"instances": 864
+},
+"failing_first": [],
+"failing_with_g_gt_1": 0,
+"instances": 8877
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-10",
+"reason": "per instance: E-PUB instance bits of R-PUB minus R-RED equal the P component + 9 bits per site + the M and k fields, which R-RED carries in its header",
+"verdict": "CONFIRMED"
+},
+"H-10′": {
+"evidence": {
+"X-F_observation_outside_the_hypothesis": {
+"failing": 100,
+"failing_with_g_gt_1": 100,
+"instances": 864
+},
+"failing_first": [],
+"failing_with_g_gt_1": 0,
+"instances": 8877
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-10′",
+"reason": "per instance: E-PUB instance bits of R-PUB minus R-RED equal the P component + 9 bits per site + the M and k fields, which R-RED carries in its header",
+"verdict": "CONFIRMED"
+},
+"H-11": {
+"evidence": {
+"incomplete": [],
+"refuting": []
+},
+"evidence_class": "PROOF for the bound; CERTIFIED-FINITE for exact gaps",
+"gaps": {
+"X-A:M3:k0": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "680/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k1": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "761/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k2": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "761/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k3": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "788/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k0": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "2234/81",
+"box_power_of_two": false,
+"ceil_log2_N": 7
+},
+"X-A:M4:k1": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2638/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k2": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2638/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k3": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2719/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k4": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2719/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M5:k0": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "7303/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k1": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8032/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k2": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8032/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k3": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8275/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k5": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8275/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M6:k0": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "23623/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k1": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "25810/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k2": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "25810/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k3": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "26539/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k6": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "26539/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-C:M4:k1": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 2,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "4179/128",
+"box_power_of_two": true,
+"ceil_log2_N": 6
+},
+"X-C:M4:k2": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 2,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "4179/128",
+"box_power_of_two": true,
+"ceil_log2_N": 6
+},
+"X-P4:M4:k1": {
+"R-INT_E-FIX": 4,
+"R-INT_gap": 0,
+"R-KER_E-FIX": 4,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "32",
+"box_power_of_two": true,
+"ceil_log2_N": 4
+}
+},
+"id": "H-11",
+"reason": "FL gaps on the power-of-two boxes (X-B, X-C, X-P4): R-INT attains ceil(log2 N) when 4 does not divide M or k = 0; R-KER is within M - 2 bits of Mb - 2b when 4 | M; X-A gaps reported outside the prediction",
+"verdict": "CONFIRMED"
+},
+"H-11′": {
+"evidence": {
+"incomplete": [],
+"refuting": []
+},
+"evidence_class": "PROOF for the bound; CERTIFIED-FINITE for exact gaps",
+"gaps": {
+"X-A:M3:k0": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "680/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k1": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "761/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k2": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "761/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M3:k3": {
+"R-INT_E-FIX": 6,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "788/27",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k0": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 1,
+"UD_gap_R-INT_to_huffman": "2234/81",
+"box_power_of_two": false,
+"ceil_log2_N": 7
+},
+"X-A:M4:k1": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2638/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k2": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2638/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k3": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2719/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M4:k4": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 3,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 1,
+"UD_gap_R-INT_to_huffman": "2719/81",
+"box_power_of_two": false,
+"ceil_log2_N": 5
+},
+"X-A:M5:k0": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "7303/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k1": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8032/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k2": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8032/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k3": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8275/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M5:k5": {
+"R-INT_E-FIX": 10,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "8275/243",
+"box_power_of_two": false,
+"ceil_log2_N": 8
+},
+"X-A:M6:k0": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "23623/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k1": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "25810/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k2": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "25810/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k3": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "26539/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-A:M6:k6": {
+"R-INT_E-FIX": 12,
+"R-INT_gap": 2,
+"UD_gap_R-INT_to_huffman": "26539/729",
+"box_power_of_two": false,
+"ceil_log2_N": 10
+},
+"X-C:M4:k1": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 2,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "4179/128",
+"box_power_of_two": true,
+"ceil_log2_N": 6
+},
+"X-C:M4:k2": {
+"R-INT_E-FIX": 8,
+"R-INT_gap": 2,
+"R-KER_E-FIX": 6,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "4179/128",
+"box_power_of_two": true,
+"ceil_log2_N": 6
+},
+"X-P4:M4:k1": {
+"R-INT_E-FIX": 4,
+"R-INT_gap": 0,
+"R-KER_E-FIX": 4,
+"R-KER_gap": 0,
+"UD_gap_R-INT_to_huffman": "32",
+"box_power_of_two": true,
+"ceil_log2_N": 4
+}
+},
+"id": "H-11′",
+"reason": "FL gaps on the power-of-two boxes (X-B, X-C, X-P4): R-INT attains ceil(log2 N) when 4 does not divide M or k = 0; R-KER is within M - 2 bits of Mb - 2b when 4 | M; X-A gaps reported outside the prediction",
+"verdict": "CONFIRMED"
+},
+"H-12": {
+"evidence": {
+"cells": 60,
+"counterexample_count": 0,
+"counterexamples": []
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-12",
+"reason": "R-INT construction < R-PUB (RL) construction and R-INT instantiation <= RL instantiation, in every MODEL tier, on every T-1 axis cell with both records OK",
+"verdict": "CONFIRMED"
+},
+"H-13": {
+"evidence": {
+"per_regime_tier": {
+"PP/MODEL-LOG": "CONFIRMED",
+"PP/MODEL-UNIT": "CONFIRMED",
+"PP/MODEL-WORD": "CONFIRMED",
+"RR/MODEL-LOG": "CONFIRMED",
+"RR/MODEL-UNIT": "CONFIRMED",
+"RR/MODEL-WORD": "CONFIRMED",
+"S/MODEL-LOG": "CONFIRMED",
+"S/MODEL-UNIT": "CONFIRMED",
+"S/MODEL-WORD": "CONFIRMED"
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-13",
+"reason": "as written: CONFIRMED where some cell of a regime has three different minimizers, REFUTED where one representation wins all three in every cell, UNCLASSIFIED otherwise (the gap A-4 names)",
+"verdict": "CONFIRMED"
+},
+"H-13′": {
+"evidence": {
+"per_regime_tier": {
+"PP/MODEL-LOG": "STRICT_THREE",
+"PP/MODEL-LOG/incomplete_cells": 0,
+"PP/MODEL-UNIT": "STRICT_THREE",
+"PP/MODEL-UNIT/incomplete_cells": 0,
+"PP/MODEL-WORD": "STRICT_THREE",
+"PP/MODEL-WORD/incomplete_cells": 0,
+"RR/MODEL-LOG": "THREE_WITH_TIES",
+"RR/MODEL-LOG/incomplete_cells": 0,
+"RR/MODEL-UNIT": "THREE_WITH_TIES",
+"RR/MODEL-UNIT/incomplete_cells": 0,
+"RR/MODEL-WORD": "THREE_WITH_TIES",
+"RR/MODEL-WORD/incomplete_cells": 0,
+"S/MODEL-LOG": "STRICT_THREE",
+"S/MODEL-LOG/incomplete_cells": 0,
+"S/MODEL-UNIT": "STRICT_THREE",
+"S/MODEL-UNIT/incomplete_cells": 0,
+"S/MODEL-WORD": "STRICT_THREE",
+"S/MODEL-WORD/incomplete_cells": 0
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-13′",
+"reason": "STRICT_THREE in each regime under MODEL-UNIT is the prediction; per (regime, tier) verdicts listed",
+"verdict": "THREE_WITH_TIES"
+},
+"H-14": {
+"evidence": {
+"cells": 29,
+"counterexamples": [
+[
+"B1:k=1:M4",
+165,
+188
+],
+[
+"B1:k=3:M4",
+176,
+198
+],
+[
+"B1:k=M:M4",
+249,
+272
+],
+[
+"B1:k=2M:M4",
+283,
+303
+],
+[
+"B1:k=1:M8",
+288,
+328
+],
+[
+"B1:k=3:M8",
+491,
+527
+],
+[
+"B1:k=M:M8",
+654,
+713
+],
+[
+"B1:k=2M:M8",
+716,
+774
+],
+[
+"B1:k=1:M12",
+423,
+476
+],
+[
+"B1:k=3:M12",
+716,
+774
+],
+[
+"B1:k=M:M12",
+1264,
+1322
+],
+[
+"B1:k=2M:M12",
+1356,
+1414
+],
+[
+"B1:k=1:M16",
+562,
+635
+],
+[
+"B1:k=3:M16",
+929,
+994
+],
+[
+"B1:k=M:M16",
+2030,
+2105
+],
+[
+"B1:k=2M:M16",
+2142,
+2243
+],
+[
+"B2:M8:k1",
+292,
+328
+],
+[
+"B2:M8:k2",
+442,
+477
+],
+[
+"B2:M8:k3",
+491,
+527
+],
+[
+"B2:M8:k8",
+654,
+703
+],
+[
+"B2:M8:k21",
+650,
+693
+],
+[
+"B2:M8:k64",
+1116,
+1157
+],
+[
+"B2:M8:k233",
+2346,
+2385
+],
+[
+"B5:M8:k3:b1",
+483,
+500
+],
+[
+"B5:M8:k3:b4",
+491,
+534
+],
+[
+"B5:M8:k3:b16",
+499,
+541
+],
+[
+"B5:M8:k64:b1",
+1088,
+1093
+],
+[
+"B5:M8:k64:b4",
+1112,
+1170
+],
+[
+"B5:M8:k64:b16",
+1120,
+1156
+]
+]
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-14",
+"reason": "R-KER total > R-RED total in MODEL-UNIT on every T-1 axis cell with 4 | M and k >= 1",
+"verdict": "REFUTED"
+},
+"H-15": {
+"evidence": {
+"T-2/M6": {
+"16": true,
+"4": true,
+"64": true
+},
+"T-5/M6": {
+"16": true,
+"2": true,
+"4": true,
+"64": true
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-15",
+"reason": "as written, on the grid cells: R-W < RL in total for R in {2, 4, 16, 64} under T-5; retaining iteration lowest for R in {4, 16, 64} under T-2",
+"verdict": "CONFIRMED"
+},
+"H-15′": {
+"evidence": {
+"T-2/M6": {
+"NOT_REACHED": false,
+"R_eq": [],
+"R_lt": 3,
+"measured_up_to": 64,
+"sign_changes": [
+3
+]
+},
+"T-5/M6": {
+"NOT_REACHED": false,
+"R_eq": [],
+"R_lt": 1,
+"measured_up_to": 64,
+"sign_changes": []
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-15′",
+"reason": "R_lt located from cumulative per-reading totals of the R = 64 cells (MODEL-UNIT): R-W against RL under T-5 predicted <= 2; retaining iteration against every other pair under T-2 predicted <= 4",
+"verdict": "CONFIRMED"
+},
+"H-16": {
+"evidence": {
+"first_grid_N": null,
+"grid": {
+"M6": {
+"1": false,
+"16": true,
+"2": false,
+"4": false,
+"64": true
+}
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-16",
+"reason": "as written, on the grid N in {1, 2, 4, 16, 64}: the first grid N from which preprocessing is lowest",
+"verdict": "INCOMPLETE"
+},
+"H-16′": {
+"evidence": {
+"M6": {
+"NOT_REACHED": false,
+"R_eq": [],
+"R_lt": 9,
+"measured_up_to": 64,
+"sign_changes": [
+9
+]
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-16′",
+"reason": "N_lt (first instance count from which the cheapest method with reusable preprocessing stays strictly below the cheapest without) located from per-instance prefix sums at M = 64, k = M, MODEL-UNIT; predicted 4 < N_lt <= 16",
+"verdict": "INCOMPLETE"
+},
+"H-17": {
+"evidence": {
+"differences": [],
+"pass": true,
+"records": 972
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-17",
+"reason": "the 972 frozen MODEL records of 004A's 108 quick cells reproduce exactly from 004A's own runner",
+"verdict": "CONFIRMED"
+},
+"H-18": {
+"evidence": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+]
+},
+"evidence_class": "PROOF-KERNEL",
+"id": "H-18",
+"reason": "Lean kernel: unique_of_acyclic (valuations that agree on the roots agree on every node when each rule reads only earlier nodes); existence by the evaluator (PROOFS.md P-H18)",
+"verdict": "PROVED"
+},
+"H-18′": {
+"evidence": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+]
+},
+"evidence_class": "PROOF-KERNEL",
+"id": "H-18′",
+"reason": "Lean kernel: unique_of_acyclic (valuations that agree on the roots agree on every node when each rule reads only earlier nodes); existence by the evaluator (PROOFS.md P-H18)",
+"verdict": "PROVED"
+},
+"H-19": {
+"evidence": {
+"example_C-M2_line_holds": true
+},
+"evidence_class": "PROOF",
+"id": "H-19",
+"reason": "as written, the necessity clause is refuted: C-U1 and C-U2 are cyclic and uniquely determined; the example u = Tu (a line of solutions) holds as a sub-finding",
+"verdict": "REFUTED"
+},
+"H-19′": {
+"evidence": {
+"12": {
+"C-M2_line": true,
+"C-M2_rank": 11,
+"C-N1_empty": true,
+"C-N1_rank_aug": 12,
+"C-U2_rank": 12,
+"C-U2_unique": true
+},
+"16": {
+"C-M2_line": true,
+"C-M2_rank": 15,
+"C-N1_empty": true,
+"C-N1_rank_aug": 16,
+"C-U2_rank": 16,
+"C-U2_unique": true
+},
+"3": {
+"C-M2_line": true,
+"C-M2_rank": 2,
+"C-N1_empty": true,
+"C-N1_rank_aug": 3,
+"C-U2_rank": 3,
+"C-U2_unique": true
+},
+"32": {
+"C-M2_line": true,
+"C-M2_rank": 31,
+"C-N1_empty": true,
+"C-N1_rank_aug": 32,
+"C-U2_rank": 32,
+"C-U2_unique": true
+},
+"4": {
+"C-M2_line": true,
+"C-M2_rank": 3,
+"C-N1_empty": true,
+"C-N1_rank_aug": 4,
+"C-U2_rank": 4,
+"C-U2_unique": true
+},
+"5": {
+"C-M2_line": true,
+"C-M2_rank": 4,
+"C-N1_empty": true,
+"C-N1_rank_aug": 5,
+"C-U2_rank": 5,
+"C-U2_unique": true
+},
+"6": {
+"C-M2_line": true,
+"C-M2_rank": 5,
+"C-N1_empty": true,
+"C-N1_rank_aug": 6,
+"C-U2_rank": 6,
+"C-U2_unique": true
+},
+"7": {
+"C-M2_line": true,
+"C-M2_rank": 6,
+"C-N1_empty": true,
+"C-N1_rank_aug": 7,
+"C-U2_rank": 7,
+"C-U2_unique": true
+},
+"8": {
+"C-M2_line": true,
+"C-M2_rank": 7,
+"C-N1_empty": true,
+"C-N1_rank_aug": 8,
+"C-U2_rank": 8,
+"C-U2_unique": true
+},
+"C-M1": {
+"line": true,
+"rank": 1
+},
+"C-U1": {
+"rank": 2,
+"unique": true
+}
+},
+"evidence_class": "PROOF, with CERTIFIED-FINITE exact ranks for M <= 128 (O-6)",
+"id": "H-19′",
+"reason": "C-U1 and C-U2 unique, C-M1 and C-M2 one-dimensional, C-N1 empty, by exact ranks (O-6) for every registered M; Lean kernel for C-U1 and C-M1",
+"verdict": "PROVED"
+},
+"H-2": {
+"evidence": {
+"M_equals_len_V": true,
+"N-12": {
+"R-INT": "refused: counts and sites disagree",
+"published_read_heat": {
+"accepted": true,
+"equals_first_M": true,
+"values": 6
+}
+}
+},
+"evidence_class": "PROOF",
+"id": "H-2",
+"reason": "the registered constructor gives len(V) = M on every registered instance and in every published boundary; the published read_heat accepts len(V) = M + 1 by truncation (N-12), so it consumes M as a value",
+"verdict": "CONFIRMED"
+},
+"H-20": {
+"evidence": {
+"cells": 60,
+"failing": [
+"B1:k=3:M3",
+"B1:k=M:M3",
+"B1:k=M:M4",
+"B1:k=2M:M5",
+"B1:k=2M:M6",
+"B1:k=3:M8",
+"B1:k=2M:M8",
+"B2:M8:k3",
+"B5:M8:k3:b1",
+"B5:M8:k3:b4",
+"B5:M8:k3:b16"
+],
+"incomplete": [],
+"node_and_edge_counts_never_both_equal": true,
+"node_counts": {
+"B1:k=1:M12": {
+"CD-B": [
+45,
+80
+],
+"CD-MC": [
+57,
+607
+],
+"IT-N:streaming": [
+43,
+53
+],
+"RL": [
+59,
+336
+]
+},
+"B1:k=1:M16": {
+"CD-B": [
+57,
+104
+],
+"CD-MC": [
+73,
+1063
+],
+"IT-N:streaming": [
+55,
+69
+],
+"RL": [
+75,
+572
+]
+},
+"B1:k=1:M3": {
+"CD-B": [
+18,
+26
+],
+"CD-MC": [
+21,
+49
+],
+"IT-N:streaming": [
+16,
+17
+],
+"RL": [
+23,
+39
+]
+},
+"B1:k=1:M4": {
+"CD-B": [
+21,
+32
+],
+"CD-MC": [
+25,
+79
+],
+"IT-N:streaming": [
+19,
+21
+],
+"RL": [
+27,
+56
+]
+},
+"B1:k=1:M5": {
+"CD-B": [
+24,
+38
+],
+"CD-MC": [
+29,
+117
+],
+"IT-N:streaming": [
+22,
+25
+],
+"RL": [
+31,
+77
+]
+},
+"B1:k=1:M6": {
+"CD-B": [
+27,
+44
+],
+"CD-MC": [
+33,
+163
+],
+"IT-N:streaming": [
+25,
+29
+],
+"RL": [
+35,
+102
+]
+},
+"B1:k=1:M7": {
+"CD-B": [
+30,
+50
+],
+"CD-MC": [
+37,
+217
+],
+"IT-N:streaming": [
+28,
+33
+],
+"RL": [
+39,
+131
+]
+},
+"B1:k=1:M8": {
+"CD-B": [
+33,
+56
+],
+"CD-MC": [
+41,
+279
+],
+"IT-N:streaming": [
+31,
+37
+],
+"RL": [
+43,
+164
+]
+},
+"B1:k=2M:M12": {
+"CD-B": [
+68,
+678
+],
+"CD-MC": [
+117,
+2047
+],
+"IT-N:streaming": [
+319,
+605
+],
+"RL": [
+105,
+428
+]
+},
+"B1:k=2M:M16": {
+"CD-B": [
+88,
+1158
+],
+"CD-MC": [
+153,
+3623
+],
+"IT-N:streaming": [
+551,
+1061
+],
+"RL": [
+137,
+696
+]
+},
+"B1:k=2M:M3": {
+"CD-B": [
+23,
+66
+],
+"CD-MC": [
+30,
+103
+],
+"IT-N:streaming": [
+31,
+47
+],
+"RL": [
+33,
+59
+]
+},
+"B1:k=2M:M4": {
+"CD-B": [
+28,
+102
+],
+"CD-MC": [
+37,
+175
+],
+"IT-N:streaming": [
+47,
+77
+],
+"RL": [
+41,
+84
+]
+},
+"B1:k=2M:M5": {
+"CD-B": [
+33,
+146
+],
+"CD-MC": [
+49,
+317
+],
+"IT-N:streaming": [
+67,
+115
+],
+"RL": [
+49,
+113
+]
+},
+"B1:k=2M:M6": {
+"CD-B": [
+38,
+198
+],
+"CD-MC": [
+57,
+451
+],
+"IT-N:streaming": [
+91,
+161
+],
+"RL": [
+57,
+146
+]
+},
+"B1:k=2M:M7": {
+"CD-B": [
+43,
+258
+],
+"CD-MC": [
+72,
+707
+],
+"IT-N:streaming": [
+119,
+215
+],
+"RL": [
+65,
+183
+]
+},
+"B1:k=2M:M8": {
+"CD-B": [
+48,
+326
+],
+"CD-MC": [
+73,
+791
+],
+"IT-N:streaming": [
+151,
+277
+],
+"RL": [
+73,
+224
+]
+},
+"B1:k=3:M12": {
+"CD-B": [
+47,
+132
+],
+"CD-MC": [
+81,
+1183
+],
+"IT-N:streaming": [
+67,
+101
+],
+"RL": [
+63,
+344
+]
+},
+"B1:k=3:M16": {
+"CD-B": [
+59,
+172
+],
+"CD-MC": [
+105,
+2087
+],
+"IT-N:streaming": [
+87,
+133
+],
+"RL": [
+79,
+580
+]
+},
+"B1:k=3:M3": {
+"CD-B": [
+20,
+42
+],
+"CD-MC": [
+27,
+85
+],
+"IT-N:streaming": [
+22,
+29
+],
+"RL": [
+27,
+47
+]
+},
+"B1:k=3:M4": {
+"CD-B": [
+23,
+52
+],
+"CD-MC": [
+33,
+143
+],
+"IT-N:streaming": [
+27,
+37
+],
+"RL": [
+31,
+64
+]
+},
+"B1:k=3:M5": {
+"CD-B": [
+26,
+62
+],
+"CD-MC": [
+39,
+217
+],
+"IT-N:streaming": [
+32,
+45
+],
+"RL": [
+35,
+85
+]
+},
+"B1:k=3:M6": {
+"CD-B": [
+29,
+72
+],
+"CD-MC": [
+45,
+307
+],
+"IT-N:streaming": [
+37,
+53
+],
+"RL": [
+39,
+110
+]
+},
+"B1:k=3:M7": {
+"CD-B": [
+32,
+82
+],
+"CD-MC": [
+51,
+413
+],
+"IT-N:streaming": [
+42,
+61
+],
+"RL": [
+43,
+139
+]
+},
+"B1:k=3:M8": {
+"CD-B": [
+35,
+92
+],
+"CD-MC": [
+57,
+535
+],
+"IT-N:streaming": [
+47,
+69
+],
+"RL": [
+47,
+172
+]
+},
+"B1:k=M:M12": {
+"CD-B": [
+56,
+366
+],
+"CD-MC": [
+105,
+1759
+],
+"IT-N:streaming": [
+175,
+317
+],
+"RL": [
+81,
+380
+]
+},
+"B1:k=M:M16": {
+"CD-B": [
+72,
+614
+],
+"CD-MC": [
+137,
+3111
+],
+"IT-N:streaming": [
+295,
+549
+],
+"RL": [
+105,
+632
+]
+},
+"B1:k=M:M3": {
+"CD-B": [
+20,
+42
+],
+"CD-MC": [
+27,
+85
+],
+"IT-N:streaming": [
+22,
+29
+],
+"RL": [
+27,
+47
+]
+},
+"B1:k=M:M4": {
+"CD-B": [
+24,
+62
+],
+"CD-MC": [
+33,
+143
+],
+"IT-N:streaming": [
+31,
+45
+],
+"RL": [
+33,
+68
+]
+},
+"B1:k=M:M5": {
+"CD-B": [
+28,
+86
+],
+"CD-MC": [
+44,
+267
+],
+"IT-N:streaming": [
+42,
+65
+],
+"RL": [
+39,
+93
+]
+},
+"B1:k=M:M6": {
+"CD-B": [
+32,
+114
+],
+"CD-MC": [
+51,
+379
+],
+"IT-N:streaming": [
+55,
+89
+],
+"RL": [
+45,
+122
+]
+},
+"B1:k=M:M7": {
+"CD-B": [
+36,
+146
+],
+"CD-MC": [
+65,
+609
+],
+"IT-N:streaming": [
+70,
+117
+],
+"RL": [
+51,
+155
+]
+},
+"B1:k=M:M8": {
+"CD-B": [
+40,
+182
+],
+"CD-MC": [
+65,
+663
+],
+"IT-N:streaming": [
+87,
+149
+],
+"RL": [
+57,
+192
+]
+},
+"B2:M6:k0": {
+"CD-B": [
+26,
+30
+],
+"CD-MC": [
+27,
+91
+],
+"IT-N:streaming": [
+19,
+17
+],
+"RL": [
+33,
+98
+]
+},
+"B2:M6:k1": {
+"CD-B": [
+27,
+44
+],
+"CD-MC": [
+33,
+163
+],
+"IT-N:streaming": [
+25,
+29
+],
+"RL": [
+35,
+102
+]
+},
+"B2:M6:k2": {
+"CD-B": [
+28,
+58
+],
+"CD-MC": [
+39,
+235
+],
+"IT-N:streaming": [
+31,
+41
+],
+"RL": [
+37,
+106
+]
+},
+"B2:M6:k21": {
+"CD-B": [
+47,
+324
+],
+"CD-MC": [
+69,
+595
+],
+"IT-N:streaming": [
+145,
+269
+],
+"RL": [
+75,
+182
+]
+},
+"B2:M6:k233": {
+"CD-B": [
+259,
+3292
+],
+"CD-MC": [
+99,
+955
+],
+"IT-N:streaming": [
+1417,
+2813
+],
+"RL": [
+499,
+1030
+]
+},
+"B2:M6:k3": {
+"CD-B": [
+29,
+72
+],
+"CD-MC": [
+45,
+307
+],
+"IT-N:streaming": [
+37,
+53
+],
+"RL": [
+39,
+110
+]
+},
+"B2:M6:k64": {
+"CD-B": [
+90,
+926
+],
+"CD-MC": [
+69,
+595
+],
+"IT-N:streaming": [
+403,
+785
+],
+"RL": [
+161,
+354
+]
+},
+"B2:M6:k8": {
+"CD-B": [
+34,
+142
+],
+"CD-MC": [
+51,
+379
+],
+"IT-N:streaming": [
+67,
+113
+],
+"RL": [
+49,
+130
+]
+},
+"B2:M8:k0": {
+"CD-B": [
+32,
+38
+],
+"CD-MC": [
+33,
+151
+],
+"IT-N:streaming": [
+23,
+21
+],
+"RL": [
+41,
+160
+]
+},
+"B2:M8:k1": {
+"CD-B": [
+33,
+56
+],
+"CD-MC": [
+41,
+279
+],
+"IT-N:streaming": [
+31,
+37
+],
+"RL": [
+43,
+164
+]
+},
+"B2:M8:k2": {
+"CD-B": [
+34,
+74
+],
+"CD-MC": [
+49,
+407
+],
+"IT-N:streaming": [
+39,
+53
+],
+"RL": [
+45,
+168
+]
+},
+"B2:M8:k21": {
+"CD-B": [
+53,
+416
+],
+"CD-MC": [
+89,
+1047
+],
+"IT-N:streaming": [
+191,
+357
+],
+"RL": [
+83,
+244
+]
+},
+"B2:M8:k233": {
+"CD-B": [
+265,
+4232
+],
+"CD-MC": [
+129,
+1687
+],
+"IT-N:streaming": [
+1887,
+3749
+],
+"RL": [
+507,
+1092
+]
+},
+"B2:M8:k3": {
+"CD-B": [
+35,
+92
+],
+"CD-MC": [
+57,
+535
+],
+"IT-N:streaming": [
+47,
+69
+],
+"RL": [
+47,
+172
+]
+},
+"B2:M8:k64": {
+"CD-B": [
+96,
+1190
+],
+"CD-MC": [
+89,
+1047
+],
+"IT-N:streaming": [
+535,
+1045
+],
+"RL": [
+169,
+416
+]
+},
+"B2:M8:k8": {
+"CD-B": [
+40,
+182
+],
+"CD-MC": [
+65,
+663
+],
+"IT-N:streaming": [
+87,
+149
+],
+"RL": [
+57,
+192
+]
+},
+"B5:M6:k3:b1": {
+"CD-B": [
+29,
+72
+],
+"CD-MC": [
+45,
+307
+],
+"IT-N:streaming": [
+37,
+53
+],
+"RL": [
+39,
+110
+]
+},
+"B5:M6:k3:b16": {
+"CD-B": [
+29,
+72
+],
+"CD-MC": [
+45,
+307
+],
+"IT-N:streaming": [
+37,
+53
+],
+"RL": [
+39,
+110
+]
+},
+"B5:M6:k3:b4": {
+"CD-B": [
+29,
+72
+],
+"CD-MC": [
+45,
+307
+],
+"IT-N:streaming": [
+37,
+53
+],
+"RL": [
+39,
+110
+]
+},
+"B5:M6:k64:b1": {
+"CD-B": [
+90,
+926
+],
+"CD-MC": [
+69,
+595
+],
+"IT-N:streaming": [
+403,
+785
+],
+"RL": [
+161,
+354
+]
+},
+"B5:M6:k64:b16": {
+"CD-B": [
+90,
+926
+],
+"CD-MC": [
+69,
+595
+],
+"IT-N:streaming": [
+403,
+785
+],
+"RL": [
+161,
+354
+]
+},
+"B5:M6:k64:b4": {
+"CD-B": [
+90,
+926
+],
+"CD-MC": [
+69,
+595
+],
+"IT-N:streaming": [
+403,
+785
+],
+"RL": [
+161,
+354
+]
+},
+"B5:M8:k3:b1": {
+"CD-B": [
+35,
+92
+],
+"CD-MC": [
+57,
+535
+],
+"IT-N:streaming": [
+47,
+69
+],
+"RL": [
+47,
+172
+]
+},
+"B5:M8:k3:b16": {
+"CD-B": [
+35,
+92
+],
+"CD-MC": [
+57,
+535
+],
+"IT-N:streaming": [
+47,
+69
+],
+"RL": [
+47,
+172
+]
+},
+"B5:M8:k3:b4": {
+"CD-B": [
+35,
+92
+],
+"CD-MC": [
+57,
+535
+],
+"IT-N:streaming": [
+47,
+69
+],
+"RL": [
+47,
+172
+]
+},
+"B5:M8:k64:b1": {
+"CD-B": [
+96,
+1190
+],
+"CD-MC": [
+89,
+1047
+],
+"IT-N:streaming": [
+535,
+1045
+],
+"RL": [
+169,
+416
+]
+},
+"B5:M8:k64:b16": {
+"CD-B": [
+96,
+1190
+],
+"CD-MC": [
+89,
+1047
+],
+"IT-N:streaming": [
+535,
+1045
+],
+"RL": [
+169,
+416
+]
+},
+"B5:M8:k64:b4": {
+"CD-B": [
+96,
+1190
+],
+"CD-MC": [
+89,
+1047
+],
+"IT-N:streaming": [
+535,
+1045
+],
+"RL": [
+169,
+416
+]
+}
+},
+"outputs_agree_everywhere": true
+},
+"evidence_class": "CERTIFIED-FINITE",
+"hardening_note": "candidate entry preserved; its verdict follows Amendment 002 B-16, repeated as \"H-20 (B-16 rule)\"; the as-written criteria are evaluated as \"H-20 (as-written criteria)\"",
+"id": "H-20",
+"note": "verdict by the registered B-16 rule (pairwise different node counts); the as-written refutation clauses (a DISAGREE, or graphs that coincide) are reported in the two fields above",
+"reason": "on every T-1 axis cell the four acyclic graphs (RL, CD-B, CD-MC, IT-N streaming) from the same roots give O-3's output exactly, with pairwise different node counts",
+"verdict": "REFUTED"
+},
+"H-20 (B-16 rule)": {
+"evidence": {
+"failing": [
+"B1:k=3:M3",
+"B1:k=M:M3",
+"B1:k=M:M4",
+"B1:k=2M:M5",
+"B1:k=2M:M6",
+"B1:k=3:M8",
+"B1:k=2M:M8",
+"B2:M8:k3",
+"B5:M8:k3:b1",
+"B5:M8:k3:b4",
+"B5:M8:k3:b16"
+]
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-20 (B-16 rule)",
+"reason": "Amendment 002 B-16: the four graphs agree with O-3 and have pairwise different node counts; the candidate's H-20 entry",
+"verdict": "REFUTED"
+},
+"H-20 (as-written criteria)": {
+"evidence": {
+"cells": 60,
+"coinciding": [],
+"disagree": [],
+"incomplete": []
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-20 (as-written criteria)",
+"reason": "registration §4.4: refuted if two graphs disagree on a cell (a DISAGREE) or their graphs coincide; coincidence tested as equal node and equal edge counts",
+"verdict": "CONFIRMED"
+},
+"H-21": {
+"evidence": {
+"RL_vs_CD-MC": {
+"10000": null,
+"1024": null,
+"233": [
+2246,
+2053
+]
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-21",
+"reason": "MODEL-UNIT totals at M = 6: RL > CD-MC for k in {233, 1024, 10000}, and RL > 10 CD-MC at k = 10^4",
+"verdict": "INCOMPLETE"
+},
+"H-22": {
+"evidence_class": "PROOF and CERTIFIED-FINITE",
+"id": "H-22",
+"reason": "as written: an acyclic derivation of the heat boundary with M from len(V), P from M, and k and Q as parameters; it uses M, k and Q as further roots, so it shows no single-root derivation (A-5)",
+"verdict": "CONFIRMED"
+},
+"H-22′": {
+"evidence": {
+"per_M": {
+"3": {
+"ancestors": {
+"M": [
+"header:M"
+],
+"P": [
+"header:M",
+"sigma:sigma"
+],
+"Q": [
+"header:Q"
+],
+"V": [
+"instance:V0",
+"instance:V1",
+"instance:V2"
+],
+"k": [
+"header:k"
+]
+},
+"instances": 108,
+"root_count": 7
+},
+"4": {
+"ancestors": {
+"M": [
+"header:M"
+],
+"P": [
+"header:M",
+"sigma:sigma"
+],
+"Q": [
+"header:Q"
+],
+"V": [
+"instance:V0",
+"instance:V1",
+"instance:V2",
+"instance:V3"
+],
+"k": [
+"header:k"
+]
+},
+"instances": 324,
+"root_count": 8
+},
+"5": {
+"ancestors": {
+"M": [
+"header:M"
+],
+"P": [
+"header:M",
+"sigma:sigma"
+],
+"Q": [
+"header:Q"
+],
+"V": [
+"instance:V0",
+"instance:V1",
+"instance:V2",
+"instance:V3",
+"instance:V4"
+],
+"k": [
+"header:k"
+]
+},
+"instances": 972,
+"root_count": 9
+},
+"6": {
+"ancestors": {
+"M": [
+"header:M"
+],
+"P": [
+"header:M",
+"sigma:sigma"
+],
+"Q": [
+"header:Q"
+],
+"V": [
+"instance:V0",
+"instance:V1",
+"instance:V2",
+"instance:V3",
+"instance:V4",
+"instance:V5"
+],
+"k": [
+"header:k"
+]
+},
+"instances": 2916,
+"root_count": 10
+}
+},
+"sigma_closure_values": {
+"const:1": [
+"1"
+],
+"const:2": [
+"2"
+],
+"frac:None": [
+"Fraction(1, 2)"
+],
+"root:sigma": [
+"1"
+]
+}
+},
+"evidence_class": "PROOF, with CERTIFIED-FINITE invariance and ancestry checks",
+"id": "H-22′",
+"reason": "sigma-closure invariant across every registered task and instance and holding only rule constants; no boundary component is sigma-determined; P's ancestors are sigma and M; root counts 1 + 3 + M",
+"verdict": "CONFIRMED"
+},
+"H-23": {
+"evidence": {
+"dominated_pairs": 737,
+"first": [
+[
+"B1:k=1:M3",
+"CD-B",
+"IT-N:streaming"
+],
+[
+"B1:k=1:M3",
+"CD-MC",
+"IT-N:retaining"
+],
+[
+"B1:k=1:M3",
+"CD-MD",
+"IT-F:retaining"
+],
+[
+"B1:k=1:M3",
+"IT-F:retaining",
+"IT-N:retaining"
+],
+[
+"B1:k=1:M3",
+"IT-F:streaming",
+"IT-N:streaming"
+],
+[
+"B1:k=1:M3",
+"R-INT",
+"IT-F:streaming"
+],
+[
+"B1:k=1:M3",
+"R-RED",
+"CD-B"
+],
+[
+"B1:k=1:M3",
+"R-W",
+"CD-B"
+],
+[
+"B1:k=1:M3",
+"RL",
+"CD-B"
+],
+[
+"B1:k=1:M3",
+"RL-R",
+"CD-B"
+]
+]
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-23",
+"reason": "F-1 (no pair costlier in both U and D within a cell) is refuted when any dominated pair exists, MODEL-UNIT",
+"verdict": "REFUTED"
+},
+"H-24": {
+"evidence": {
+"cells": 75,
+"cells_outside": 75
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-24",
+"reason": "F-2: every pair's total within ±10% of the cell's median total, MODEL-UNIT",
+"verdict": "REFUTED"
+},
+"H-25": {
+"evidence": {
+"constant_increment_pairs": 70,
+"formula_disagreements_with_constant_increments": 0,
+"pairs": 199,
+"sign_cases_observed": [
+"+,+",
+"+,-",
+"-,+",
+"-,-",
+"-,0",
+"0,+",
+"0,-",
+"0,0"
+]
+},
+"evidence_class": "PROOF",
+"hardening_note": "candidate entry preserved; it reports the accounting identity under the registered id; the registered strict-savings claim is evaluated as \"H-25 (as written)\"",
+"id": "H-25",
+"reason": "accounting identity (PROOFS.md P-H25); located break-evens from the records beside the formula for every pair of the R = 64 and N = 64 cells; disagreements arise only where per-reading increments vary, and are listed",
+"verdict": "PROVED"
+},
+"H-25 (as written)": {
+"corrected_by": [
+"H-25 (identity)",
+"H-25′",
+"H-25″"
+],
+"evidence": {
+"counterexample": {
+"R_star": 2,
+"dC": 2,
+"difference_at_R_star": 0,
+"ds": 1,
+"first_strict_R": 3
+},
+"observed_equality_with_constant_increments": [
+[
+"B3:M6:T-5:R64",
+"R-INT",
+"R-RED",
+[
+47
+],
+48
+],
+[
+"B3:M6:T-5:R64",
+"RL",
+"RL-R",
+[
+1
+],
+2
+]
+]
+},
+"evidence_class": "PROOF (counterexample); CERTIFIED-FINITE (observed pairs)",
+"id": "H-25 (as written)",
+"reason": "the registered claim \"lower total from R* = ceil(dC/ds) readings on\" fails whenever ds divides dC: the totals are equal at R*, and the strict saving starts at R* + 1",
+"verdict": "REFUTED"
+},
+"H-25 (identity)": {
+"candidate_entry": {
+"id": "H-25",
+"verdict": "PROVED"
+},
+"evidence_class": "PROOF",
+"id": "H-25 (identity)",
+"reason": "T_a(R) - T_b(R) = dC - R ds (PROOFS.md P-H25); the candidate's H-25 entry reported this identity under the registered id",
+"verdict": "PROVED"
+},
+"H-25′": {
+"evidence": {
+"constant_increment_pairs": 70,
+"formula_disagreements_with_constant_increments": 0,
+"pairs": 199,
+"sign_cases_observed": [
+"+,+",
+"+,-",
+"-,+",
+"-,-",
+"-,0",
+"0,+",
+"0,-",
+"0,0"
+]
+},
+"evidence_class": "PROOF (accounting identity); positions located from records",
+"id": "H-25′",
+"reason": "accounting identity (PROOFS.md P-H25); located break-evens from the records beside the formula for every pair of the R = 64 and N = 64 cells; disagreements arise only where per-reading increments vary, and are listed",
+"verdict": "PROVED"
+},
+"H-25″": {
+"evidence": {
+"constant_increment_pairs": 70,
+"formula_disagreements_with_constant_increments": 0,
+"pairs": 199,
+"sign_cases_observed": [
+"+,+",
+"+,-",
+"-,+",
+"-,-",
+"-,0",
+"0,+",
+"0,-",
+"0,0"
+]
+},
+"evidence_class": "PROOF (accounting identity); positions located from records",
+"id": "H-25″",
+"reason": "accounting identity (PROOFS.md P-H25); located break-evens from the records beside the formula for every pair of the R = 64 and N = 64 cells; disagreements arise only where per-reading increments vary, and are listed",
+"verdict": "PROVED"
+},
+"H-26": {
+"evidence": {
+"D-ADV": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"C",
+"M",
+"P",
+"Q",
+"V",
+"k"
+]
+},
+"D-HEAT": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"M",
+"P",
+"Q",
+"V",
+"k"
+]
+},
+"D-LAP": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"A",
+"B",
+"N",
+"P",
+"Q"
+]
+},
+"D-POIS": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"A",
+"B",
+"G",
+"N",
+"P",
+"Q"
+]
+},
+"D-VISC": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"M",
+"P",
+"k",
+"phi"
+]
+},
+"D-WAVE": {
+"P_equals_rule": true,
+"agrees_with_oracle": true,
+"site_count_matches": true,
+"used": [
+"M",
+"P",
+"Q",
+"V",
+"V1",
+"k"
+]
+}
+},
+"evidence_class": "PROOF and CERTIFIED-FINITE",
+"id": "H-26",
+"reason": "in all six frozen published boundaries P equals its site-count rule (2i+1, or 1..N) and every list component has one entry per site; every component is a given count or parameter",
+"verdict": "CONFIRMED"
+},
+"H-27": {
+"evidence": {
+"laplace_joint": {
+"N1": [
+13,
+50
+],
+"N2": [
+41,
+50
+],
+"N3": [
+41,
+50
+]
+},
+"predictions_hold": {
+"D-ADV": true,
+"D-HEAT": true,
+"D-POIS": true,
+"D-VISC": true
+},
+"reducible_by_subcell": {
+"D-ADV/S1": {
+"M3:k1": false,
+"M3:k2": false,
+"M4:k1": false,
+"M4:k2": false
+},
+"D-ADV/S2": {
+"M3": true,
+"M4": true
+},
+"D-HEAT/S1": {
+"M4:k1": true,
+"M4:k2": true,
+"M5:k1": false,
+"M5:k2": false,
+"M6:k1": false,
+"M6:k2": false,
+"M8:k1": true,
+"M8:k2": true
+},
+"D-LAP/S1": {
+"N1:Q1": true,
+"N1:Q2": true,
+"N2:Q1": false,
+"N2:Q2": false,
+"N3:Q1": false,
+"N3:Q2": false
+},
+"D-POIS/S1": {
+"N2:A0:B0": false,
+"N2:A0:B1": false,
+"N2:A1:B0": false,
+"N2:A1:B1": false,
+"N3:A0:B0": false,
+"N3:A0:B1": false,
+"N3:A1:B0": false,
+"N3:A1:B1": false
+},
+"D-VISC/S1": {
+"M4:k1": true,
+"M4:k2": true,
+"M5:k1": true,
+"M5:k2": true,
+"M6:k1": true,
+"M6:k2": true
+},
+"D-WAVE/S1": {
+"M4:k0": true,
+"M4:k1": true,
+"M4:k2": true,
+"M5:k0": true,
+"M5:k1": true,
+"M5:k2": true,
+"M6:k0": true,
+"M6:k1": true,
+"M6:k2": true
+}
+}
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-27",
+"reason": "exhaustive class counts per frozen slice and sub-cell, both counters agreeing and every case equal to its independent exact oracle: heat reducible exactly when 4 | M; viscous reducible in every sub-cell; advection irreducible with C, Q fixed and reducible jointly; Poisson irreducible in G; wave and Laplace measured",
+"verdict": "CONFIRMED"
+},
+"H-28": {
+"evidence": {
+"agree_with_oracle": {
+"D-ADV": [
+true,
+true
+],
+"D-HEAT": [
+true,
+true
+],
+"D-LAP": [
+true,
+true
+],
+"D-POIS": [
+true,
+true
+],
+"D-VISC": [
+true,
+true
+],
+"D-WAVE": [
+true,
+true
+]
+},
+"lowest": {
+"D-ADV": "PUB",
+"D-HEAT": "STEP",
+"D-LAP": "PUB",
+"D-POIS": "PUB",
+"D-VISC": "STEP",
+"D-WAVE": "STEP"
+},
+"totals": {
+"D-ADV": [
+200,
+473
+],
+"D-HEAT": [
+426,
+254
+],
+"D-LAP": [
+117,
+382
+],
+"D-POIS": [
+250,
+420
+],
+"D-VISC": [
+494,
+270
+],
+"D-WAVE": [
+1275,
+212
+]
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-28",
+"reason": "the lower MODEL-UNIT total of PUB and STEP in each domain's matched cell; rankings compared across domains, never magnitudes",
+"verdict": "CONFIRMED"
+},
+"H-29": {
+"evidence_class": "cross-reference only",
+"id": "H-29",
+"reason": "cross-reference: RLT-RL-003A's accepted finding (the 3SAT boundary re-encodes its input) is consistent with H-26; nothing in 003A was re-measured",
+"verdict": "CONFIRMED"
+},
+"H-3": {
+"evidence": {
+"X-F": {
+"X-F:M3:k1": {
+"N": 91,
+"R-RED_mismatches": 0,
+"cases": 108,
+"witness": {
+"Q_indispensable": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+1
+],
+"k": 1
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+1
+],
+"k": 1
+}
+],
+"equivalent_distinct": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0
+],
+"k": 1
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0
+],
+"k": 1
+}
+],
+"not_equivalent": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0
+],
+"k": 1
+},
+{
+"Q": 1,
+"V": [
+0,
+0,
+1
+],
+"k": 1
+}
+]
+}
+},
+"X-F:M3:k2": {
+"N": 91,
+"R-RED_mismatches": 0,
+"cases": 108,
+"witness": {
+"Q_indispensable": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+1
+],
+"k": 2
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+1
+],
+"k": 2
+}
+],
+"equivalent_distinct": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0
+],
+"k": 2
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0
+],
+"k": 2
+}
+],
+"not_equivalent": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0
+],
+"k": 2
+},
+{
+"Q": 1,
+"V": [
+0,
+0,
+1
+],
+"k": 2
+}
+]
+}
+},
+"X-F:M4:k1": {
+"N": 78,
+"R-RED_mismatches": 0,
+"cases": 324,
+"witness": {
+"Q_indispensable": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 1
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 1
+}
+],
+"equivalent_distinct": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 1
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 1
+}
+],
+"not_equivalent": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 1
+},
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 1
+}
+]
+}
+},
+"X-F:M4:k2": {
+"N": 78,
+"R-RED_mismatches": 0,
+"cases": 324,
+"witness": {
+"Q_indispensable": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 2
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 2
+}
+],
+"equivalent_distinct": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 2
+},
+{
+"Q": 2,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 2
+}
+],
+"not_equivalent": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0
+],
+"k": 2
+},
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+1
+],
+"k": 2
+}
+]
+}
+}
+}
+},
+"evidence_class": "PROOF",
+"id": "H-3",
+"reason": "Lean kernel: reading_scale (scaling (V, Q) by g leaves every reading unchanged). X-F (T-4): Q has a witness pair; R-RED (V/g, Q/g) decodes every instance to O-3's output; a pair with equal V/Q and different (V, Q) exists",
+"verdict": "PROVED"
+},
+"H-30a": {
+"evidence": {
+"PP/MODEL-LOG": {
+"U<=D_counterexamples": 19,
+"U>=D_counterexamples": 46,
+"first_ge": [
+[
+"B4:M6:N1",
+"CD-B",
+124,
+1832
+],
+[
+"B4:M6:N1",
+"IT-F:streaming",
+0,
+4958
+],
+[
+"B4:M6:N1",
+"IT-N:streaming",
+0,
+1179
+]
+],
+"first_le": [
+[
+"B4:M6:N1",
+"CD-MC",
+2259,
+1186
+],
+[
+"B4:M6:N1",
+"CD-MD",
+4728,
+831
+],
+[
+"B4:M6:N1",
+"IT-F:retaining",
+4771,
+245
+]
+],
+"pairs": 65,
+"signs": [
+-1,
+1
+]
+},
+"PP/MODEL-UNIT": {
+"U<=D_counterexamples": 21,
+"U>=D_counterexamples": 44,
+"first_ge": [
+[
+"B4:M6:N1",
+"CD-B",
+24,
+296
+],
+[
+"B4:M6:N1",
+"IT-F:streaming",
+0,
+1084
+],
+[
+"B4:M6:N1",
+"IT-N:streaming",
+0,
+254
+]
+],
+"first_le": [
+[
+"B4:M6:N1",
+"CD-MC",
+633,
+182
+],
+[
+"B4:M6:N1",
+"CD-MD",
+1996,
+110
+],
+[
+"B4:M6:N1",
+"IT-F:retaining",
+1049,
+48
+]
+],
+"pairs": 65,
+"signs": [
+-1,
+1
+]
+},
+"PP/MODEL-WORD": {
+"U<=D_counterexamples": 21,
+"U>=D_counterexamples": 44,
+"first_ge": [
+[
+"B4:M6:N1",
+"CD-B",
+24,
+296
+],
+[
+"B4:M6:N1",
+"IT-F:streaming",
+0,
+1084
+],
+[
+"B4:M6:N1",
+"IT-N:streaming",
+0,
+254
+]
+],
+"first_le": [
+[
+"B4:M6:N1",
+"CD-MC",
+633,
+182
+],
+[
+"B4:M6:N1",
+"CD-MD",
+1996,
+110
+],
+[
+"B4:M6:N1",
+"IT-F:retaining",
+1049,
+48
+]
+],
+"pairs": 65,
+"signs": [
+-1,
+1
+]
+},
+"RR/MODEL-LOG": {
+"U<=D_counterexamples": 21,
+"U>=D_counterexamples": 94,
+"first_ge": [
+[
+"B3:M6:T-2:R1",
+"CD-B",
+0,
+222
+],
+[
+"B3:M6:T-2:R1",
+"CD-MC",
+32,
+699
+],
+[
+"B3:M6:T-2:R1",
+"CD-MD",
+194,
+319
+]
+],
+"first_le": [
+[
+"B3:M6:T-2:R2",
+"CD-MD",
+1300,
+690
+],
+[
+"B3:M6:T-2:R2",
+"IT-F:retaining",
+511,
+238
+],
+[
+"B3:M6:T-2:R4",
+"CD-MC",
+3236,
+3140
+]
+],
+"pairs": 115,
+"signs": [
+-1,
+1
+]
+},
+"RR/MODEL-UNIT": {
+"U<=D_counterexamples": 25,
+"U>=D_counterexamples": 90,
+"first_ge": [
+[
+"B3:M6:T-2:R1",
+"CD-B",
+0,
+73
+],
+[
+"B3:M6:T-2:R1",
+"CD-MC",
+18,
+175
+],
+[
+"B3:M6:T-2:R1",
+"IT-F:retaining",
+1,
+48
+]
+],
+"first_le": [
+[
+"B3:M6:T-2:R1",
+"CD-MD",
+109,
+103
+],
+[
+"B3:M6:T-2:R2",
+"CD-MD",
+691,
+208
+],
+[
+"B3:M6:T-2:R2",
+"IT-F:retaining",
+166,
+96
+]
+],
+"pairs": 115,
+"signs": [
+-1,
+1
+]
+},
+"RR/MODEL-WORD": {
+"U<=D_counterexamples": 25,
+"U>=D_counterexamples": 90,
+"first_ge": [
+[
+"B3:M6:T-2:R1",
+"CD-B",
+0,
+73
+],
+[
+"B3:M6:T-2:R1",
+"CD-MC",
+18,
+175
+],
+[
+"B3:M6:T-2:R1",
+"IT-F:retaining",
+1,
+48
+]
+],
+"first_le": [
+[
+"B3:M6:T-2:R1",
+"CD-MD",
+109,
+103
+],
+[
+"B3:M6:T-2:R2",
+"CD-MD",
+691,
+208
+],
+[
+"B3:M6:T-2:R2",
+"IT-F:retaining",
+166,
+96
+]
+],
+"pairs": 115,
+"signs": [
+-1,
+1
+]
+},
+"S/MODEL-LOG": {
+"U<=D_counterexamples": 286,
+"U>=D_counterexamples": 523,
+"first_ge": [
+[
+"B1:k=1:M3",
+"CD-B",
+8,
+173
+],
+[
+"B1:k=1:M3",
+"CD-MC",
+131,
+167
+],
+[
+"B1:k=1:M3",
+"IT-F:streaming",
+0,
+323
+]
+],
+"first_le": [
+[
+"B1:k=1:M3",
+"CD-MD",
+195,
+109
+],
+[
+"B1:k=1:M3",
+"IT-F:retaining",
+280,
+50
+],
+[
+"B1:k=1:M3",
+"R-ANS",
+108,
+7
+]
+],
+"pairs": 809,
+"signs": [
+-1,
+1
+]
+},
+"S/MODEL-UNIT": {
+"U<=D_counterexamples": 292,
+"U>=D_counterexamples": 516,
+"first_ge": [
+[
+"B1:k=1:M3",
+"CD-B",
+4,
+57
+],
+[
+"B1:k=1:M3",
+"IT-F:streaming",
+0,
+117
+],
+[
+"B1:k=1:M3",
+"IT-N:streaming",
+0,
+36
+]
+],
+"first_le": [
+[
+"B1:k=1:M3",
+"CD-MC",
+56,
+54
+],
+[
+"B1:k=1:M3",
+"CD-MD",
+105,
+36
+],
+[
+"B1:k=1:M3",
+"IT-F:retaining",
+96,
+24
+]
+],
+"pairs": 809,
+"signs": [
+-1,
+0,
+1
+]
+},
+"S/MODEL-WORD": {
+"U<=D_counterexamples": 292,
+"U>=D_counterexamples": 516,
+"first_ge": [
+[
+"B1:k=1:M3",
+"CD-B",
+4,
+57
+],
+[
+"B1:k=1:M3",
+"IT-F:streaming",
+0,
+117
+],
+[
+"B1:k=1:M3",
+"IT-N:streaming",
+0,
+36
+]
+],
+"first_le": [
+[
+"B1:k=1:M3",
+"CD-MC",
+56,
+54
+],
+[
+"B1:k=1:M3",
+"CD-MD",
+105,
+36
+],
+[
+"B1:k=1:M3",
+"IT-F:retaining",
+96,
+24
+]
+],
+"pairs": 809,
+"signs": [
+-1,
+0,
+1
+]
+}
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-30a",
+"reason": "the study's operational reading U <= D, attributed to nobody else; U includes every request's construction (all N instances in PP)",
+"verdict": "REFUTED"
+},
+"H-30b": {
+"evidence_class": "INSTRUMENTED",
+"id": "H-30b",
+"reason": "the study's operational reading U >= D, attributed to nobody else",
+"verdict": "REFUTED"
+},
+"H-30c": {
+"evidence": {
+"PP/MODEL-LOG": [
+-1,
+1
+],
+"PP/MODEL-UNIT": [
+-1,
+1
+],
+"PP/MODEL-WORD": [
+-1,
+1
+],
+"RR/MODEL-LOG": [
+-1,
+1
+],
+"RR/MODEL-UNIT": [
+-1,
+1
+],
+"RR/MODEL-WORD": [
+-1,
+1
+],
+"S/MODEL-LOG": [
+-1,
+1
+],
+"S/MODEL-UNIT": [
+-1,
+0,
+1
+],
+"S/MODEL-WORD": [
+-1,
+0,
+1
+]
+},
+"evidence_class": "INSTRUMENTED",
+"id": "H-30c",
+"reason": "both signs of U - D occur within each regime and tier",
+"verdict": "CONFIRMED"
+},
+"H-4": {
+"evidence": {
+"X-D:M6:kall": [
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0,
+0,
+1
+],
+"k": 0
+},
+{
+"Q": 1,
+"V": [
+0,
+0,
+0,
+0,
+0,
+1
+],
+"k": 1
+}
+]
+},
+"evidence_class": "PROOF",
+"id": "H-4",
+"reason": "k is fixed by T-1, T-3, T-4 and T-5 (domain definition); on X-D (T-6) a witness pair with the same V and different k has different O-3 outputs",
+"verdict": "PROVED"
+},
+"H-5": {
+"evidence": {
+"indispensable_cells": [
+"X-A:M3:k0",
+"X-A:M3:k1",
+"X-A:M3:k2",
+"X-A:M3:k3",
+"X-A:M4:k0",
+"X-A:M5:k0",
+"X-A:M5:k1",
+"X-A:M5:k2",
+"X-A:M5:k3",
+"X-A:M5:k5",
+"X-A:M6:k0",
+"X-A:M6:k1",
+"X-A:M6:k2",
+"X-A:M6:k3",
+"X-A:M6:k6"
+],
+"ker_cells": [
+"X-A:M4:k1",
+"X-A:M4:k2",
+"X-A:M4:k3",
+"X-A:M4:k4",
+"X-C:M4:k1",
+"X-C:M4:k2",
+"X-P4:M4:k1"
+],
+"ranks_checked": 30
+},
+"evidence_class": "PROOF, with CERTIFIED-FINITE rank checks for M ≤ 128",
+"id": "H-5",
+"reason": "written proof (PROOFS.md P-H5); Lean kernel: p and q lie in ker T when 4 | M; O-6: rank T = M - 2 when 4 | M and M otherwise, rank T^2 = rank T, for every M from 3 to 32; R-KER decodes every instance of every 4 | M, k >= 1 exhaustive cell; every other exhaustive cell has N = |D|",
+"verdict": "PROVED"
+},
+"H-6": {
+"evidence_class": "PROOF",
+"id": "H-6",
+"reason": "definitional: for one fixed request the stored answer is sufficient and has exactly |I| values (PROOFS.md P-H6)",
+"verdict": "PROVED"
+},
+"H-7": {
+"evidence": {
+"P-10": true,
+"P-5": true
+},
+"evidence_class": "PROOF",
+"id": "H-7",
+"reason": "written proof (PROOFS.md P-H7): pigeonhole for FL, Kraft–McMillan for UD (longest codeword and mean), the ED count; checked on every complete exhaustive cell by P-5 (Kraft sums <= 1) and P-10 (Huffman)",
+"verdict": "PROVED"
+},
+"H-7′": {
+"evidence": {
+"P-10": true,
+"P-5": true
+},
+"evidence_class": "PROOF",
+"id": "H-7′",
+"reason": "written proof (PROOFS.md P-H7): pigeonhole for FL, Kraft–McMillan for UD (longest codeword and mean), the ED count; checked on every complete exhaustive cell by P-5 (Kraft sums <= 1) and P-10 (Huffman)",
+"verdict": "PROVED"
+},
+"H-8": {
+"evidence": {
+"counts": {
+"X-A:M3:k0": [
+27,
+27,
+27
+],
+"X-A:M3:k1": [
+27,
+27,
+27
+],
+"X-A:M3:k2": [
+27,
+27,
+27
+],
+"X-A:M3:k3": [
+27,
+27,
+27
+],
+"X-A:M4:k0": [
+81,
+81,
+81
+],
+"X-A:M4:k1": [
+25,
+25,
+81
+],
+"X-A:M4:k2": [
+25,
+25,
+81
+],
+"X-A:M4:k3": [
+25,
+25,
+81
+],
+"X-A:M4:k4": [
+25,
+25,
+81
+],
+"X-A:M5:k0": [
+243,
+243,
+243
+],
+"X-A:M5:k1": [
+243,
+243,
+243
+],
+"X-A:M5:k2": [
+243,
+243,
+243
+],
+"X-A:M5:k3": [
+243,
+243,
+243
+],
+"X-A:M5:k5": [
+243,
+243,
+243
+],
+"X-A:M6:k0": [
+729,
+729,
+729
+],
+"X-A:M6:k1": [
+729,
+729,
+729
+],
+"X-A:M6:k2": [
+729,
+729,
+729
+],
+"X-A:M6:k3": [
+729,
+729,
+729
+],
+"X-A:M6:k6": [
+729,
+729,
+729
+],
+"X-C:M4:k1": [
+49,
+49,
+256
+],
+"X-C:M4:k2": [
+49,
+49,
+256
+],
+"X-D:M6:kall": [
+2673,
+2673,
+2916
+],
+"X-F:M3:k1": [
+91,
+91,
+108
+],
+"X-F:M3:k2": [
+91,
+91,
+108
+],
+"X-F:M4:k1": [
+78,
+78,
+324
+],
+"X-F:M4:k2": [
+78,
+78,
+324
+],
+"X-P4:M4:k1": [
+9,
+9,
+16
+]
+},
+"incomplete_cells": [],
+"refuting_cells": []
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-8",
+"reason": "N = |D| exactly when 4 does not divide M or k = 0, on every exhaustive heat cell; both counters complete and agree (gate G-1 to G-4)",
+"verdict": "CONFIRMED"
+},
+"H-8′": {
+"evidence": {
+"counts": {
+"X-A:M3:k0": [
+27,
+27,
+27
+],
+"X-A:M3:k1": [
+27,
+27,
+27
+],
+"X-A:M3:k2": [
+27,
+27,
+27
+],
+"X-A:M3:k3": [
+27,
+27,
+27
+],
+"X-A:M4:k0": [
+81,
+81,
+81
+],
+"X-A:M4:k1": [
+25,
+25,
+81
+],
+"X-A:M4:k2": [
+25,
+25,
+81
+],
+"X-A:M4:k3": [
+25,
+25,
+81
+],
+"X-A:M4:k4": [
+25,
+25,
+81
+],
+"X-A:M5:k0": [
+243,
+243,
+243
+],
+"X-A:M5:k1": [
+243,
+243,
+243
+],
+"X-A:M5:k2": [
+243,
+243,
+243
+],
+"X-A:M5:k3": [
+243,
+243,
+243
+],
+"X-A:M5:k5": [
+243,
+243,
+243
+],
+"X-A:M6:k0": [
+729,
+729,
+729
+],
+"X-A:M6:k1": [
+729,
+729,
+729
+],
+"X-A:M6:k2": [
+729,
+729,
+729
+],
+"X-A:M6:k3": [
+729,
+729,
+729
+],
+"X-A:M6:k6": [
+729,
+729,
+729
+],
+"X-C:M4:k1": [
+49,
+49,
+256
+],
+"X-C:M4:k2": [
+49,
+49,
+256
+],
+"X-D:M6:kall": [
+2673,
+2673,
+2916
+],
+"X-F:M3:k1": [
+91,
+91,
+108
+],
+"X-F:M3:k2": [
+91,
+91,
+108
+],
+"X-F:M4:k1": [
+78,
+78,
+324
+],
+"X-F:M4:k2": [
+78,
+78,
+324
+],
+"X-P4:M4:k1": [
+9,
+9,
+16
+]
+},
+"incomplete_cells": [],
+"refuting_cells": []
+},
+"evidence_class": "CERTIFIED-FINITE",
+"id": "H-8′",
+"reason": "N = |D| exactly when 4 does not divide M or k = 0, on every exhaustive heat cell; both counters complete and agree (gate G-1 to G-4)",
+"verdict": "CONFIRMED"
+},
+"H-9": {
+"evidence": {
+"X-C:M4:k1": {
+"N": 49,
+"b": 2,
+"bound_bits": 4,
+"class_size_max": 16
+},
+"X-C:M4:k2": {
+"N": 49,
+"b": 2,
+"bound_bits": 4,
+"class_size_max": 16
+}
+},
+"evidence_class": "PROOF",
+"id": "H-9",
+"reason": "written proof (PROOFS.md P-H9); X-C (box B(M, 2)): every class meets the box in at most 2^(2b) = 16 points and log2 N >= Mb - 2b",
+"verdict": "PROVED"
+},
+"H-9′": {
+"evidence": {
+"X-C:M4:k1": {
+"N": 49,
+"b": 2,
+"bound_bits": 4,
+"class_size_max": 16
+},
+"X-C:M4:k2": {
+"N": 49,
+"b": 2,
+"bound_bits": 4,
+"class_size_max": 16
+}
+},
+"evidence_class": "PROOF",
+"id": "H-9′",
+"reason": "written proof (PROOFS.md P-H9); X-C (box B(M, 2)): every class meets the box in at most 2^(2b) = 16 points and log2 N >= Mb - 2b",
+"verdict": "PROVED"
+}
+}

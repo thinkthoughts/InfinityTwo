@@ -1,5 +1,14 @@
 5ea68d09ce4eac0c9cf48b9512c0816cba8ca1ff48e1645d581ab126f89152a6  ./HARDENING-001.md
+5798b55f4efb72cd82398f25f2f38be24ee090b671b8c624fd9672acc0b1927e  ./RESULTS-H001.md
+2fe799c8fcb6bad62aa5ac7e58453334683124e7e3fe035bc9805435fe9b4e60  ./evidence/compare-dryrun-quick.json
 4475855c4b7e6a0b98794cbfbc5d120512123ddd13ede91b8c3968bcd466c6b7  ./evidence/gaps-reproduced.json
+9e230a7c35b619216ccc7b8235e4c728761d92364b94b3e956790920fb7c2b6b  ./evidence/receipt-dev-full/hypotheses_h.json
+b4a330679c01974c66d5fa9c7fa34a7755fd8407a8c88b8133ab5681fe02e12e  ./evidence/receipt-dev-full/receipt_h.json
+a47fec0bc75dc33170800a302071d5b49b6032bea88918c2a802648d19b3d0b6  ./evidence/receipt-dev-full/receipt_h.tsv
+fe70d59621e838447ef1b92085f79d39b892398c98797f28445a56e29422608b  ./evidence/receipt-dryrun-quick/hypotheses_h.json
+8de97cce54cf350501ed2e91d32237cbd5f0f851b032348b732075c784be39b4  ./evidence/receipt-dryrun-quick/receipt_h.json
+d2b2b313ec70e980f951b5738f93fb0d6b0674344646d8f6458a7f862dbecc73  ./evidence/receipt-dryrun-quick/receipt_h.tsv
+366923fdcdb783bbcccd0ecd7e5f2bc7f3e268fd6ab033ba328244401cd1d6f4  ./evidence/tests.json
 71825772b2b5d0527bd133c7a60ef7bbef7b5ea140dd0241df7a93b63ef841de  ./fixtures/dryrun-quick/accept.txt
 bb522a2c5b78b4ef91bc2271256c3ea915fd057b948a5d1962f3436fd81c6414  ./fixtures/dryrun-quick/compare.json
 3d6cdb437c9322026d8d9132bfd22edee954c2bfa17574d3d0db4d3ca7a577a4  ./fixtures/dryrun-quick/controls.json
@@ -15,5 +24,11 @@ c22f10dabd4ad2b39a0cc27962f1aeec9691106cbbbf6a0752984b5a153b86f3  ./fixtures/dry
 36b00aa73fa79c910eb0af9509857d6e59e1dbae6cd41d234344d6cf4fc64d54  ./fixtures/dryrun-quick/tables.json.gz
 5e79f54a28d7fcfcd9fc347c494ca474a075289764e8db817a371a1c1bde59aa  ./fixtures/dryrun-quick/transfer.json
 7290dfc553bf841a29ff69aafee4d141763bb04be9b9358da35bde75c12bae7e  ./fixtures/dryrun-quick/verify.json
+167f8cab072120806b035f11785446ec0c1826e78e5ddf2a319c7571578eb7bc  ./tools/accept-h001.sh
 19376984036ed8d385c53cd0a3886a6716a34b726ea51d59d3214051754c05b1  ./tools/common_h.py
+0d7f1737158e29ad624db402f9e756201cb78af4f23d8f925ca9a7536b222c60  ./tools/compare_h.py
+ce6783da8c99601655904863b5b128664d1e02c84c6f87c8cd92cf583b22a499  ./tools/receipt_h.py
+9e88121ffd1c4efc9cea590b522bdfd0c1e29e1d95bd60c64d7c0e697b7857b3  ./tools/reevaluate_h.py
 5fd83a08692bb1bbab7ace7c33d7b2ffaa9aeee56da1a78d561e4de3318e8b0e  ./tools/reproduce_gaps.py
+7fcfee78ddceb49cc8e04427bd913b53f9737588ef51ca3fa86a31a339a5bbfe  ./tools/tests_h.py
+c2ad9a47bb804c9df5abf6dc2e83b0a1cc6b1d81c01e1829b8302f3c91d3c01c  ./tools/verify-h001.sh

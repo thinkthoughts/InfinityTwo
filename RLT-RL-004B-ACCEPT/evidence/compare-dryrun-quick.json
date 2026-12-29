@@ -1,0 +1,65 @@
+{
+"derived": {
+"controls.json": {
+"differing": [],
+"same": true
+},
+"hypotheses (hardened)": {
+"differing": [],
+"same": true
+}
+},
+"experiments": {
+"e0.json": {
+"differing": [],
+"same": true
+},
+"exhaustive.json": {
+"differing": [],
+"duplicate_developer": [],
+"duplicate_replay": [],
+"extra_developer": [],
+"extra_replay": [],
+"missing_developer": [],
+"missing_replay": [],
+"same": true
+},
+"graphs.json": {
+"differing": [],
+"duplicate_developer": [],
+"duplicate_replay": [],
+"extra_developer": [],
+"extra_replay": [],
+"missing_developer": [],
+"missing_replay": [],
+"same": true
+},
+"lean.json": {
+"differing": [],
+"same": true
+},
+"ranks.json": {
+"differing": [],
+"same": true
+},
+"transfer.json": {
+"differing": [],
+"same": true
+}
+},
+"mode": "quick",
+"review": {},
+"runs": {
+"counts": {
+"DUPLICATE": 0,
+"EXACT": 2175,
+"EXTRA": 0,
+"MACHINE_DEPENDENT": 0,
+"MISMATCH": 0,
+"MISSING": 0
+},
+"detail": {},
+"roster_keys": 2175
+},
+"verdict": "EXACT_REPRODUCTION"
+}
