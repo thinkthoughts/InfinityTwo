@@ -99,6 +99,7 @@ def main():
     jobs = json.load(open(os.path.join(plan, 'roster.json')))['jobs']
     if quick: jobs = [j for j in jobs if cells[j.split('|')[0]]['quick']]
     recs = [json.loads(l) for l in open(os.path.join(work, 'runs.jsonl'))]
+    if quick: recs = [r for r in recs if cells[r['cell']]['quick']]      # quick verification concerns the quick subset
     reasons, seen = roster_check(set(jobs), recs, cells)
     ag = agreement(seen)
     out = {'roster_defects': reasons, 'agreement': ag, 'L-12_violations': l12(seen), 'PP_accounting_violations': pp_accounting(seen, cells),
