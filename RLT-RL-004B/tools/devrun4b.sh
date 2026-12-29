@@ -9,7 +9,9 @@ git clone -q https://github.com/thinkthoughts/InfinityTwo repo; git -C repo chec
 T=repo/RLT-RL-004B/tools; P=repo/RLT-RL-004B/plan; PY="python3 -I -B"
 bash $T/pipeline4b.sh repo "$O/run" full
 mkdir -p "$O/run/quick"; Wq="$O/run/quick"
-cp "$O/run/e0.json" "$O/run/transfer.json" "$O/run/lean.json" "$O/run/runs.jsonl" "$Wq/"
+cp "$O/run/e0.json" "$O/run/transfer.json" "$O/run/lean.json" "$Wq/"
+# the quick-mode analysis sees exactly what a quick replay writes: the records of the quick cells
+python3 -I -c "import json,sys; q={json.loads(l)['id'] for l in open(sys.argv[1]) if json.loads(l)['quick']}; [sys.stdout.write(l) for l in open(sys.argv[2]) if json.loads(l)['cell'] in q]" $P/inputs.jsonl "$O/run/runs.jsonl" > "$Wq/runs.jsonl"
 $PY $T/exhaust4b.py run $P "$Wq" --quick 2> "$Wq/exhaustive.log"
 $PY $T/ranks4b.py "$Wq/ranks.json" --quick
 $PY $T/graphs4b.py run $P "$Wq" --quick 2> "$Wq/graphs.log"

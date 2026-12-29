@@ -96,7 +96,8 @@ def main():
     recs = {}
     if os.path.exists(os.path.join(work, 'runs.jsonl')):
         for ln in open(os.path.join(work, 'runs.jsonl')):
-            r = json.loads(ln); recs[(r['cell'], r['method'], r['mode'])] = r
+            r = json.loads(ln)
+            if r['cell'] in cells: recs[(r['cell'], r['method'], r['mode'])] = r      # records of the cells in scope only
     e0 = load(work, 'e0.json', {}); X = load(work, 'exhaustive.json', []); TR = load(work, 'transfer.json', {})
     RK = load(work, 'ranks.json', {}); GR = load(work, 'graphs.json', {}); LN = load(work, 'lean.json', {})
     Xd = {x['id']: x for x in X}

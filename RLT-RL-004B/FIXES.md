@@ -14,9 +14,12 @@ executions' measurement records.
 
 | F-3 | `tools/verify4b.py` | in quick mode the verifier compared the full runs file with the quick roster, so the developer's quick-mode verification (run on a copy of the full runs file) reported every non-quick record as outside the roster; an acceptance quick replay writes quick records only and was unaffected | in quick mode the records are restricted to the quick cells before the check | none: found in the quick-mode step after the full pipeline of `34a0224` had passed verification with no defect |
 
+| F-4 | `tools/analyze4b.py` | in quick mode the analysis restricted its cells but still looked up records of non-quick cells named by a rule (H-16 at M = 64, H-21 at k = 1,024 and 10⁴), so the developer's quick-mode analysis, run on the full runs file, found records a quick replay never writes; found by the developer dry run of `accept4b.sh` in quick mode at `6a3a245` (hypotheses and controls differed, every record and every other JSON the same) | records of cells outside the analysis scope are ignored | none in full mode (every cell is in scope) |
+| F-5 | `tools/devrun4b.sh` | the developer's quick-mode analysis and controls read the full runs file | they read the records of the quick cells only, exactly what a quick replay writes | the quick-mode evidence (`evidence/dev/quick/`) was regenerated |
+
 The full developer pipeline ran twice, from fresh clones of `f3a13f7` (analysis completed with the F-1/F-2 script) and of
 `34a0224`; the strict comparator found the two executions identical: 3,654 axis records the same (no mismatch, no
-machine-dependent status difference) and every experiment JSON the same. The sealed evidence comes from a third fresh
-clone, of the F-3 commit.
+machine-dependent status difference) and every experiment JSON the same. The full evidence sealed at `6a3a245` came from a third fresh clone, of the F-3 commit; the sealed evidence of the
+candidate comes from a fourth, of the F-5 commit, and was compared strictly with the third.
 
 `analyze4b.py` SHA-256 at `f3a13f7`: `8bc969e91aa4d2070d0cbfe3adff64407b601cd674cb96bb643b47eac314a91e`; after the fixes: `6e53916437ef5adfa56360f7274f84d5a800d6dac5320713e0753c368f801a4d`.
