@@ -114,7 +114,7 @@ def main():
     # ======================= sufficiency and classification: H-1 to H-6 =======================
     heatX = [x for x in X if x['domain'] in ('X-A', 'X-B', 'X-C', 'X-D', 'X-F', 'X-P4')]
     trs = {k: v for k, v in TR.items() if '/' in k}
-    pubB = TR.get('published', {})
+    pubB = {k: v for k, v in TR.get('published', {}).items() if isinstance(v, dict)}
     p_ok = all(x['p_replaced_mismatch'] == 0 for x in heatX if x['complete']) and all(x['complete'] for x in heatX)
     tr_heat = trs.get('D-HEAT/S1', {})
     used_heat = list(tr_heat.get('used', {}).keys())
@@ -374,7 +374,11 @@ def main():
         if not all(v['agrees_with_O3'] and v['acyclic'] for v in g.values()) or len(set(nodes)) < len(nodes): h20bad.append(x['cell'])
     H['H-20'] = V('H-20', 'INCOMPLETE' if h20inc and not h20bad else ('CONFIRMED' if not h20bad and gc else 'REFUTED'),
                   'on every T-1 axis cell the four acyclic graphs (RL, CD-B, CD-MC, IT-N streaming) from the same roots give O-3\'s output exactly, with pairwise different node counts',
-                  {'cells': len(gc), 'failing': h20bad, 'incomplete': h20inc, 'node_counts': {x['cell']: {k: v['nodes'] for k, v in x.get('graphs', {}).items()} for x in gc}})
+                  {'cells': len(gc), 'failing': h20bad, 'incomplete': h20inc,
+                   'outputs_agree_everywhere': all(v['agrees_with_O3'] for x in gc if x['status'] == 'OK' for v in x['graphs'].values()),
+                   'node_and_edge_counts_never_both_equal': all(len({(v['nodes'], v['edges']) for v in x['graphs'].values()}) == len(x['graphs']) for x in gc if x['status'] == 'OK'),
+                   'node_counts': {x['cell']: {k: [v['nodes'], v['edges']] for k, v in x.get('graphs', {}).items()} for x in gc}},
+                  note='verdict by the registered B-16 rule (pairwise different node counts); the as-written refutation clauses (a DISAGREE, or graphs that coincide) are reported in the two fields above')
     h21 = {}
     for k in (233, 1024, 10000):
         cid = 'B2:M6:k%d' % k; a, b = model(cid, 'RL'), model(cid, 'CD-MC')
