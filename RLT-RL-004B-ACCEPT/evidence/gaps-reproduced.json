@@ -1,0 +1,143 @@
+{
+ "baseline": {
+  "runs": {
+   "machine_dependent": 0,
+   "mismatch": 0,
+   "same": 2175
+  },
+  "stdout": "COMPARE STRICT PASS runs same=2175 mismatch=0 machine_dependent=0; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+  "strict": true
+ },
+ "candidate": "5909125c80a85c9c082522ce3399cabeed8158fb",
+ "cases": {
+  "W-1a": {
+   "runs": {
+    "machine_dependent": 0,
+    "mismatch": 0,
+    "same": 2174
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2174 mismatch=0 machine_dependent=0; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-1b": {
+   "runs": {
+    "machine_dependent": 0,
+    "mismatch": 0,
+    "same": 2176
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2176 mismatch=0 machine_dependent=0; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-1c": {
+   "note": "the developer side holds the key twice, a wrong copy first and the sealed copy last",
+   "runs": {
+    "machine_dependent": 0,
+    "mismatch": 0,
+    "same": 2175
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2175 mismatch=0 machine_dependent=0; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-2a": {
+   "runs": {
+    "machine_dependent": 1,
+    "mismatch": 0,
+    "same": 2174
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2174 mismatch=0 machine_dependent=1; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-2b": {
+   "note": "the developer TIMEOUT key B3:M64:T-2:R64|CD-MD|model added to the quick replay as ERROR",
+   "runs": {
+    "machine_dependent": 1,
+    "mismatch": 0,
+    "same": 2175
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2175 mismatch=0 machine_dependent=1; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-2c": {
+   "runs": {
+    "machine_dependent": 1,
+    "mismatch": 0,
+    "same": 2174
+   },
+   "stdout": "COMPARE STRICT PASS runs same=2174 mismatch=0 machine_dependent=1; e0.json SAME, exhaustive.json SAME, transfer.json SAME, ranks.json SAME, graphs.json SAME, lean.json SAME, hypotheses.json SAME, controls.json SAME",
+   "strict": true
+  },
+  "W-3a": {
+   "H-12_row": null,
+   "exit": 0,
+   "rows": 52
+  },
+  "W-3b": {
+   "controls_row": [
+    "CONTROL_COMPLETENESS",
+    "controls as predicted",
+    "FINDINGS",
+    "otherwise=['N-2', 'N-20']"
+   ],
+   "exit": 0
+  },
+  "W-3c": {
+   "controls_row": [
+    "CONTROL_COMPLETENESS",
+    "controls as predicted",
+    "ALL",
+    "otherwise=[]"
+   ],
+   "exit": 0
+  },
+  "W-3d": {
+   "exit": 0,
+   "gate_row": [
+    "SUFFICIENCY_AND_BOUNDS",
+    "completeness gate on every exhaustive cell",
+    "PASS",
+    "incomplete=[]"
+   ]
+  },
+  "W-3e": {
+   "exit": 0,
+   "transfer_row": [
+    "SUFFICIENCY_AND_BOUNDS",
+    "transfer slices complete",
+    "PASS",
+    ""
+   ]
+  },
+  "W-3f": {
+   "H-12_row": [
+    "COST_FINDINGS",
+    "H-12",
+    "PROBABLY",
+    "INSTRUMENTED"
+   ],
+   "exit": 0
+  },
+  "W-4": {
+   "H-25": "PROVED",
+   "H-25′": "PROVED",
+   "H-25″": "PROVED",
+   "observed_equality_pairs": [
+    [
+     "B3:M6:T-5:R64",
+     "R-INT",
+     "R-RED",
+     [
+      47
+     ],
+     null
+    ]
+   ]
+  },
+  "W-5": {
+   "H-20_entries": [
+    "H-20"
+   ],
+   "note": "verdict by the registered B-16 rule (pairwise different node counts); the as-written refutation clauses (a DISAGREE, or graphs that coincide) are reported in the two fields above",
+   "verdict": "REFUTED"
+  }
+ }
+}

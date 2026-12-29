@@ -1,0 +1,69 @@
+{
+"errors": [],
+"exit": 0,
+"lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+"source_sha256": "0dbe06640ee44926b6bc6348e267ae42eee7004559cbcb2379f4d6917f8302ff",
+"theorems": {
+"cm1": {
+"axioms": [],
+"checked": true
+},
+"cu1": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+],
+"checked": true
+},
+"iter_scale": {
+"axioms": [
+"propext",
+"Quot.sound"
+],
+"checked": true
+},
+"positions_det": {
+"axioms": [],
+"checked": true
+},
+"positions_length": {
+"axioms": [
+"propext"
+],
+"checked": true
+},
+"reading_scale": {
+"axioms": [
+"propext",
+"Quot.sound"
+],
+"checked": true
+},
+"step_p": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+],
+"checked": true
+},
+"step_q": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+],
+"checked": true
+},
+"unique_of_acyclic": {
+"axioms": [
+"propext",
+"Classical.choice",
+"Quot.sound"
+],
+"checked": true
+}
+},
+"toolchain": "leanprover/lean4:v4.37.0-rc1"
+}

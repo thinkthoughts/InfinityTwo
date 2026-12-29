@@ -1,0 +1,20 @@
+{
+"json": {
+"controls.json": "SAME",
+"e0.json": "SAME",
+"exhaustive.json": "SAME",
+"graphs.json": "SAME",
+"hypotheses.json": "SAME",
+"lean.json": "SAME",
+"ranks.json": "SAME",
+"transfer.json": "SAME"
+},
+"runs": {
+"first_mismatches": [],
+"machine_dependent": 0,
+"machine_dependent_records": [],
+"mismatch": 0,
+"same": 2175
+},
+"strict": true
+}
