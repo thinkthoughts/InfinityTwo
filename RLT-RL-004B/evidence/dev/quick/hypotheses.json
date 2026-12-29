@@ -664,16 +664,9 @@
 },
 "H-16": {
 "evidence": {
-"first_grid_N": 16,
+"first_grid_N": null,
 "grid": {
 "M6": {
-"1": false,
-"2": false,
-"4": false,
-"16": true,
-"64": true
-},
-"M64": {
 "1": false,
 "2": false,
 "4": false,
@@ -685,7 +678,7 @@
 "evidence_class": "INSTRUMENTED",
 "id": "H-16",
 "reason": "as written, on the grid N in {1, 2, 4, 16, 64}: the first grid N from which preprocessing is lowest",
-"verdict": "CONFIRMED"
+"verdict": "INCOMPLETE"
 },
 "H-16′": {
 "evidence": {
@@ -697,21 +690,12 @@
 "sign_changes": [
 9
 ]
-},
-"M64": {
-"NOT_REACHED": false,
-"R_eq": [],
-"R_lt": 15,
-"measured_up_to": 64,
-"sign_changes": [
-15
-]
 }
 },
 "evidence_class": "INSTRUMENTED",
 "id": "H-16′",
 "reason": "N_lt (first instance count from which the cheapest method with reusable preprocessing stays strictly below the cheapest without) located from per-instance prefix sums at M = 64, k = M, MODEL-UNIT; predicted 4 < N_lt <= 16",
-"verdict": "CONFIRMED"
+"verdict": "INCOMPLETE"
 },
 "H-17": {
 "evidence": {
@@ -1979,20 +1963,14 @@
 2246,
 2053
 ],
-"1024": [
-8588,
-1920
-],
-"10000": [
-80400,
-2995
-]
+"1024": null,
+"10000": null
 }
 },
 "evidence_class": "INSTRUMENTED",
 "id": "H-21",
 "reason": "MODEL-UNIT totals at M = 6: RL > CD-MC for k in {233, 1024, 10000}, and RL > 10 CD-MC at k = 10^4",
-"verdict": "CONFIRMED"
+"verdict": "INCOMPLETE"
 },
 "H-22": {
 "evidence_class": "PROOF and CERTIFIED-FINITE",

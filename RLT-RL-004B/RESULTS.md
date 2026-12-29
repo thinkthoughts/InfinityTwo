@@ -1,24 +1,26 @@
 # RLT-RL-004B — developer results
 
 Developer candidate for independent review and VPS acceptance. Registration `63c85ee`, Amendment 001 `9da1da4`,
-Amendment 002 with the implementation `f3a13f7` (pushed before any registered measurement), fixes F-1 to F-3 in the
-analysis and verification scripts only (`FIXES.md`). The sealed evidence in `evidence/dev/` comes from a fresh clone of
-`fb9519e` (`tools/devrun4b.sh`, the full pipeline then the quick-mode analysis); two earlier full executions, from fresh
-clones of `f3a13f7` and `34a0224`, gave records strictly identical to it under `tools/compare4b.py` (3,654 axis records
-and every experiment JSON the same, no machine-dependent status difference). Every result below is finite and holds
-on the registered domains only.
+Amendment 002 with the implementation `f3a13f7` (pushed before any registered measurement), fixes F-1 to F-5 in the
+analysis, verification and developer-run scripts only (`FIXES.md`; no method, oracle, counter, input or rule changed).
+The sealed evidence in `evidence/dev/` comes from a fresh clone of `831c1d3` (`tools/devrun4b.sh`: the full pipeline,
+then the quick-mode analysis on the quick records). Three earlier full executions, from fresh clones of `f3a13f7`,
+`34a0224` and `fb9519e`, gave records strictly identical to it under `tools/compare4b.py` (3,654 axis records and every
+experiment JSON the same, no machine-dependent status difference). A developer dry run of `tools/accept4b.sh` in quick
+mode, from GitHub at `6a3a245`, replays strictly identical to this evidence (2,175 records and every JSON the same);
+that dry run is what found F-4 and F-5. Every result below is finite and holds on the registered domains only.
 
 ## 1. Run
 
 | Item | Value |
 |---|---|
 | Machine | the two-core developer workspace; CPython 3.13.18, gcc, GMP 6.3.0, Lean 4.37.0-rc1 (core) |
-| Wall time | 14 min 12 s from clone to the end of the quick-mode analysis (limit 6 h); exhaustive domains 2 min 50 s (limit 2 h); Lean under 2 s (limit 30 min) |
+| Wall time | 13 min 30 s from clone to the end of the quick-mode analysis (limit 6 h); exhaustive domains under 3 min (limit 2 h); Lean under 2 s (limit 30 min); quick acceptance about 4 min (limit 30 min) |
 | Axis jobs | 3,654 records: 3,471 OK (3,345 method runs and 126 O-3 oracle runs), 182 NOT_APPLICABLE, 1 TIMEOUT (CD-MD, MODEL, `B3:M64:T-2:R64`: 64 dense matrix powers exceed 120 s CPU) |
 | Agreement | every OK axis output equals O-3's: 3,345 agree, 0 disagree |
 | Exhaustive cases | 196,781 instances in 42 cells, every cell complete through the gate G-1 to G-4 |
 | Transfer cases | 34,404 frozen cases in 7 slices, every case equal to its independent exact oracle |
-| Evidence | 0.74 MB after compression (`evidence/dev/`), within the 2 GB allowance |
+| Evidence | 0.87 MB after compression (`evidence/dev/`), within the 2 GB allowance |
 
 ## 2. Verdicts
 
@@ -150,7 +152,14 @@ blind spot of sampling did not occur in this draw.
 6. **Transfer** (H-26 to H-28): representation-level properties transfer (P derivable from the site count in all six
    boundaries); reducibility and cost orderings depend on the reading.
 
-## 6. Open items and stop
+## 6. Quick mode
+
+The quick subset (Amendment 002, B-10) covers 75 axis cells, 27 exhaustive cells, every transfer slice, ranks for
+M ≤ 32 and the quick graphs. Hypotheses whose registered cells lie outside it (for example H-16 at M = 64, H-21 at
+k = 10⁴) take INCOMPLETE in quick mode; `evidence/dev/quick/` holds the developer's quick-mode verdicts, against which
+a quick replay is compared.
+
+## 7. Open items and stop
 
 Author items C-1 to C-7 (with 004A B-1 to B-10 and 003A S-1 to S-8) remain NOT_REGISTERED. No author outreach and no
 website publication before independent acceptance. Next: independent review of this candidate and VPS acceptance with

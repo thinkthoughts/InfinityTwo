@@ -1,20 +1,20 @@
-== 2026-12-28T17:54:54-07:00 0 checkout clean
+== 2026-12-28T18:15:03-07:00 0 checkout clean
 CHECKOUT=CLEAN
-== 2026-12-28T17:54:54-07:00 1 plan
+== 2026-12-28T18:15:03-07:00 1 plan
 126 cells 3654 jobs 3472 applicable
 PLAN SAME
-== 2026-12-28T17:54:54-07:00 2 baseline reproduction (E-0)
+== 2026-12-28T18:15:03-07:00 2 baseline reproduction (E-0)
 E-0 H-17 PASS (0 differences), P-3 PASS
-== 2026-12-28T17:57:22-07:00 3 axis cells (full)
-== 2026-12-28T18:05:36-07:00 4 verify
+== 2026-12-28T18:17:11-07:00 3 axis cells (full)
+== 2026-12-28T18:25:07-07:00 4 verify
 VERIFY PASS defects=0 disagree=0 L-12=0 PP=0
-== 2026-12-28T18:05:36-07:00 5 exhaustive domains
-== 2026-12-28T18:08:12-07:00 6 transfer domains
-== 2026-12-28T18:08:24-07:00 7 ranks (O-6)
-== 2026-12-28T18:08:30-07:00 8 derivation graphs
-== 2026-12-28T18:08:39-07:00 9 Lean (O-7)
+== 2026-12-28T18:25:07-07:00 5 exhaustive domains
+== 2026-12-28T18:27:39-07:00 6 transfer domains
+== 2026-12-28T18:27:52-07:00 7 ranks (O-6)
+== 2026-12-28T18:27:58-07:00 8 derivation graphs
+== 2026-12-28T18:28:07-07:00 9 Lean (O-7)
 LEAN PASS Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
-== 2026-12-28T18:08:40-07:00 10 analysis
+== 2026-12-28T18:28:08-07:00 10 analysis
 H-1     CONFIRMED
 H-2     CONFIRMED
 H-3     PROVED
@@ -60,7 +60,7 @@ H-29    CONFIRMED
 H-30a   REFUTED
 H-30b   REFUTED
 H-30c   CONFIRMED
-== 2026-12-28T18:08:47-07:00 11 controls
+== 2026-12-28T18:28:16-07:00 11 controls
 N-1   AS PREDICTED
 N-2   OTHERWISE (finding)
 N-3   AS PREDICTED
@@ -92,6 +92,6 @@ P-8   AS PREDICTED
 P-9   AS PREDICTED
 P-10  AS PREDICTED
 P-11  AS PREDICTED
-== 2026-12-28T18:08:49-07:00 12 checkout clean
+== 2026-12-28T18:28:17-07:00 12 checkout clean
 CHECKOUT=CLEAN
-== 2026-12-28T18:08:49-07:00 done
+== 2026-12-28T18:28:17-07:00 done

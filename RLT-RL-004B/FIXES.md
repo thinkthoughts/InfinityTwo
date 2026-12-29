@@ -22,4 +22,8 @@ The full developer pipeline ran twice, from fresh clones of `f3a13f7` (analysis 
 machine-dependent status difference) and every experiment JSON the same. The full evidence sealed at `6a3a245` came from a third fresh clone, of the F-3 commit; the sealed evidence of the
 candidate comes from a fourth, of the F-5 commit, and was compared strictly with the third.
 
-`analyze4b.py` SHA-256 at `f3a13f7`: `8bc969e91aa4d2070d0cbfe3adff64407b601cd674cb96bb643b47eac314a91e`; after the fixes: `6e53916437ef5adfa56360f7274f84d5a800d6dac5320713e0753c368f801a4d`.
+`analyze4b.py` SHA-256 at `f3a13f7`: `8bc969e91aa4d2070d0cbfe3adff64407b601cd674cb96bb643b47eac314a91e`; after F-1 and F-2: `6e53916437ef5adfa56360f7274f84d5a800d6dac5320713e0753c368f801a4d`; after F-4: `13e8d4f2834fe3a9e79a7851d73c4e4318aadbec53404c5c0f972f6d5aab46f3`.
+
+**Record correction.** The message of commit `831c1d3` says the evidence was withdrawn from the index for regeneration.
+It was not: `831c1d3` still carries the evidence sealed at `6a3a245` unchanged. The candidate commit replaces it with the
+evidence regenerated from a fresh clone of `831c1d3`.

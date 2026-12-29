@@ -152,7 +152,7 @@
 },
 "N-3": {
 "as_predicted": true,
-"observed": "B4:M64:N1|R-ANS|model",
+"observed": "B4:M6:N1|R-ANS|model",
 "predicted": "R-ANS reported with zero construction charge is rejected by L-12"
 },
 "N-4": {
@@ -186,7 +186,7 @@
 },
 "N-8": {
 "as_predicted": true,
-"observed": "B4:M64:N1|CD-MC|model",
+"observed": "B4:M6:N1|CD-MC|model",
 "predicted": "preprocessing charged to no instance is rejected by the PP accounting check"
 },
 "N-9": {
