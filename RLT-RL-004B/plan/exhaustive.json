@@ -1,0 +1,607 @@
+[
+{
+"M": 3,
+"Q": [
+1
+],
+"cases": 27,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M3:k0",
+"k": 0,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 3,
+"Q": [
+1
+],
+"cases": 27,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M3:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 3,
+"Q": [
+1
+],
+"cases": 27,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M3:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 3,
+"Q": [
+1
+],
+"cases": 27,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M3:k3",
+"k": 3,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 81,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M4:k0",
+"k": 0,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 81,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M4:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 81,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M4:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 81,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M4:k3",
+"k": 3,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 81,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M4:k4",
+"k": 4,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 5,
+"Q": [
+1
+],
+"cases": 243,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M5:k0",
+"k": 0,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 5,
+"Q": [
+1
+],
+"cases": 243,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M5:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 5,
+"Q": [
+1
+],
+"cases": 243,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M5:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 5,
+"Q": [
+1
+],
+"cases": 243,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M5:k3",
+"k": 3,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 5,
+"Q": [
+1
+],
+"cases": 243,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M5:k5",
+"k": 5,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 729,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M6:k0",
+"k": 0,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 729,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M6:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 729,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M6:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 729,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M6:k3",
+"k": 3,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 729,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M6:k6",
+"k": 6,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 7,
+"Q": [
+1
+],
+"cases": 2187,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M7:k0",
+"k": 0,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 7,
+"Q": [
+1
+],
+"cases": 2187,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M7:k1",
+"k": 1,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 7,
+"Q": [
+1
+],
+"cases": 2187,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M7:k2",
+"k": 2,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 7,
+"Q": [
+1
+],
+"cases": 2187,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M7:k3",
+"k": 3,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 7,
+"Q": [
+1
+],
+"cases": 2187,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M7:k7",
+"k": 7,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 6561,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M8:k0",
+"k": 0,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 6561,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M8:k1",
+"k": 1,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 6561,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M8:k2",
+"k": 2,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 6561,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M8:k3",
+"k": 3,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 6561,
+"domain": "X-A",
+"hi": 2,
+"id": "X-A:M8:k8",
+"k": 8,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 12,
+"Q": [
+1
+],
+"cases": 4096,
+"domain": "X-B",
+"hi": 1,
+"id": "X-B:M12:k0",
+"k": 0,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 12,
+"Q": [
+1
+],
+"cases": 4096,
+"domain": "X-B",
+"hi": 1,
+"id": "X-B:M12:k1",
+"k": 1,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 12,
+"Q": [
+1
+],
+"cases": 4096,
+"domain": "X-B",
+"hi": 1,
+"id": "X-B:M12:k3",
+"k": 3,
+"lo": 0,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 256,
+"domain": "X-C",
+"hi": 1,
+"id": "X-C:M4:k1",
+"k": 1,
+"lo": -2,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 256,
+"domain": "X-C",
+"hi": 1,
+"id": "X-C:M4:k2",
+"k": 2,
+"lo": -2,
+"quick": true,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 65536,
+"domain": "X-C",
+"hi": 1,
+"id": "X-C:M8:k1",
+"k": 1,
+"lo": -2,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 8,
+"Q": [
+1
+],
+"cases": 65536,
+"domain": "X-C",
+"hi": 1,
+"id": "X-C:M8:k2",
+"k": 2,
+"lo": -2,
+"quick": false,
+"task": "T-1"
+},
+{
+"M": 6,
+"Q": [
+1
+],
+"cases": 2916,
+"domain": "X-D",
+"hi": 2,
+"id": "X-D:M6:kall",
+"k": [
+0,
+1,
+2,
+3
+],
+"lo": 0,
+"quick": true,
+"task": "T-6"
+},
+{
+"M": 3,
+"Q": [
+1,
+2,
+3,
+4
+],
+"cases": 108,
+"domain": "X-F",
+"hi": 2,
+"id": "X-F:M3:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-4"
+},
+{
+"M": 3,
+"Q": [
+1,
+2,
+3,
+4
+],
+"cases": 108,
+"domain": "X-F",
+"hi": 2,
+"id": "X-F:M3:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-4"
+},
+{
+"M": 4,
+"Q": [
+1,
+2,
+3,
+4
+],
+"cases": 324,
+"domain": "X-F",
+"hi": 2,
+"id": "X-F:M4:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-4"
+},
+{
+"M": 4,
+"Q": [
+1,
+2,
+3,
+4
+],
+"cases": 324,
+"domain": "X-F",
+"hi": 2,
+"id": "X-F:M4:k2",
+"k": 2,
+"lo": 0,
+"quick": true,
+"task": "T-4"
+},
+{
+"M": 4,
+"Q": [
+1
+],
+"cases": 16,
+"domain": "X-P4",
+"hi": 1,
+"id": "X-P4:M4:k1",
+"k": 1,
+"lo": 0,
+"quick": true,
+"task": "T-1"
+}
+]

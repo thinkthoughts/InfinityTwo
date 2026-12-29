@@ -555,6 +555,106 @@
    "POST-HOC"
   ]
  },
+ "amendment_002": {
+  "acceptor_approval": "registration as amended by Amendment 001 approved at 9da1da4; implementation and developer execution authorized; three clarifications required before measurement",
+  "date": "2026-12-28",
+  "file": "AMENDMENT-002.md",
+  "hand_count_P-4": 9,
+  "items": {
+   "B-1": "independent exact oracles per transfer domain: O-3 heat, O-10 viscous, O-11 advection, O-12 wave, O-13 Laplace, O-14 Poisson (tools/transfer_oracle.c); counters O-5a and O-5b per sub-cell",
+   "B-10": "axis inputs and quick subset",
+   "B-11": "O-3 on every axis cell; O-4 in MEASURED",
+   "B-12": "runner rules as 004A",
+   "B-13": "encodings exactly",
+   "B-14": "N-2 sample (seed 20261231, 8 instances of X-A M5 k1); N-20 added",
+   "B-15": "P-1 procedure incl. the source pin of RLT-RL-001A",
+   "B-16": "evaluation rules per hypothesis",
+   "B-17": "core Lean 4 kernel checks, axioms recorded",
+   "B-18": "evidence layout and acceptance tooling",
+   "B-2": "H-30: U sums DISCOVER, COLD and CACHE over every request of the workload, so PP includes every instance's construction",
+   "B-3": "H-25'': all nine sign cases of (dC, ds), equality and strict sides; sign-by-sign agreement when increments are constant",
+   "B-4": "development tests on unregistered inputs only, outputs discarded",
+   "B-5": "X-F (T-4) and X-P4 added; P-4 hand count N = 9; chunks of <= 4096",
+   "B-6": "representations as implemented; R-RANK cost NOT_MEASURED",
+   "B-7": "Meter4B: DISCOVER phase, rational %, metered sum and any; two bookkeeping artifacts",
+   "B-8": "H-1 replacement test P -> [0]*M",
+   "B-9": "H-28 matched cells, seed 20261232, PUB versus STEP"
+  },
+  "lean_sha256": "0dbe06640ee44926b6bc6348e267ae42eee7004559cbcb2379f4d6917f8302ff",
+  "new_controls": [
+   {
+    "fault": "a scheme wrong on exactly one instance (V* = (2,2,2,2,2) stored as 0)",
+    "id": "N-20",
+    "predicted_catch": "O-8 with exactly one mismatch; missed by the 8-instance sample"
+   }
+  ],
+  "new_exhaustive_domains": {
+   "X-F": "T-4: M in {3,4}, V in {0,1,2}^M, Q in {1,2,3,4}, k in {1,2}",
+   "X-P4": "M = 4, V in {0,1}^4, k = 1"
+  },
+  "new_hypotheses": [
+   {
+    "evidence_class": "PROOF (accounting identity); positions located from records",
+    "hypothesis": "the nine sign cases of Amendment 002 B-3",
+    "id": "H-25″",
+    "prediction": "identity holds; with constant increments the predicted sign of T_a - T_b equals the recorded sign at every reading count",
+    "refuted_if": "a disagreement with constant increments (an error in the identity or the instrument)"
+   }
+  ],
+  "oracles": {
+   "O-10": "viscous",
+   "O-11": "advection",
+   "O-12": "wave",
+   "O-13": "Laplace",
+   "O-14": "Poisson",
+   "O-9": "O-3 applied to D-HEAT"
+  },
+  "plan_sha256": {
+   "plan/exhaustive.json": "0a10e2b81e4d7b5ebf3f6286cd2be2722353c54cad3aacd9e77db8a99a357565",
+   "plan/inputs.jsonl": "fe4a6f6e0714ff653d87f8c64a385387b2ed3a7b0126256314563d2ee0f9363d",
+   "plan/roster.json": "bc4d988f135593076d903d36c53d7d9fca3af14a026853ef41565f72c9ac7516"
+  },
+  "preserved": {
+   "AMENDMENT-001.md_sha256": "9cd7801469bb8fe698627c22f51ea87d0415327ce902dc0cd46033a00e136deb",
+   "REGISTRATION.md_sha256": "e3aabcbe7426adfe3ca322c83f6d4110b2b5d9845e67bc52d6c964ff865e29c6",
+   "registration_json_at_9da1da4_sha256": "9cbb57e86b4c6dd308146dc3ba674e8d9f6e4e63d295b4492a96de0da18badfc"
+  },
+  "registered_before": "every registered measurement",
+  "seeds": {
+   "H-28 matched cells": 20261232,
+   "N-2 sample": 20261231,
+   "axis": 20261229,
+   "reserved for the author inequality": 20261230
+  },
+  "tools_sha256": {
+   "tools/accept4b.sh": "fef8e4a2c9b57b76afedfdf02a70a079710cf371d66bf820988582510055c58e",
+   "tools/analyze4b.py": "8bc969e91aa4d2070d0cbfe3adff64407b601cd674cb96bb643b47eac314a91e",
+   "tools/child4b.py": "30d02ee9af5a607ef5ba4605fc4a8f01630e057a303241c7c0dbb71b973478a9",
+   "tools/common4b.py": "8ceedb9ec68ffe5f01a9f6c6f610640ac9d29945937127b7cb3318b3231805e2",
+   "tools/compare4b.py": "eb2f69c3542880f8d44eecfcd1c2484db12236d2a658be9a1cacafdefb205885",
+   "tools/controls4b.py": "7b6545bd21f3188ced85ecae8b0df4156801cb1d98d23890cb3e6bc4a01e10fa",
+   "tools/counter.c": "48252cbc30dce3424a6ebe1642850ed7a953c3da34e6f6917ebeafdc38abdd01",
+   "tools/devrun4b.sh": "f15981af38b69673de25d39a2d5db3d71d1cc07deae7422498fb398a6e80d9eb",
+   "tools/e04b.py": "a6f4736488e22f111edb3ddb7251fbdf378eefdd0a88c74c269e3648526d9409",
+   "tools/exhaust4b.py": "e90b5131ed93d497822aec25d045509024e90cbc9f235a7594d3e41a62e652e8",
+   "tools/freeze.py": "c4f834b6506ae37554ea0b8a5a5771cef7a3cf537bf3f5d8aeeb2fef9eda0b70",
+   "tools/graphs4b.py": "ea98cb3c9a784ac3a3b18814b4e1d384ce06f11598d0a2a319efad6d06bafb6d",
+   "tools/lean4b.py": "54dfebdfa3d814416493f947a3b5b15585079aa5fb42af98accf0839c539086d",
+   "tools/load4b.py": "a851496fa7a3471a51e23d93f75bb8e5fb36a36619cfd9ac091ef9105934108e",
+   "tools/pipeline4b.sh": "25026254a4dcfc537bf556dfba92962ab97a7b2ec1ec15c23532733657804626",
+   "tools/plan4b.py": "b3e559e9fe0b9434620d666091e079dbd1e26d3985f5ec611500e4957ae73eee",
+   "tools/ranks4b.py": "e5488798ad4875870f6ba17fe2d2ebd4cd581c8a373c078b6702b2f46310eaa6",
+   "tools/receipt4b.py": "c360e0181d93f412db7f44561a191c50a998ec8198cb5ae906b5145bcce194e8",
+   "tools/reps.py": "0cbb9585a8b8ec872e48467d388f8b2fa0f0a62f57d71b7831e6872f2991a233",
+   "tools/run4b.py": "76a2bcf8d41c9252dee34873f5f5ad7a9276cd0e08eac944b45a6a8876ff004c",
+   "tools/transfer4b.py": "6b0c211a62bde24ee8110d866363e77f48ad2dfe847af6c0a9e0034ced88e9c3",
+   "tools/transfer_oracle.c": "6c1407aefe6fc93cb8bf50646a85caca667d70890a41318c41a9d7c441184482",
+   "tools/verify4b.py": "f1d1692a8bc92756ebb986c870867064a9f3dfca3637d4a7918921955ad2d33e"
+  },
+  "verdicts_added": [
+   "UNCLASSIFIED"
+  ]
+ },
  "author_items": {
   "004B": [
    "C-1",
@@ -1547,7 +1647,7 @@
   "STOPPED"
  ],
  "seed": 20261229,
- "status": "REGISTERED_AMENDED_AWAITING_FINAL_APPROVAL",
+ "status": "REGISTERED_AMENDED_002_IMPLEMENTED_BEFORE_MEASUREMENT",
  "tasks": [
   "T-1",
   "T-2",
